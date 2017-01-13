@@ -77,7 +77,7 @@ npm run typings info env~node --versions
 npm run typings install env~node@0.10 --global --save
 
 # Install typings from a particular source (use `<source>~<name>` or `--source <source>`).
-typings install env~atom --global --save
-typings install bluebird --source npm --save
+npm run typings install env~atom --global --save
+npm run typings install bluebird --source npm --save
 ```
 
