@@ -16,9 +16,9 @@ For now this is a scratch pad to jot down notes as we are implementing/refactori
 
 ## Considerations
 
-Name|Description
+Candidate|Description
 ---|---
-Keeping packages up to date|https://greenkeeper.io/
+https://greenkeeper.io/|Keeping packages up to date
 
 
 ### VS Code
