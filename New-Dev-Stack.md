@@ -12,6 +12,7 @@ For now this is a scratch pad to jot down notes as we are implementing/refactori
 | Travis      | Main CI                                                       |
 | appveyor    | potentially used for windows CI                               |
 | ts-node     | TypeScript execution environment for node (no build required) |
+| typings     | TypeScript Definition Manager                                 |
 
 
 ### VS Code
