@@ -14,6 +14,12 @@ For now this is a scratch pad to jot down notes as we are implementing/refactori
 | ts-node     | TypeScript execution environment for node (no build required) |
 | typings     | TypeScript Definition Manager                                 |
 
+## Considerations
+
+Name|Description
+---|---
+Keeping packages up to date|https://greenkeeper.io/
+
 
 ### VS Code
 
