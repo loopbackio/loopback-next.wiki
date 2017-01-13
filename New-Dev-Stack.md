@@ -1,5 +1,3 @@
-# Notes
-
 For now this is a scratch pad to jot down notes as we are implementing/refactoring 4.x. This will likely evolve into actual documentation. For now its a way to keep track of details, pain points, pros/cons, etc of the new dev stack.
 
 ## New Stack
