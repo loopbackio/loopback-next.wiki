@@ -65,13 +65,6 @@ npm run typings search --name react
 # Install non-global typings (defaults to "npm" source, configurable through `defaultSource` in `.typingsrc`).
 npm run typings install debug --save
 
-# If you use the package through `<script>`, it is part of the environment, or
-# the module typings are not yet available, try searching and installing with `--global`:
-npm run typings install dt~mocha --global --save
-
-# If you need a specific commit from github.
-npm run typings install d3=github:DefinitelyTyped/DefinitelyTyped/d3/d3.d.ts#1c05872e7811235f43780b8b596bfd26fe8e7760 --global --save
-
 # Search and install by version.
 npm run typings info env~node --versions
 npm run typings install env~node@0.10 --global --save
