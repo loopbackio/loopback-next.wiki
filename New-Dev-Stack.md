@@ -6,11 +6,10 @@ For now this is a scratch pad to jot down notes as we are implementing/refactori
 |-------------|---------------------------------------------------------------|
 | TypeScript  | Scalable JavaScript                                           |
 | VS Code     | IDE / dev tooling platform                                    |
-| Cucumber.js | BDD                                                           |
-| Mocha       | Unit Tests                                                    |
+| Gherkin     | Feature description                                           |
+| Mocha       | Unit Tests + BDD                                              |
 | Lerna.js    | module development / monorepo management / release tooling    |
 | Travis      | Main CI                                                       |
-| appveyor    | potentially used for windows CI                               |
 | ts-node     | TypeScript execution environment for node (no build required) |
 | typings     | TypeScript Definition Manager                                 |
 
