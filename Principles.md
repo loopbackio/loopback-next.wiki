@@ -1,3 +1,3 @@
-- Code over debates
+- Code over debates (less talk more code early on, discuss after trying out a concept)
 - UX first (choose the easier path for end users over other possible choices)
 
