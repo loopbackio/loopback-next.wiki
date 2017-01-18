@@ -5,6 +5,9 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 - Black box: when you care about the internals -- tests written inside-out
 - White box: when you don't care about the internals -- testing written outside-in
 
+? Use TDD interface (suite/suiteSetup/setup/test/teardown/suiteTeardown) for black-box testing
+? Use BDD interface (describe/context/before/beforeEach/it/after/afterEach) for white-box testing
+
 ## Runner
 
 - Mocha
