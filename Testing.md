@@ -1,22 +1,22 @@
 # Architecture
 
-Acceptance, functional, integration, unit, etc and what falls under what always ends up being different depending on who you're talking to. To simplify the organization, we structure the test dir into two directories: `test/black-box` and `test/white-box` which are unambiguous.
+Test types (acceptance, functional, integration, unit, etc) are always ambiguous categories and what falls under what always ends up being different depending on who you're speaking to. To simplify the organization for developer scalability reasons, we structure the `test` directory into two directories: `test/black-box` and `test/white-box` which are unambiguous.
 
-- Black box: tests where you care about the internals -- tests that are written inside-out
-- White box: tests where you don't care about the internals -- tests that are written outside-in
+- Black box: when you care about the internals -- tests written inside-out
+- White box: when you don't care about the internals -- testing written outside-in
 
 ## Runner
 
-Mocha
+- Mocha
 
 ## Assertion Library
 
-Chai
+- Chai
 
 ## Linter
 
-- ESLint
-- TSLint
+- ESLint?
+- TSLint?
 
 # Infrastructure
 
