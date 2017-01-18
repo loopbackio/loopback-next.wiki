@@ -22,3 +22,5 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 
 - Travis for Mac/Linux
 - AppVeyor for Windows
+
+Both free for open source projects. Best to use since they are freely scalable and do not require a CI team to maintain for us.
