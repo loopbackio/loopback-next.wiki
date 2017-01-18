@@ -20,8 +20,8 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 
 ## Linter
 
-- ESLint?
-- TSLint?
+- ? ESLint
+- ? TSLint
 
 # Infrastructure
 
