@@ -7,17 +7,17 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 
 ## Interface
 
-- ? Use TDD interface (suite/suiteSetup/setup/test/teardown/suiteTeardown) for black-box testing
-- ? Use BDD interface (describe/context/before/beforeEach/it/after/afterEach) for white-box testing
+- :checkered_flag: Use TDD interface (suite/suiteSetup/setup/test/teardown/suiteTeardown) for black-box testing ?
+- :checkered_flag: Use BDD interface (describe/context/before/beforeEach/it/after/afterEach) for white-box testing ?
 
 ## Runner
 
-- mocha
+- :checkered_flag: mocha
 
 ## Assertion Library
 
-- chai :checkered_flag: 
-- dirty-chai :checkered_flag: 
+- :checkered_flag: chai
+- :checkered_flag: dirty-chai
 
 ## Linter
 
