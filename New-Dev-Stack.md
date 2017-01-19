@@ -7,7 +7,8 @@ For now this is a scratch pad to jot down notes as we are implementing/refactori
 | TypeScript  | Scalable JavaScript                                           |
 | VS Code     | IDE / dev tooling platform                                    |
 | Gherkin     | Feature description                                           |
-| Mocha       | Unit Tests + BDD                                              |
+| Mocha       | Test runner for both black/white-box tests                    |
+| Chai+friends| Assertion library for both black/white-box tests              |
 | Lerna.js    | module development / monorepo management / release tooling    |
 | Travis      | Main CI                                                       |
 | ts-node     | TypeScript execution environment for node (no build required) |
