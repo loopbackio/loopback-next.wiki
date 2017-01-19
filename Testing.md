@@ -1,3 +1,6 @@
+- [Architecture](https://github.com/strongloop/loopback-next/wiki/Testing#architecture)
+- [Infrastructure](https://github.com/strongloop/loopback-next/wiki/Testing#infrastructure)
+
 # Architecture
 
 Test types (acceptance, functional, integration, unit, etc) are always ambiguous categories and what falls under what always ends up being different depending on who you're speaking to. To simplify the organization for developer scalability reasons, we structure the `test` directory into two directories: `test/black-box` and `test/white-box` which are unambiguous.
