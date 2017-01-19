@@ -34,3 +34,7 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 - [?] AppVeyor for Windows
 
 Both free for open source projects. Best to use since they are freely scalable and do not require a CI team to maintain for us. In addition, the infrastructure settings can be configured from simple manifests that are version controlled along with the project (ie. travis.yml, etc).
+
+## Edge cases
+
+Of course we will need some servers for cases where travis alone is not enough. We should dogfood bluemix (and possibly the tools to help us deploy to bluemix to scaffold cloud instances in those cases) and set up our own managed servers.
