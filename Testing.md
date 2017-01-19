@@ -10,7 +10,7 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 
 ## Interface
 
-To make the intent obvious, we write tests for black-box/white-box using different testing interfaces:
+To make the intent obvious, we write tests for `black-box/white-box` using different testing interfaces:
 
 - [x] Use TDD interface (suite/suiteSetup/setup/test/teardown/suiteTeardown) for black-box testing
 - [x] Use BDD interface (describe/context/before/beforeEach/it/after/afterEach) for white-box testing
