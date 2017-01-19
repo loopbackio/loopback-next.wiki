@@ -12,16 +12,17 @@ Test types (acceptance, functional, integration, unit, etc) are always ambiguous
 
 ## Runner
 
-- Mocha
+- mocha
 
 ## Assertion Library
 
-- Chai
+- chai :checkered_flag: 
+- dirty-chai :checkered_flag: 
 
 ## Linter
 
-- ? ESLint
-- ? TSLint
+- ? eslint
+- ? tslint
 
 # Infrastructure
 
