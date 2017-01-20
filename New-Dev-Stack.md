@@ -51,32 +51,10 @@ Basic module test structure:
     /support.ts
 ```
 
-### Typings
-
-The `typings` CLI is aliased at the root `loopback-next` package.json script. See the updated example below for how to use
+### TypeScript Definitions
 
 ```
-# Install Typings CLI utility as part of the root package
-cd loopback-next
-npm install
-
-# Search for definitions.
-# note the `npm run` prefix
-npm run typings search cucumber
-
-# Find a definition by name.
-npm run typings search --name react
-
-# If you use the package as a module:
-# Install non-global typings (defaults to "npm" source, configurable through `defaultSource` in `.typingsrc`).
-npm run typings install debug --save
-
-# Search and install by version.
-npm run typings info env~node --versions
-npm run typings install env~node@0.10 --global --save
-
-# Install typings from a particular source (use `<source>~<name>` or `--source <source>`).
-npm run typings install env~atom --global --save
-npm run typings install bluebird --source npm --save
+# just install the @types def package
+npm install --save-dev @types/node
 ```
 
