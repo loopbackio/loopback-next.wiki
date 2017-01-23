@@ -42,7 +42,7 @@ To make the intent obvious, we write tests for `black-box/white-box` using diffe
 - [?] Travis for Mac/Linux
 - [?] AppVeyor for Windows
 
-Both free for open source projects. Best to use since they are freely scalable and do not require a CI team to maintain for us. In addition, the infrastructure settings can be configured from simple manifests that are version controlled along with the project (ie. travis.yml, etc).
+Both free for open source projects. Best to use since they are freely scalable and do not require a CI team to maintain for us (we need to build expertise in our own CI system). In addition, the infrastructure settings can be configured from simple manifests that are version controlled along with the project (ie. travis.yml, etc).
 
 ## Edge cases
 
