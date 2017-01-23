@@ -5,8 +5,8 @@
 
 Test types (acceptance, functional, integration, unit, etc) are always ambiguous categories and what falls under what always ends up being different depending on who you're speaking to. To simplify the organization for developer scalability reasons, we structure the `test` directory into two directories: `test/black-box` and `test/white-box` which are unambiguous.
 
-- Black box: when you care about the internals -- tests written inside-out
-- White box: when you don't care about the internals -- testing written outside-in
+- White box: when you care about the internals -- tests written inside-out
+- Black box: when you don't care about the internals -- testing written outside-in
 
 ## Interface
 
