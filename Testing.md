@@ -5,15 +5,15 @@
 
 Test types (acceptance, functional, integration, unit, etc) are always ambiguous categories and what falls under what always ends up being different depending on who you're speaking to. To simplify the organization for developer scalability reasons, we structure the `test` directory into two directories: `test/black-box` and `test/white-box` which are unambiguous.
 
-- White box: when you care about the internals -- tests written inside-out
-- Black box: when you don't care about the internals -- testing written outside-in
+- White box: when you don't care about the internals -- testing written outside-in
+- Black box: when you care about the internals -- tests written inside-out
 
 ## Interface
 
 To make the intent obvious, we write tests for `black-box/white-box` using different testing interfaces:
 
-- [x] Use TDD interface (suite/suiteSetup/setup/test/teardown/suiteTeardown) for black-box testing
-- [x] Use BDD interface (describe/context/before/beforeEach/it/after/afterEach) for white-box testing
+- [x] Use TDD interface (suite/suiteSetup/setup/test/teardown/suiteTeardown) for white-box testing
+- [x] Use BDD interface (describe/context/before/beforeEach/it/after/afterEach) for black-box testing
 
 ## Runner
 
