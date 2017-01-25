@@ -8,7 +8,7 @@
 - repositories
 - controllers
 - models
-- [ ] Confirm feature files with everyone (ie. Raymond/stakeholders)
+- [ ] Confirm feature files with everyone (ie. Raymond/stakeholders) -- Ritch
 
 #170125
 - [x] Landed bootstrapping feature + tests -- Pair Ritch/Simon
