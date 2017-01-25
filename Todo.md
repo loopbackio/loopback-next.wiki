@@ -3,13 +3,13 @@
 #170126
 - [ ] Clean up test sugar APIs (given, when, then) -- Simon
 - [ ] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
-- [ ] Write features files -- Ritch
+- [ ] Write features files -- Ritchie
 - containers
 - repositories
 - controllers
 - models
-- [ ] Confirm feature files with everyone (ie. Raymond/stakeholders) -- Ritch
+- [ ] Confirm feature files with everyone (ie. Raymond/stakeholders) -- Ritchie
 
 #170125
-- [x] Landed bootstrapping feature + tests -- Pair Ritch/Simon
-- [x] Fix build speed via --fast flag for ts-node Pair Ritch/Simon
+- [x] Landed bootstrapping feature + tests -- Pair Ritchie/Simon
+- [x] Fix build speed via --fast flag for ts-node -- Pair Ritchie/Simon
