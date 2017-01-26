@@ -25,6 +25,12 @@ To make the intent obvious, we write tests for `black-box/white-box` using diffe
 - Extra complexity in hooking up feature files to step definition feels is WOT, we really just need flushed out requirements up front
 - Keep the concept of feature files (user stories with scenarios up front), but simply write our tests in mocha instead (flush requirements in feature files, but skip the wiring to step defs and manually write tests using BDD interface provided in mocha)
 - Keep feature files alongside tests (organized into the same dirs for reference)
+- [x] mocha-gherkin
+- Simple, works great
+- 1 star, someone's side project
+- May end up creating our own, but for now this is good enough
+- May end up creating a reverse feature file generator to print out features for stakeholder discussions (might be able to do this is .only flags and io redirection to flat files with the current lib)
+- Keep using to flush what we require from a bdd lib/runner
 
 ## Assertion Library
 
