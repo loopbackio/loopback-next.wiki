@@ -1,5 +1,6 @@
 - [ ] Implement the feature files
-- [ ] Create a wiki for build build runner (gulp vs npm scripts/crossplatform etc)
+- [ ] Spike on build system candidates
+- Output is wiki page for thoughts, reasoning candidates
 
 ## Sprint 28
 
