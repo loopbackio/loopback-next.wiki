@@ -5,6 +5,7 @@
 ## Sprint 28
 
 #170126
+- [x] Integrate test double library (sinon) -- Simon
 - [x] Clean up test using sugar APIs (given, when, then, etc) -- Simon
 - Reorganize test setup
 - [x] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
