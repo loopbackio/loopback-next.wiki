@@ -6,7 +6,7 @@
 
 #170126
 - [x] Clean up test using sugar APIs (given, when, then, etc) -- Simon
-- Cleaning up test structure
+- Reorganize test setup
 - [x] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
 - Fix tsconfig inheritance + baseUrl settings
 - Bug in `ts-node`, doesn't work with TS's `baseUrl/path properties`, see https://github.com/TypeStrong/ts-node/issues/138
