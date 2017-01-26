@@ -5,8 +5,12 @@
 ## Sprint 28
 
 #170126
-- [ ] Clean up test sugar APIs (given, when, then) -- Simon
-- [ ] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
+- [x] Clean up test using sugar APIs (given, when, then, etc) -- Simon
+- Cleaning up test structure
+- [x] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
+- Fix tsconfig inheritance + baseUrl settings
+- Bug in `ts-node`, doesn't work with TS's `baseUrl/path properties`, see https://github.com/TypeStrong/ts-node/issues/138
+  - Got it working 3rd party dep `tsconfig-paths`
 - [ ] Write features files -- Ritchie
 - containers
 - repositories
