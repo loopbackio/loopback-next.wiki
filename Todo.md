@@ -6,7 +6,7 @@
 
 #170126
 - [x] Integrate test double library (sinon) -- Simon
-- [x] Integreate mocha-gherkin sugar APIs (Feature, Scenario, Given, When, Then, etc) -- Simon
+- [x] Integreate mocha-gherkin sugar APIs (Feature, Scenario, Given, When, Then, And) -- Simon
 - [x] Reorganize test setup
 - [x] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
 - Fix tsconfig inheritance + baseUrl settings
