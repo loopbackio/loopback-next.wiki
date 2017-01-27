@@ -1,3 +1,3 @@
 - Code over debates (less talk more code early on, discuss after trying out a concept)
 - UX first (choose the easier path for end users over all other possible choices)
-- Minimal typing + "good enough" readability (to prevent flame war debates)
+- Minimal typing + "good enough" readability (to prevent flame war debates) -- https://github.com/Microsoft/vscode/blob/master/tslint.json
