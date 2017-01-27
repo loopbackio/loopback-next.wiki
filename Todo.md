@@ -9,9 +9,9 @@
 - [ ] tslint integ
 - [ ] individual black-box/white-box tasks for vscode for each package/cross package
 
-##sprint 28
+## Sprint 28
 
-#170127
+# 170127
 - [ ] Write features files -- Ritchie
 - containers
 - repositories
@@ -19,7 +19,7 @@
 - models
 - [ ] confirm feature files with stakeholders -- Ritchie
 
-#170126
+# 170126
 - [x] integ test double library (sinon) -- Simon
 - [x] integ mocha-gherkin sugar APIs (Feature, Scenario, Given, When, Then, And) -- Simon
 - [x] refac test setup
@@ -28,6 +28,6 @@
 - got it working with 3rd party dep `tsconfig-paths`
 - see https://github.com/TypeStrong/ts-node/issues/138  
 
-#170125
+# 170125
 - [x] landed bootstrapping feature + tests -- Ritchie/Simon
 - [x] fix build speed via --fast flag for ts-node -- Ritchie/Simon
