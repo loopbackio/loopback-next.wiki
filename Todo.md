@@ -1,14 +1,16 @@
-- [ ] Implement the feature files -- Simon/Ritch
-- [ ] Spike on build system candidates (gulp/webpack)
-- Output is wiki page for thoughts, reasoning candidates
-- [ ] CI - Travis (can't do till public anyways) -- Simon
-- [ ] CI - Appveyor
+- [ ] ci.appveyor integ
+- [ ] ci.appveyor setup
+- [ ] impl the feature files
+- [ ] spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
+- [ ] ci.travis integ
+- [ ] ci.travis setup (blocked, repo needs to be public)
+- [ ] test watcher integ (spike)
+- [ ] impl container feature
+- [ ] tslint integ
 
 ## Sprint 28
 
 #170127
-- [ ] Test watcher integration (spike) -- Simon
-- [ ] Implement container feature -- Simon
 - [ ] Write features files -- Ritchie
 - containers
 - repositories
@@ -24,7 +26,6 @@
 - Fix tsconfig inheritance + baseUrl settings
 - Bug in `ts-node`, doesn't work with TS's `baseUrl/path properties`, see https://github.com/TypeStrong/ts-node/issues/138
   - Got it working 3rd party dep `tsconfig-paths`
-
 
 #170125
 - [x] Landed bootstrapping feature + tests -- Ritchie/Simon
