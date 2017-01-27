@@ -43,7 +43,7 @@ Basic module test structure:
       /listen.feature
     /steps
       /listen.ts
-  /int
+  /integration
    /support
    /features
   /unit
