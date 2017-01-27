@@ -2,4 +2,4 @@
 - UX first (choose the easier path for end users over all other possible choices)
 - Copy Microsoft (to prevent flame war debates), small committee (of 3 people) for final decision
 - No classes unless necessary (ie. no useless wrapper classes just to make things work)
-- Promote compile time errors over run time errors when possible
+- Promote compile time errors over run time errors when possible (ie. DI over service locators)
