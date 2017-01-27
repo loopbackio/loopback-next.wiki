@@ -7,6 +7,7 @@
 - [ ] test watcher integ (spike)
 - [ ] impl container feature
 - [ ] tslint integ
+- [ ] individual black-box/white-box tasks for vscode for each package
 
 ## Sprint 28
 
