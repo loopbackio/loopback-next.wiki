@@ -11,6 +11,11 @@
 
 ## Sprint 28
 
+# 170128
+
+- Lengthy discussion/pairing session with Ritch on artifacts and container scopes
+  - Decided to continue thinking over the weekend and come back at it on monday
+
 # 170127
 - [ ] Write features files -- Ritchie
 - containers
