@@ -15,6 +15,13 @@
 
 - Lengthy discussion/pairing session with Ritch on artifacts and container scopes
   - Decided to continue thinking over the weekend and come back at it on monday
+  - Debating on the current list of artifacts and how they tie together
+    - Application
+    - Controllers
+    - Models
+    - Collections
+    - Services
+    - Connectors
 
 # 170127
 - [ ] Write features files -- Ritchie
