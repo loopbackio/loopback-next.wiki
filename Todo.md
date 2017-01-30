@@ -8,6 +8,8 @@
 - [ ] impl container feature
 - [ ] tslint integ
 - [ ] individual black-box/white-box tasks for vscode for each package/cross package
+- [ ] (?) setup Coveralls integration for continuous code coverage
+- [ ] (?) setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages)
 
 ## Sprint 28
 
