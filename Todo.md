@@ -12,10 +12,14 @@
 
 ## Sprint 28
 
-# 170130
+# 170131
+
 - [ ] Integrate TSLint -- Simon
-- Create working prototype -- Ritchie
-- Go over prototype design -- Ritchie/Simon
+
+# 170130
+
+- [x] Create working prototype -- Ritchie
+- [x] Go over prototype design -- Ritchie/Simon
 
 # 170128
 
