@@ -1,16 +1,14 @@
-> Please add new items to the top of the list instead of the bottom (we prioritize items to work on from the bottom up)
-
-- [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
-- [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
-- [ ] Appveyor integration
-- [ ] Appveyor setup
+- [ ] Individual black-box/white-box tasks for vscode for each package/cross package
+- [ ] Test watcher integration (spike)
+- [ ] Implement container feature
 - [ ] Implement the feature files
 - [ ] Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
 - [ ] Travis integration
 - [ ] Travis setup (blocked, repo needs to be public)
-- [ ] Test watcher integration (spike)
-- [ ] Implement container feature
-- [ ] Individual black-box/white-box tasks for vscode for each package/cross package
+- [ ] Appveyor integration
+- [ ] Appveyor setup
+- [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
+- [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
 
 ## Sprint 28
 
