@@ -23,7 +23,7 @@
   - [ ] Convert current setup to LB3 setup with test/acceptance+integration+unit+support
 - [x] Discuss spike outcome with Ritch -- Simon
   - Decided to scrap inversify as we don't need all the features
-  - Going to roll our own "container" like structure named "context" (to prevent confusion with DI containers)
+  - Going to roll our own container-like structure named "context" (to prevent confusion with DI containers)
     - Very basic subset of DI/service locator-like features to manage object lifecycle (bind*/get/set/list)
 
 - [x] Update lerna to 2.0.0-beta.36 -- Simon
