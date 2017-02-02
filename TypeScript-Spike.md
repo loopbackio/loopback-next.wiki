@@ -35,6 +35,12 @@ Cons
  - Some tooling is flaky (eg. vs code on mac os sierra)
  - Sooooo many classes / much more Java like (in the bad sense)
 
+Additional concerns from https://github.com/strongloop/loopback-next/issues/6
+
+ - [ ] We want 3rd party packages to be able to contribute models/controllers. How to handle access to base Model/Class from those packages? See https://github.com/strongloop/loopback-next/issues/6#issuecomment-272437653
+ - [ ] Are static methods inherited in ES6/TypeScript classes? In the current design, most data-access methods are static, i.e. MyModel.create, and inherited from base PersistedModel.
+ - [ ] What is the performance impact of using async/await and Promises in TypeScript, compared to vanilla callbacks and Bluebird?
+
 ### **Userland**
 
 Pros
