@@ -20,6 +20,7 @@
 - [x] Discuss spike outcome with Ritch -- Simon
   - Decided to scrap inversify as we don't need all the features
   - Going to roll our own "container" like structure named "context" (to prevent confusion with DI containers)
+    - Very basic subset of DI-like features to manage object lifecycle (bind*/get/set/list)
   - [ ] Create a prototype implementation of context+application -- Simon
   - [ ] Update domain model with context + req context -- Ritch
 
