@@ -12,9 +12,25 @@
 
 ## Sprint 28
 
+# 170202
+
+- [ ] Refactor test setup
+  - [ ] Convert current setup to LB3 setup with test/acceptance+integration+unit+support
+- [ ] Fix failing tests on master
+- [x] Discuss spike outcome with Ritch -- Simon
+  - Decided to scrap inversify as we don't need all the features
+  - Going to roll our own "container" like structure named "context" (to prevent confusion with DI containers)
+  - [ ] Create a prototype implementation of context+application -- Simon
+
+# 170201
+
+- Spike on inversify + application.js -- Simon
+- Make tests pass -- Simon
+
 # 170131
 
-- [ ] Integrate TSLint -- Simon
+- Meeting with Ritch/Raymond on design
+- More debates
 
 # 170130
 
