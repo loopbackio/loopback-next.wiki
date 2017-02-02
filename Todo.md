@@ -21,6 +21,7 @@
   - Decided to scrap inversify as we don't need all the features
   - Going to roll our own "container" like structure named "context" (to prevent confusion with DI containers)
   - [ ] Create a prototype implementation of context+application -- Simon
+  - [ ] Update domain model with context + req context -- Ritch
 
 # 170201
 
