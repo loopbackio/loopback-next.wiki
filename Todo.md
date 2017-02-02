@@ -23,6 +23,7 @@
     - Very basic subset of DI-like features to manage object lifecycle (bind*/get/set/list)
   - [ ] Create a prototype implementation of context+application -- Simon
   - [ ] Update domain model with context + req context -- Ritch
+- Update lerna to 2.0.0-beta.36 -- Simon
 
 # 170201
 
