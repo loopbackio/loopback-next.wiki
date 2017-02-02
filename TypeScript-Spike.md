@@ -34,6 +34,7 @@ Cons
  - Major refactor / rewrites required
  - Some tooling is flaky (eg. vs code on mac os sierra)
  - Sooooo many classes / much more Java like (in the bad sense)
+ - Missing typings for `dirty-chai` - see https://github.com/prodatakey/dirty-chai/issues/21
 
 Additional concerns from https://github.com/strongloop/loopback-next/issues/6
 
