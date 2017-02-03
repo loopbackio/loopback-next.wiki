@@ -6,6 +6,11 @@ Legend:
 - [x] = Decided
 - [ ] = Undecided
 
+# Principles
+
+- Tests are easy to find (organized in a logical fashion that makes it easy for anyone to understand without having to refer to any form of documentation)
+- Layout is consistent across all LoopBack-related packages (no individual nuances between packages unless absolutely necessary)
+
 # Architecture
 
 - `test/acceptance` in each package for acceptance tests
