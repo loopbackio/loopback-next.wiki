@@ -16,7 +16,7 @@ Legend:
 
 ## Language
 
-- [x] `typescript` (all files end with `.ts`)
+- [x] `typescript` (all test files end with `.ts`)
 - [x] `ts-node` (to support JIT compilation for development)
 
 ## Interface
