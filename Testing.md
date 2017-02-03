@@ -10,7 +10,7 @@
 - `test/integration` in each package for integration tests
 - `test/unit` in each package for unit tests
 
-> How we organize the subdirs will be clearly documented later, still working out through discussions.
+> How we organize the subdirs will be clearly documented later, still working it out through discussions.
 
 ## Language
 
