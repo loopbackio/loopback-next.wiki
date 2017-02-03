@@ -21,8 +21,8 @@ Legend:
 
 ## Interface
 
-- [x] `mocha`'s BDD (describe, context, it, etc)
-- [x] `chai`'s BDD (expect)
+- [x] `mocha`'s BDD (`describe`, `context`, `it`, etc)
+- [x] `chai`'s BDD (`expect`)
 
 ## Runner
 
