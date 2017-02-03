@@ -10,7 +10,7 @@ Legend:
 
 - Tests are easy to find (organized in a logical fashion that makes it easy for anyone to understand without having to refer to any form of documentation)
 - Layout is consistent across all LoopBack-related packages (no individual nuances between packages unless absolutely necessary)
-- Enforce best practices at the start and beyond (do not let code land that messes up test dir structure/layout, refactor ASAP for edge cases)
+- Enforce best practices from the start and beyond (do not let code land that messes up test dir structure/layout, refactor ASAP for edge cases)
 
 # Architecture
 
