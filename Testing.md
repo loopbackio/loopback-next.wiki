@@ -1,6 +1,8 @@
 - [Architecture](https://github.com/strongloop/loopback-next/wiki/Testing#architecture)
 - [Infrastructure](https://github.com/strongloop/loopback-next/wiki/Testing#infrastructure)
 
+Legend:
+
 - [x] = Decided
 - [ ] = Undecided
 
