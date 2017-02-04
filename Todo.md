@@ -10,12 +10,16 @@
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
 - [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
 
+## Sprint 29
+
+- [ ] Create a prototype implementation of context+application -- Simon
+- [ ] Update domain model with context + req context -- Ritch
+
 ## Sprint 28
 
 # 170203
 
-- [ ] Create a prototype implementation of context+application -- Simon
-- [ ] Update domain model with context + req context -- Ritch
+- Discuss/pair program domain model with Ritch
 
 # 170202
 
