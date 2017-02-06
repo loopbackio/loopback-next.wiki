@@ -1,7 +1,14 @@
+## Both fronts
+- [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
+- [ ] Document feature based workflow in wiki article -- Simon
 
+## Application front
+- [ ] Implement context.js -- Simon/Ritch
+- [ ] Implement application.js -- Simon/Ritch
+
+## Testing front
+- [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
 - [ ] Test watcher integration (spike)
-- [ ] Implement container feature
-- [ ] Implement the feature files
 - [ ] Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
 - [ ] Travis integration
 - [ ] Travis setup (blocked, repo needs to be public)
@@ -17,6 +24,10 @@
 - [ ] Update domain model with context + req context -- Ritch
 
 ## Sprint 28
+
+# 170206
+
+- Clean up above todo list with @ritch
 
 # 170203
 
