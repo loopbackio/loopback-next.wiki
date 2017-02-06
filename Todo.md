@@ -1,4 +1,4 @@
-- [ ] Individual black-box/white-box tasks for vscode for each package/cross package
+
 - [ ] Test watcher integration (spike)
 - [ ] Implement container feature
 - [ ] Implement the feature files
@@ -21,6 +21,7 @@
 # 170203
 
 - Discuss/pair program domain model with Ritch
+- [x] Individual (scoped) tasks for vscode for each package
 
 # 170202
 
