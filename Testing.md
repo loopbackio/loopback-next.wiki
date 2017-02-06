@@ -5,7 +5,7 @@
 Legend:
 
 - [x] = Decided
-- [ ] = Undecided
+- [?] = Undecided
 
 # Principles
 
@@ -42,12 +42,13 @@ Legend:
 - [x] `dirty-chai`
 - [ ] `chai-as-promised`
 
-## Linter
-
-- [?] `eslint`
-- [?] `tslint`
-
 # Development
+
+## Coding standards
+
+- [?] editorconfig
+- [?] ESLint
+- [?] TSLint
 
 ## IDE
 
