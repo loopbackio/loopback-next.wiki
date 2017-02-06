@@ -52,7 +52,7 @@ Legend:
 ## IDE
 
 - [x] VS Code as first-class citizen
-- Common tasks set up OOB and with repo source code so users can simply clone and get the same experience
+- Common tasks(.json) set up OOB and with repo source code so users can simply clone and get the same experience
   - `task run install dependencies`
   - `task run install loopback|* dependencies`
   - `task run tests`
