@@ -1,4 +1,5 @@
 - [Architecture](https://github.com/strongloop/loopback-next/wiki/Testing#architecture)
+- [Development](https://github.com/strongloop/loopback-next/wiki/Testing#development)
 - [Infrastructure](https://github.com/strongloop/loopback-next/wiki/Testing#infrastructure)
 
 Legend:
@@ -45,6 +46,19 @@ Legend:
 
 - [?] `eslint`
 - [?] `tslint`
+
+# Development
+
+## IDE
+
+- [x] VS Code as first-class citizen
+- Common tasks set up OOB and with repo source code so users can simply clone and get the same experience
+  - `task run install dependencies`
+  - `task run install loopback|* dependencies`
+  - `task run tests`
+  - `task run loopback|* tests`
+  - `task remove dependencies`
+  - Each of the above are mapped to lerna commands
 
 # Infrastructure
 
