@@ -1,33 +1,46 @@
 ## Both fronts
 - [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
+  - This should happen AFTER @raymondfeng release his blog
 - [ ] Document feature based workflow in wiki article -- Simon
 
 ## Application front
-- [ ] Implement context.js -- Simon/Ritch
-- [ ] Implement application.js -- Simon/Ritch
+- [ ] Artifact loading
+- [ ] Artifact writer
+- [ ] Multiple servers
+  - HTTP + HTTPS
+  - Bootstrapping
+  - Shutdown
 
 ## Testing front
-- [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
-- [ ] Test watcher integration (spike)
-- [ ] Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
-- [ ] Travis integration
+- [ ] Travis integration (is a blocker to other production grade dev such as application.js)
 - [ ] Travis setup (blocked, repo needs to be public)
-- [ ] Appveyor integration
-- [ ] Appveyor setup
+- [ ] Spike into speeding up dev/test times
+- [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
+- [ ] Test watcher integration (spike) -- Simon
+- [ ] Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
+- [ ] Appveyor integration/setup
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
 - [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
-- [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/
 
-## Sprint 29
 
-- [ ] Create a prototype implementation of context+application -- Simon
-- [ ] Update domain model with context + req context -- Ritch
+## Sprint 29 - Application/context
+
+- [ ] Task to @rmg regarding private travis for now -- Simon
+- [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- Simon/Ritch
+- [ ] Production grade implement of Application/context
+- [ ] Context/Dynamic binding
+  - Service locator
+- [ ] Routing
+  - Controller
+
 
 ## Sprint 28
 
 # 170206
 
-- Clean up above todo list with @ritch
+- [x] Create a prototype (strawman) implementation of context+application -- Simon/Ritch
+- [x] Clean up above todo list with @ritch
+- [x] Update domain model with context + req context -- Ritch
 
 # 170203
 
