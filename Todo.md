@@ -9,6 +9,7 @@
 - [ ] Appveyor setup
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
 - [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
+- [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/
 
 ## Sprint 29
 
