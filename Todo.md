@@ -17,7 +17,6 @@
 ## Testing front
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
 - [ ] Travis setup (blocked, repo needs to be public)
-- [ ] Spike into speeding up dev/test times
 - [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
 - [ ] Test watcher integration (spike) -- Simon
 - [ ] Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
@@ -25,14 +24,15 @@
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
 - [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
 
-
 ## Sprint 29 - Application/context
 
 - [ ] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
-- [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Context bindings -- @ritch+superkhau
+- [ ] 3 Spike into speeding up dev/test times -- @superkhau
 - [ ] Routing/controllers -- @bajtos
+- [ ] Make some design choices around ORM, end with design doc -- @raymondfeng
+- [ ] Production grade implementation of application/context -- @ritch+superkhau
 
 ## Sprint 28
 
