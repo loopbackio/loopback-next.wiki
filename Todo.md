@@ -2,7 +2,8 @@
 
 ## Both fronts
 - [ ] Initial blog/announcment -- @raymondfeng
-- high level from the programming model
+- High level from the programming model
+- Defer till next sprint (noted on Feb. 7)
 - [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
   - This should happen AFTER @raymondfeng release his blog
 - [ ] Document feature based workflow in wiki article -- Simon
@@ -26,6 +27,7 @@
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
 - [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
 
+## Sprint 30 - Model graph/ORM
 ## Sprint 29 - Application/context
 
 - [ ] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
