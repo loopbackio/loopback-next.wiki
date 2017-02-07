@@ -1,4 +1,4 @@
-> Items are listed in priority order, do not shift items around without talking to @ritch
+> Items are listed in priority order, do not shift items around without speaking to @ritch
 
 ## Both fronts
 - [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
