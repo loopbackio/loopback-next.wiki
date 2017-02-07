@@ -37,12 +37,13 @@
 
 # 170206
 
-- [x] Create a prototype (strawman) implementation of context+application -- @ritch+@superkhau
-- [x] Update domain model with context + req context -- @ritch
+- [x] Create feature files for Context with @ritch
 
 # 170203
 
-- Discuss/pair program domain model with Ritch
+- [x] Create a prototype (strawman) implementation of context+application -- @ritch+@superkhau
+- [x] Update domain model with context + req context -- @ritch
+- [x] Discuss/pair program domain model with Ritch
 - [x] Individual (scoped) tasks for vscode for each package
 
 # 170202
