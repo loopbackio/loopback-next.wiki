@@ -1,6 +1,8 @@
 > Items are listed in priority order, do not shift items around without speaking to @ritch
 
 ## Both fronts
+- [ ] Initial blog/announcment -- @raymondfeng
+- high level from the programming model
 - [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
   - This should happen AFTER @raymondfeng release his blog
 - [ ] Document feature based workflow in wiki article -- Simon
@@ -12,7 +14,7 @@
   - HTTP + HTTPS
   - Bootstrapping
   - Shutdown
-- ensure app can compile via tsc in addition to ts-node
+- Ensure app can compile via tsc in addition to ts-node
 
 ## Testing front
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
@@ -33,6 +35,7 @@
 - [ ] Routing/controllers -- @bajtos
 - [ ] Make some design choices around ORM, end with design doc -- @raymondfeng
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
+- [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
 ## Sprint 28
 
