@@ -27,13 +27,11 @@
 
 ## Sprint 29 - Application/context
 
-- [ ] Task to @rmg regarding private travis for now -- Simon
-- [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- Simon/Ritch
-- [ ] Production grade implement of Application/context
-- [ ] Context/Dynamic binding
-  - Service locator
-- [ ] Routing
-  - Controller
+- [1] Talk to @rmg regarding temporary private Travis -- @superkhau
+- [3] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @ritch+@superkhau
+- [ ] Production grade implementation of application/context -- @ritch+superkhau
+- [ ] Context bindings -- @ritch+superkhau
+- [ ] Routing/controllers -- @ritch+superkhau
 
 ## Sprint 28
 
