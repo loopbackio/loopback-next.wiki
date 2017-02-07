@@ -12,6 +12,7 @@
   - HTTP + HTTPS
   - Bootstrapping
   - Shutdown
+- ensure app can compile via tsc in addition to ts-node
 
 ## Testing front
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
