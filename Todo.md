@@ -27,11 +27,11 @@
 
 ## Sprint 29 - Application/context
 
-- [1] Talk to @rmg regarding temporary private Travis -- @superkhau
-- [3] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @ritch+@superkhau
-- [ ] Production grade implementation of application/context -- @ritch+superkhau
-- [ ] Context bindings -- @ritch+superkhau
-- [ ] Routing/controllers -- @ritch+superkhau
+- [ ] 1 Talk to @rmg regarding temporary private Travis -- @superkhau
+- [ ] 3 TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @ritch+@superkhau
+- [ ] 8 Production grade implementation of application/context -- @ritch+superkhau
+- [ ] 8 Context bindings -- @ritch+superkhau
+- [ ] 8 Routing/controllers -- @ritch+superkhau
 
 ## Sprint 28
 
