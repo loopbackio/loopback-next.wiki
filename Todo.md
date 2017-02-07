@@ -33,7 +33,7 @@
 - [ ] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
 - [ ] Context bindings -- @ritch+superkhau
-- [ ] 3 Spike into speeding up dev/test times -- @superkhau
+- [ ] Spike into speeding up dev/test times -- @superkhau
 - [ ] Routing/controllers -- @bajtos
 - [ ] Make some design choices around ORM, end with design doc -- @raymondfeng
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
