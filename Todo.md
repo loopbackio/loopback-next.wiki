@@ -1,3 +1,5 @@
+> Items are listed in priority order, do not shift items around without talking to @ritch
+
 ## Both fronts
 - [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
   - This should happen AFTER @raymondfeng release his blog
@@ -33,14 +35,12 @@
 - [ ] Routing
   - Controller
 
-
 ## Sprint 28
 
 # 170206
 
-- [x] Create a prototype (strawman) implementation of context+application -- Simon/Ritch
-- [x] Clean up above todo list with @ritch
-- [x] Update domain model with context + req context -- Ritch
+- [x] Create a prototype (strawman) implementation of context+application -- @ritch+@superkhau
+- [x] Update domain model with context + req context -- @ritch
 
 # 170203
 
