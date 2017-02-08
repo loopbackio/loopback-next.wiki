@@ -1,14 +1,6 @@
 > Items are listed in priority order, do not shift items around without speaking to @ritch
 
-## Both fronts
-- [ ] Initial blog/announcment -- @raymondfeng
-- High level from the programming model
-- Defer till next sprint (noted on Feb. 7)
-- [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
-  - This should happen AFTER @raymondfeng release his blog
-- [ ] Document feature based workflow in wiki article -- Simon
-
-## Application front
+## Application
 - [ ] Artifact loading
 - [ ] Artifact writer
 - [ ] Multiple servers
@@ -17,7 +9,17 @@
   - Shutdown
 - Ensure app can compile via tsc in addition to ts-node
 
-## Testing front
+## Community
+- [ ] Document feature based workflow in wiki article -- Simon
+
+## Marketing
+- [ ] Initial blog/announcment -- @raymondfeng
+- High level from the programming model
+- Defer till next sprint (noted on Feb. 7)
+- [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
+  - This should happen AFTER @raymondfeng release his blog
+
+## Testing
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
 - [ ] Travis setup (blocked, repo needs to be public)
 - [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
