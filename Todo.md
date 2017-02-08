@@ -29,6 +29,8 @@
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
 - [ ] Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
 
+---
+
 ## Sprint 30 - Model graph/ORM
 ## Sprint 29 - Application/context
 
