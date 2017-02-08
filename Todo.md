@@ -31,13 +31,19 @@
 ## Sprint 29 - Application/context
 
 - [ ] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
-- [ ] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
+- [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
 - [ ] Context bindings -- @ritch+superkhau
 - [ ] Spike into speeding up dev/test times -- @superkhau
 - [ ] Routing/controllers -- @bajtos
 - [ ] Make some design choices around ORM, end with design doc -- @raymondfeng
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
+
+## Sprint 29
+
+# 2017-02-08
+
+ - [x] Setup TSLint checks (Miroslav) - see https://github.com/strongloop/loopback-next/pull/35
 
 ## Sprint 28
 
