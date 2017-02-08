@@ -34,7 +34,7 @@
 ## Sprint 30 - Model graph/ORM
 ## Sprint 29 - Application/context
 
-- [ ] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
+- [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
 - [ ] Context bindings -- @ritch+superkhau
 - [ ] Spike into speeding up dev/test times -- @superkhau
