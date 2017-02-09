@@ -33,7 +33,8 @@
 ---
 
 ## Sprint 31 -
-## Sprint 30 - Model graph/ORM
+## Sprint 30 - Design Model graph/ORM
+## Sprint 29 -- Implement Application/Context
 
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
@@ -44,8 +45,6 @@
 - [ ] Make some design choices around ORM, end with design doc -- @raymondfeng
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
-
-## Sprint 29 -- Implement Application/Context
 
 ## 2017-02-09
 
