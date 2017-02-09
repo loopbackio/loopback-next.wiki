@@ -1,4 +1,4 @@
-**This list is subject to change and will be continually updated until we decide it is "good enough"**
+**This list is subject to change and will be continually updated until we decide things are "good enough"**
 
 # Principle-based discussions
 Please consider our [[principles|Principles]] before debating implementations.
