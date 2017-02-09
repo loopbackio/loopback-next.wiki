@@ -15,7 +15,7 @@ time (mocha --opts ../../test/mocha.opts test/unit/**/*.ts && mocha --opts ../..
 
 # npm i -g mocha &7 cd packages/loopback && npm i -D tsconfig-paths
 time mocha --opts ../../test/mocha.opts 'test/**/*.ts'
-# real	0m0.905s
+# real 0m0.905s
 ```
 
 /
