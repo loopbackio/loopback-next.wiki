@@ -1,3 +1,0 @@
-- Feature file
-- Create a story from the feature file
-- Estimate the story
