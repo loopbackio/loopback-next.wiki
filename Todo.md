@@ -45,17 +45,17 @@
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
+## Sprint 29 -- Implement Application/Context
+
 ## 2017-02-09
 
 - [x] Spike into speeding up dev/test times -- @superkhau
-
-## Sprint 29 -- Application/context
 
 ## 2017-02-08
 
  - [x] Setup TSLint checks (Miroslav) - see https://github.com/strongloop/loopback-next/pull/35
 
-# Sprint 28
+# Sprint 28 -- Design Application/Context
 
 ## 170206
 
