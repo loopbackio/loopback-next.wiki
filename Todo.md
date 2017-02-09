@@ -32,7 +32,7 @@
 
 ---
 
-# Sprint 29 - Implement Application/Context
+# Sprint 29 - Application/Context
 - Multiple module version loading -- @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
 - Context bindings -- @ritch+superkhau
@@ -55,7 +55,7 @@
 - Talk to @rmg regarding temporary private Travis/cis-jenkins - @bajtos
 - TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ - @bajtos
 
-# Sprint 28 - Design Application/Context
+# Sprint 28 - Prototype
 
 ## 170206
 - [x] Create feature files for Context - @ritch+@superkhau
