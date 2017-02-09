@@ -38,7 +38,7 @@ declare -a packages=('juggler' 'remoting' 'loopback')
 # test.sh
 # # !/usr/bin/env bash
 # #
-# # Simple script to manually run tests on all subpackages
+# # Simple script to manually run tests on all subpackages using multiple processes
 # for p in "${packages[@]}"; do
 #   echo $p
 #   mocha --opts test/mocha.opts "packages/$p/test/unit/**/*.ts" && \
@@ -52,6 +52,7 @@ time test.sh
 # test.sh
 # # !/usr/bin/env bash
 # #
+# # Simple script to manually run tests on all subpackages in a single process
 #
 # declare -a packages=('juggler' 'remoting' 'loopback')
 #
@@ -66,5 +67,4 @@ time test.sh
 
 time mocha --opts test/mocha.opts 'packages/**/test/**/*.ts'
 # real 0m0.989s
-
 ```
