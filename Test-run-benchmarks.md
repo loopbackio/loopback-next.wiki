@@ -9,9 +9,13 @@ time lerna run test --scope loopback
 time npm test
 # real 0m3.670s
 
-# npm i -g mocha && cd packages/loopback && npm i -D tsconfig-paths
+# npm i -g mocha && npm i -D tsconfig-paths
 time (mocha --opts ../../test/mocha.opts test/unit/**/*.ts && mocha --opts ../../test/mocha.opts test/integration/**/*.ts && mocha --opts ../../test/mocha.opts test/acceptance/**/*.ts)
 # real 0m2.006s
+
+# npm i -g mocha && npm i -D tsconfig-paths
+time (mocha --opts ../../test/mocha.opts 'test/unit/**/*.ts' 'test/integration/**/*.ts' 'test/acceptance/**/*.ts')
+# real 0m0.902s
 
 # npm i -g mocha && cd packages/loopback && npm i -D tsconfig-paths
 time mocha --opts ../../test/mocha.opts 'test/**/*.ts'
