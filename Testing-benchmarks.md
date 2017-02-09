@@ -6,14 +6,7 @@
 time lerna run test --scope loopback // real 0m4.236s
 
 // npm i -g mocha
-// cd packages/loopback && npm i -D tsconfig-paths
-time mocha --opts ../../test/mocha.opts test/**/*.ts // real 0m0.903s
-
+time (mocha --opts ../../test/mocha.opts test/unit/**/*.ts && mocha --opts ../../test/mocha.opts test/integration/**/*.ts && mocha --opts ../../test/mocha.opts test/acceptance/**/*.ts) // real	0m2.006s
 ```
 
 /
-
-```
-time tsc // real 0m1.423s
-time npm test // real 0m11.337s
-```
