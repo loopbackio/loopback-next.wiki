@@ -31,6 +31,7 @@ time npm test # without linting
 declare -a packages=('juggler' 'remoting' 'loopback')
 
 # Change --require ../../test/ts-node to --require test/ts-node in /test/mocha.opts
+# test.sh
 # # !/usr/bin/env bash
 # #
 # # Simple script to manually run tests on all subpackages
