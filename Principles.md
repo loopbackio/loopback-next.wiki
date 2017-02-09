@@ -2,7 +2,7 @@
 > [x] Decided
 > [ ] Undecided
 
-# Project-level
+# Project level
 - [x] Code over debates
   - Less talk, more code early on
   - Discuss after trying out a concept
@@ -13,7 +13,7 @@
   - Reduce barrier to entry
   - Choose end-user ux over other considerations when possible
 
-# Coding-level
+# Coding level
 - [ ] Linear Git history
   - Squash all commits before landing on master so we don't get extra merge commits
 - [ ] Use a similar convention to another large project (ie. Mircrosoft, Angular, etc)
