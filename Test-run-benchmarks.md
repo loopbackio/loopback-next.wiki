@@ -20,5 +20,5 @@ time (mocha --opts ../../test/mocha.opts test/unit/**/*.ts && mocha --opts ../..
 time lerna run test
 # real 0m8.046s
 
-time npm test # without "posttest": "npm run lint"
+time npm test # without linting
 # real 0m8.085s
