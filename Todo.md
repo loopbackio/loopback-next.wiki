@@ -4,9 +4,9 @@
 - [ ] Artifact loading
 - [ ] Artifact writer
 - [ ] Multiple servers
-  - HTTP + HTTPS
-  - Bootstrapping
-  - Shutdown
+- HTTP + HTTPS
+- Bootstrapping
+- Shutdown
 - [ ] Ensure app can compile via tsc in addition to ts-node
 
 ###### Community
