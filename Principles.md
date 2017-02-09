@@ -11,7 +11,7 @@
   - Get the facts first (ie. like benchmarks for example), then debate over the results of the findings
 - [x] Contributor-first
   - Reduce barrier to entry
-  - Choose end-user ux over other considerations when possible)
+  - Choose end-user ux over other considerations when possible
 
 # Coding-level
 - [ ] Linear Git history
