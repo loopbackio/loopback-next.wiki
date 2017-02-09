@@ -32,7 +32,6 @@
 
 ---
 
-# Sprint 30 - Design Model graph/ORM?
 # Sprint 29 - Implement Application/Context
 - Multiple module version loading -- @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
