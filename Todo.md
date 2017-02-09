@@ -50,8 +50,8 @@
 
 ## 2017-02-08
 - Setup TSLint checks, see https://github.com/strongloop/loopback-next/pull/35 - @bajtos
-- Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
-- TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
+- Talk to @rmg regarding temporary private Travis/cis-jenkins - @bajtos
+- TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ - @bajtos
 
 # Sprint 28 - Design Application/Context
 
