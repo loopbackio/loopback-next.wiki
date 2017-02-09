@@ -42,9 +42,10 @@
 
 ## 2017-02-10
 - Update current codebase to use fastest approach from test run benchmark spike - @superkhau
-- Figure out how to sync miroslav/raymond into the loop -- @superkhau
+- Figure out how to sync miroslav/raymond into the workflow -- @superkhau
   - https://github.com/strongloop/loopback-next/wiki/Workflow-considerations
   - @bajtos Feel free to edit that page with your ideas on async workflow
+- Add domain model image to wiki -- @ritch
 
 ## 2017-02-09
 - Spike for test run benchmarks - @superkhau
