@@ -32,9 +32,9 @@
 
 ---
 
-## Sprint 31 -
-## Sprint 30 - Design Model graph/ORM
-## Sprint 29 - Implement Application/Context
+# Sprint 31 -
+# Sprint 30 - Design Model graph/ORM
+# Sprint 29 - Implement Application/Context
 
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
