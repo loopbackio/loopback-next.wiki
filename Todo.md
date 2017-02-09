@@ -34,7 +34,6 @@
 
 # Sprint 30 - Design Model graph/ORM?
 # Sprint 29 - Implement Application/Context
-
 - Multiple module version loading -- @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
 - Context bindings -- @ritch+superkhau
@@ -44,16 +43,13 @@
 - Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
 ## 2017-02-10
-
 - Update current codebase to use fastest approach from test run benchmark spike - @superkhau
 
 ## 2017-02-09
-
 - Spike for test run benchmarks - @superkhau
 - Verify @rmg's temp CI setup - @superkhau
 
 ## 2017-02-08
-
 - Setup TSLint checks, see https://github.com/strongloop/loopback-next/pull/35 - @bajtos
 - Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
@@ -61,18 +57,15 @@
 # Sprint 28 - Design Application/Context
 
 ## 170206
-
 - [x] Create feature files for Context - @ritch+@superkhau
 
 ## 170203
-
 - [x] Create a prototype (strawman) implementation of context+application -- @ritch+@superkhau
 - [x] Update domain model with context + req context -- @ritch
 - [x] Discuss/pair program domain model with Ritch
 - [x] Individual (scoped) tasks for vscode for each package
 
 ## 170202
-
 - [x] Refactor test setup
   - [x] Convert current setup to LB3 setup with test/acceptance+integration+unit+support
   - https://github.com/strongloop/loopback-next/pull/30
@@ -82,23 +75,19 @@
     - Very basic subset of DI/service locator-like features to manage object lifecycle (bind*/get/set/list)
 - [x] Update lerna to 2.0.0-beta.36 -- Simon
 
-# 170201
-
+## 170201
 - Spike on inversify + application.js -- Simon
 - Make tests pass -- Simon
 
-# 170131
-
+## 170131
 - Meeting with Ritch/Raymond on design
 - More debates
 
-# 170130
-
+## 170130
 - [x] Create working prototype -- Ritchie
 - [x] Go over prototype design -- Ritchie/Simon
 
-# 170128
-
+## 170128
 - Lengthy discussion/pairing session with Ritch on artifacts and container scopes
   - Decided to continue thinking over the weekend and come back at it on monday
   - Debating on the current list of artifacts and how they tie together
@@ -109,7 +98,7 @@
     - Services
     - Connectors
 
-# 170127
+## 170127
 - [ ] Write features files -- Ritchie
 - Containers
 - Repositories
@@ -117,7 +106,7 @@
 - Models
 - [ ] Confirm feature files with stakeholders -- Ritchie
 
-# 170126
+## 170126
 - [x] Integrate test double library `sinon` -- Simon
 - [x] Integrate `mocha-gherkin` sugar APIs (Feature, Scenario, Given, When, Then, And) -- Simon
 - [x] Refactor test setup
@@ -126,6 +115,6 @@
 - Got it working with 3rd party dep `tsconfig-paths`
 - See https://github.com/TypeStrong/ts-node/issues/138  
 
-# 170125
+## 170125
 - [x] Landed bootstrapping feature and tests -- Ritchie/Simon
 - [x] Fix build speed via `--fast` flag for `ts-node` -- Ritchie/Simon
