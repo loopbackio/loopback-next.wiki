@@ -20,6 +20,7 @@
   - This should happen AFTER @raymondfeng release his blog
 
 ###### Testing
+- [ ] When I run tests from VS Code, I want the assertion failures to be clickable, so that I can quickly move from the error to the source code which produced the error.
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
 - [ ] Travis setup (blocked, repo needs to be public)
 - [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
