@@ -22,3 +22,23 @@ time lerna run test
 
 time npm test # without linting
 # real 0m8.085s
+
+#!/usr/bin/env bash
+declare -a packages=('juggler' 'remoting' 'loopback')
+
+# # !/usr/bin/env bash
+# #
+# # Simple script to manually run tests on all subpackages
+# for p in "${packages[@]}"; do
+#   echo $p
+#   mocha --opts test/mocha.opts "packages/$p/test/unit/**/*.ts" && \
+#   mocha --opts test/mocha.opts "packages/$p/test/integration/**/*.ts" && \
+#   mocha --opts test/mocha.opts "packages/$p/test/acceptance/**/*.ts"
+# done
+time test.sh
+# real 0m5.172s
+
+time mocha --opts test/mocha.opts 'packages/**/test/**/*.ts'
+# real 0m0.989s
+
+```
