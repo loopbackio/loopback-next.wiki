@@ -13,3 +13,12 @@ time npm test
 time (mocha --opts ../../test/mocha.opts test/unit/**/*.ts && mocha --opts ../../test/mocha.opts test/integration/**/*.ts && mocha --opts ../../test/mocha.opts test/acceptance/**/*.ts)
 // real 0m2.006s
 ```
+
+/
+
+```
+time lerna run test
+// real 0m8.046s
+
+time npm test (includes linting)
+// real	0m11.169s
