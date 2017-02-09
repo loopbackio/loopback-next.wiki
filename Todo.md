@@ -36,7 +36,7 @@
 
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
-- [ ]Multiple module version loading -- @bajtos
+- [ ] Multiple module version loading -- @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
 - [ ] Context bindings -- @ritch+superkhau
 - [ ] Routing/controllers -- @bajtos
