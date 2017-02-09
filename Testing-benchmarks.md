@@ -4,7 +4,6 @@
 
 ```
 time tsc // real 0m1.423s
-
 time npm test // real 0m11.337s
 ```
 
@@ -14,4 +13,5 @@ time npm test // real 0m11.337s
 // npm i -g mocha
 // npm i tsconfig-paths
 time mocha --opts ../../test/mocha.opts test/**/*.ts // real 0m0.903s
+lerna run test --scope loopback // real	0m4.715s
 ```
