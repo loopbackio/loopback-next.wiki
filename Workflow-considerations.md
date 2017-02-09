@@ -2,7 +2,7 @@
 
 # Principles
 
-Please consider our [principles] when bringing up topics for discussion
+Please consider our [[principles|Principles]] before debating topics.
 
 # Async workflow
 - We will all use this wiki + todo list as the source of truth for commitments/progress
