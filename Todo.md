@@ -1,8 +1,6 @@
 > Items are listed in priority order, do not shift items around without speaking to @ritch
 
-# Todos organized by aspects
-
-## Application
+###### Application
 - [ ] Artifact loading
 - [ ] Artifact writer
 - [ ] Multiple servers
@@ -11,17 +9,17 @@
   - Shutdown
 - Ensure app can compile via tsc in addition to ts-node
 
-## Community
+###### Community
 - [ ] Document feature based workflow in wiki article -- Simon
 
-## Marketing
+###### Marketing
 - [ ] Initial blog/announcment -- @raymondfeng
 - High level from the programming model
 - Defer till next sprint (noted on Feb. 7)
 - [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
   - This should happen AFTER @raymondfeng release his blog
 
-## Testing
+###### Testing
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
 - [ ] Travis setup (blocked, repo needs to be public)
 - [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
@@ -33,8 +31,8 @@
 
 ---
 
-# Sprint 30 - Model graph/ORM
-# Sprint 29 - Application/context
+## Sprint 31 -
+## Sprint 30 - Model graph/ORM
 
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
@@ -45,7 +43,9 @@
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
-# Sprint 29
+## 2017-02-09
+
+## Sprint 29 -- Application/context
 
 ## 2017-02-08
 
