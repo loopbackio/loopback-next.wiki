@@ -1,4 +1,4 @@
-# 170208
+# 2017-02-08
 
 Run from `/packages/loopback`
 
