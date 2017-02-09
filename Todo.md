@@ -1,4 +1,4 @@
-> Items are listed in priority order, do not shift items around without speaking to @ritch
+**Items are listed in priority order, do not shift items around without speaking to @ritch**
 
 ###### Application
 - [ ] Artifact loading
@@ -37,13 +37,14 @@
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
 - [ ] Context bindings -- @ritch+superkhau
-- [ ] Spike into speeding up dev/test times -- @superkhau
 - [ ] Routing/controllers -- @bajtos
 - [ ] Make some design choices around ORM, end with design doc -- @raymondfeng
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
 ## 2017-02-09
+
+- [x] Spike into speeding up dev/test times -- @superkhau
 
 ## Sprint 29 -- Application/context
 
