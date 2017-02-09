@@ -45,19 +45,23 @@
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
+## 2017-02-10
+
+- [x] Update current codebase to use fastest approach from speed up spike - @superkhau
+
 ## 2017-02-09
 
-- [x] Spike into speeding up dev/test times -- @superkhau
+- [x] Spike into speeding up dev/test times - @superkhau
 
 ## 2017-02-08
 
- - [x] Setup TSLint checks (Miroslav) - see https://github.com/strongloop/loopback-next/pull/35
+- [x] Setup TSLint checks, see https://github.com/strongloop/loopback-next/pull/35 - @bajtos
 
 # Sprint 28 - Design Application/Context
 
 ## 170206
 
-- [x] Create feature files for Context with @ritch
+- [x] Create feature files for Context - @ritch+@superkhau
 
 ## 170203
 
