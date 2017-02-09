@@ -10,7 +10,7 @@ time npm test
 # real 0m3.670s
 
 # npm i -g mocha && npm i -D tsconfig-paths
-time (mocha --opts ../../test/mocha.opts test/unit/**/*.ts && mocha --opts ../../test/mocha.opts test/integration/**/*.ts && mocha --opts ../../test/mocha.opts test/acceptance/**/*.ts)
+time (mocha --opts ../../test/mocha.opts 'test/unit/**/*.ts' && mocha --opts ../../test/mocha.opts 'test/integration/**/*.ts' && mocha --opts ../../test/mocha.opts 'test/acceptance/**/*.ts')
 # real 0m2.006s
 
 # npm i -g mocha && npm i -D tsconfig-paths
