@@ -48,6 +48,22 @@ declare -a packages=('juggler' 'remoting' 'loopback')
 time test.sh
 # real 0m5.172s
 
+# Change --require ../../test/ts-node to --require test/ts-node in /test/mocha.opts
+# test.sh
+# # !/usr/bin/env bash
+# #
+#
+# declare -a packages=('juggler' 'remoting' 'loopback')
+#
+# for p in "${packages[@]}"; do
+#   echo $p
+#   mocha --opts test/mocha.opts "packages/$p/test/unit/**/*.ts" \
+#     "packages/$p/test/integration/**/*.ts" \
+#     "packages/$p/test/acceptance/**/*.ts"
+# done
+time test.sh
+# real 0m2.069s
+
 time mocha --opts test/mocha.opts 'packages/**/test/**/*.ts'
 # real 0m0.989s
 
