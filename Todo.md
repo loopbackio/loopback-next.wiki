@@ -1,5 +1,7 @@
 > Items are listed in priority order, do not shift items around without speaking to @ritch
 
+# Todos organized by aspects
+
 ## Application
 - [ ] Artifact loading
 - [ ] Artifact writer
@@ -31,8 +33,8 @@
 
 ---
 
-## Sprint 30 - Model graph/ORM
-## Sprint 29 - Application/context
+# Sprint 30 - Model graph/ORM
+# Sprint 29 - Application/context
 
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
@@ -43,26 +45,26 @@
 - [ ] Production grade implementation of application/context -- @ritch+superkhau
 - [ ] Figure out how to sync miroslav/raymond into the loop -- @superkhau
 
-## Sprint 29
+# Sprint 29
 
-# 2017-02-08
+## 2017-02-08
 
  - [x] Setup TSLint checks (Miroslav) - see https://github.com/strongloop/loopback-next/pull/35
 
-## Sprint 28
+# Sprint 28
 
-# 170206
+## 170206
 
 - [x] Create feature files for Context with @ritch
 
-# 170203
+## 170203
 
 - [x] Create a prototype (strawman) implementation of context+application -- @ritch+@superkhau
 - [x] Update domain model with context + req context -- @ritch
 - [x] Discuss/pair program domain model with Ritch
 - [x] Individual (scoped) tasks for vscode for each package
 
-# 170202
+## 170202
 
 - [x] Refactor test setup
   - [x] Convert current setup to LB3 setup with test/acceptance+integration+unit+support
