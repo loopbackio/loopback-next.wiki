@@ -39,11 +39,12 @@
 - Routing/controllers -- @bajtos
 - Make some design choices around ORM, end with design doc -- @raymondfeng
 - Production grade implementation of application/context -- @ritch+superkhau
-- Figure out how to sync miroslav/raymond into the loop -- @superkhau
-
 
 ## 2017-02-10
 - Update current codebase to use fastest approach from test run benchmark spike - @superkhau
+- Figure out how to sync miroslav/raymond into the loop -- @superkhau
+  - https://github.com/strongloop/loopback-next/wiki/Workflow-considerations
+  - @bajtos Feel free to edit that page with your ideas on async workflow
 
 ## 2017-02-09
 - Spike for test run benchmarks - @superkhau
