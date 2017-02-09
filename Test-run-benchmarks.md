@@ -1,6 +1,6 @@
 # 170208
 
-Run from /packages/loopback
+Run from `/packages/loopback`
 
 ```
 time lerna run test --scope loopback
@@ -18,7 +18,7 @@ time mocha --opts ../../test/mocha.opts 'test/**/*.ts'
 # real 0m0.905s
 ```
 
-Run from /
+Run from `/`
 
 ```
 time lerna run test
