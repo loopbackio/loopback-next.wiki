@@ -4,7 +4,7 @@
 
 # Project-level
 - [x] Code over debates
-  - Less talk more code early on
+  - Less talk, more code early on
   - Discuss after trying out a concept
 - [x] Facts first
   - Do not bother debating without knowing the facts
