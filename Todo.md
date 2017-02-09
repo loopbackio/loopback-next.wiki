@@ -7,7 +7,7 @@
   - HTTP + HTTPS
   - Bootstrapping
   - Shutdown
-- Ensure app can compile via tsc in addition to ts-node
+- [ ] Ensure app can compile via tsc in addition to ts-node
 
 ###### Community
 - [ ] Document feature based workflow in wiki article -- Simon
