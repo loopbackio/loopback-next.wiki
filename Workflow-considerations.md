@@ -1,6 +1,6 @@
 **This list is subject to change and will be continually updated until we decide it is "good enough"**
 
-# Principles
+# Principle-based discussions
 
 Please consider our [[principles|Principles]] before debating topics.
 
