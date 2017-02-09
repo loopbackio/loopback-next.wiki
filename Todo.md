@@ -34,7 +34,7 @@
 
 ## Sprint 31 -
 ## Sprint 30 - Design Model graph/ORM
-## Sprint 29 -- Implement Application/Context
+## Sprint 29 - Implement Application/Context
 
 - [x] Talk to @rmg regarding temporary private Travis/cis-jenkins temporarily -- @bajtos
 - [x] TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ -- @bajtos
@@ -54,7 +54,7 @@
 
  - [x] Setup TSLint checks (Miroslav) - see https://github.com/strongloop/loopback-next/pull/35
 
-# Sprint 28 -- Design Application/Context
+# Sprint 28 - Design Application/Context
 
 ## 170206
 
