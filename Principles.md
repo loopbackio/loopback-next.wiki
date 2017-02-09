@@ -1,4 +1,6 @@
-> Legend: [x] Decided [ ] Undecided
+# Legend
+- [x] Decided
+- [ ] Undecided
 
 # Project level
 - [x] Code over debates
