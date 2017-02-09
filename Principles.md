@@ -1,7 +1,7 @@
 # Decided
 - Code over debates (less talk more code early on, discuss after trying out a concept)
 - Facts first (do not bother debating without knowing the facts, get the facts first (ie. like benchmarks for example), then debate over the results of the findings)
-- Contributor-first (reduce barrier to entry and end-user ux over other considerations when possible)
+- Contributor-first (reduce barrier to entry and choose end-user ux over other considerations when possible)
 
 # Undecided
 - Copy Microsoft (to prevent flame war debates), small committee (of 3 people) for final decision for TSLint configs
