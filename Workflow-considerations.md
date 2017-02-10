@@ -8,6 +8,7 @@ Please consider our [[principles|Principles]] before debating implementations.
 - @ritch will upload all relevant design diagrams/docs wiki articles ASAP to keep everyone in the loop with regard to architecture/design
 - @superkhau/@raymondfeng/@ritch will sync up in real time when required
 - @superkhau/@bajtos will sync up once/week at night to ensure roadmap is clear
+  - @bajtos we need to figure out how to do this with @raymond+@ritch around too (ie. maybe we meet up early in our daytime once a week?)
 - Discussions will happen async in #loopback-next on Slack
 
 # New features checklist
