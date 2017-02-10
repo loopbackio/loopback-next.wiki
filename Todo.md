@@ -41,10 +41,14 @@
 # Sprint 29 - Application/Context
 - Multiple module version loading - @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
-- Context bindings - @ritch+superkhau
 - Routing/controllers - @bajtos
 - Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+superkhau
+
+## 2017-02-10
+
+- Context bindings feature files - @ritch
+- Initial implementation of Context bindings - @superkhau
 
 ## 2017-02-09
 - [Update current codebase](https://github.com/strongloop/loopback-next/pull/43) to use fastest approach from test run benchmark spike - @superkhau
