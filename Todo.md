@@ -124,3 +124,5 @@
 ## 170125
 - [x] Landed bootstrapping feature and tests - @ritch+@superkhau
 - [x] Fix build speed via `--fast` flag for `ts-node` - @ritch+@superkhau
+
+# Sprint 27 - Inception
