@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/strongloop/loopback-next/master/docs/img/request%20routing.png?token=AAcNlE8Eaj2TeAjYAb3OOjVOelophNrRks5Ypy5zwA%3D%3D)
