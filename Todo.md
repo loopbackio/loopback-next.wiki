@@ -55,7 +55,8 @@
 
 ## 2017-02-10
 
-- Context bindings feature files - @ritch
+- Feature files for bindings, router - @ritch
+- Design doc for router - @ritch
 - Initial implementation of Context bindings - @superkhau
 
 ## 2017-02-09
