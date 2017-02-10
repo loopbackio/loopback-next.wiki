@@ -45,10 +45,13 @@
 - Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+superkhau
 
+## 2017-02-14
+- @bajtos on PTO
+
 ## 2017-02-13
 
-- @bajtos PTO? Please confirm and update accordingly
-- @superkhau Holiday
+- @bajtos on PTO
+- @superkhau on Holiday
 
 ## 2017-02-10
 
