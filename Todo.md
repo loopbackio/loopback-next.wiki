@@ -39,19 +39,19 @@
 ---
 
 # Sprint 29 - Application/Context
-- Multiple module version loading -- @bajtos
+- Multiple module version loading - @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
-- Context bindings -- @ritch+superkhau
-- Routing/controllers -- @bajtos
-- Make some design choices around ORM, end with design doc -- @raymondfeng
-- Production grade implementation of application/context -- @ritch+superkhau
+- Context bindings - @ritch+superkhau
+- Routing/controllers - @bajtos
+- Make some design choices around ORM, end with design doc - @raymondfeng
+- Production grade implementation of application/context - @ritch+superkhau
 
 ## 2017-02-10
 - [Update current codebase](https://github.com/strongloop/loopback-next/pull/43) to use fastest approach from test run benchmark spike - @superkhau
-- Figure out how to sync miroslav/raymond into the workflow -- @superkhau
+- Figure out how to sync miroslav/raymond into the workflow - @superkhau
   - https://github.com/strongloop/loopback-next/wiki/Workflow-considerations
   - @bajtos Feel free to edit that page with your ideas on async workflow
-- Add domain model image to wiki -- @ritch
+- Add domain model image to wiki - @ritch
 
 ## 2017-02-09
 - Spike for test run benchmarks - @superkhau
