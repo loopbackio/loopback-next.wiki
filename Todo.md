@@ -14,21 +14,21 @@
 - Add [editor config](https://github.com/strongloop/loopback-next/issues/44)
 
 ###### Community
-- [ ] Document feature based workflow in wiki article -- Simon
+- [ ] Document feature based workflow in wiki article -- @superkhau
 
 ###### Marketing
 - [ ] Initial blog/announcment -- @raymondfeng
 - High level from the programming model
 - Defer till next sprint (noted on Feb. 7)
-- [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- Simon
+- [ ] Blog post for VS Code task integration/as first-class citizen in LoopBack next -- @superkhau
   - This should happen AFTER @raymondfeng release his blog
 
 ###### Testing
 - [ ] When I run tests from VS Code, I want the assertion failures to be clickable, so that I can quickly move from the error to the source code which produced the error.
 - [ ] Travis integration (is a blocker to other production grade dev such as application.js)
 - [ ] Travis setup (blocked, repo needs to be public)
-- [ ] Mocha/Tap/Tape benchmark spike -- Miroslav
-- [ ] Test watcher integration (spike) -- Simon
+- [ ] Mocha/Tap/Tape benchmark spike - @bajtos
+- [ ] Test watcher integration (spike) - @superkhau
 - [ ] Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
 - [ ] Appveyor integration/setup
 - [ ] Setup Coveralls integration for continuous code coverage (maybe not?)
@@ -66,35 +66,35 @@
 - [x] Create feature files for Context - @ritch+@superkhau
 
 ## 170203
-- [x] Create a prototype (strawman) implementation of context+application -- @ritch+@superkhau
-- [x] Update domain model with context + req context -- @ritch
-- [x] Discuss/pair program domain model with Ritch
-- [x] Individual (scoped) tasks for vscode for each package
+- [x] Create a prototype (strawman) implementation of context+application - @ritch+@superkhau
+- [x] Update domain model with context + req context - @ritch
+- [x] Discuss/pair program domain model - @ritch+@superkhau
+- [x] Individual (scoped) tasks for VS Code for each package - @superkhau
 
 ## 170202
-- [x] Refactor test setup
+- [x] Refactor test setup - @superkhau
   - [x] Convert current setup to LB3 setup with test/acceptance+integration+unit+support
   - https://github.com/strongloop/loopback-next/pull/30
-- [x] Discuss spike outcome with Ritch -- Simon
+- [x] Discuss spike outcome - @ritch+@superkhau
   - Decided to scrap inversify as we don't need all the features
   - Going to roll our own container-like structure named "context" (to prevent confusion with DI containers)
     - Very basic subset of DI/service locator-like features to manage object lifecycle (bind*/get/set/list)
-- [x] Update lerna to 2.0.0-beta.36 -- Simon
+- [x] Update lerna to 2.0.0-beta.36 - @superkhau
 
 ## 170201
-- Spike on inversify + application.js -- Simon
-- Make tests pass -- Simon
+- Spike on inversify + application.js - @superkhau
+- Make tests pass - @superkhau
 
 ## 170131
-- Meeting with Ritch/Raymond on design
-- More debates
+- Meeting with @ritch+@raymond on design - @superkhau
+- More debates - @ritch+@superkhau
 
 ## 170130
-- [x] Create working prototype -- Ritchie
-- [x] Go over prototype design -- Ritchie/Simon
+- [x] Create working prototype - @ritch
+- [x] Go over prototype design - @ritch+@superkhau
 
 ## 170128
-- Lengthy discussion/pairing session with Ritch on artifacts and container scopes
+- Lengthy discussion/pairing session with @ritch on artifacts and container scopes - @superkhau
   - Decided to continue thinking over the weekend and come back at it on monday
   - Debating on the current list of artifacts and how they tie together
     - Application
@@ -105,22 +105,22 @@
     - Connectors
 
 ## 170127
-- [ ] Write features files -- Ritchie
+- [x] Write features files - @ritch+@superkhau
 - Containers
 - Repositories
 - Controllers
 - Models
-- [ ] Confirm feature files with stakeholders -- Ritchie
+- [x] Confirm feature files with stakeholders - @ritch
 
 ## 170126
-- [x] Integrate test double library `sinon` -- Simon
-- [x] Integrate `mocha-gherkin` sugar APIs (Feature, Scenario, Given, When, Then, And) -- Simon
-- [x] Refactor test setup
-- [x] Fix importing via `baseUrl` in `tsconfig.json` -- Simon
+- [x] Integrate test double library `sinon` - @superkhau
+- [x] Integrate `mocha-gherkin` sugar APIs (Feature, Scenario, Given, When, Then, And) - @superkhau
+- [x] Refactor test setup - @superkhau
+- [x] Fix importing via `baseUrl` in `tsconfig.json` - @superkhau
 - Bug in `ts-node`, doesn't work with TS's `baseUrl/path properties`
 - Got it working with 3rd party dep `tsconfig-paths`
 - See https://github.com/TypeStrong/ts-node/issues/138  
 
 ## 170125
-- [x] Landed bootstrapping feature and tests -- Ritchie/Simon
-- [x] Fix build speed via `--fast` flag for `ts-node` -- Ritchie/Simon
+- [x] Landed bootstrapping feature and tests - @ritch+@superkhau
+- [x] Fix build speed via `--fast` flag for `ts-node` - @ritch+@superkhau
