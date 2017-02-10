@@ -45,6 +45,11 @@
 - Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+superkhau
 
+## 2017-02-13
+
+- @bajtos PTO? Please confirm and update accordingly
+- @superkhau Holiday
+
 ## 2017-02-10
 
 - Context bindings feature files - @ritch
