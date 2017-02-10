@@ -9,6 +9,10 @@
 - Shutdown
 - [ ] Ensure app can compile via tsc in addition to ts-node
 
+###### Coding standards
+
+- Add [editor config](https://github.com/strongloop/loopback-next/issues/44)
+
 ###### Community
 - [ ] Document feature based workflow in wiki article -- Simon
 
