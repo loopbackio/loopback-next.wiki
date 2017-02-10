@@ -31,14 +31,12 @@ time lerna run test
 time npm test # without linting
 # real 0m8.085s
 
-#!/usr/bin/env bash
-declare -a packages=('juggler' 'remoting' 'loopback')
-
 # Change --require ../../test/ts-node to --require test/ts-node in /test/mocha.opts
 # test.sh
-# # !/usr/bin/env bash
+# #!/usr/bin/env bash
 # #
 # # Simple script to manually run tests on all subpackages using multiple processes
+# declare -a packages=('juggler' 'remoting' 'loopback')
 # for p in "${packages[@]}"; do
 #   echo $p
 #   mocha --opts test/mocha.opts "packages/$p/test/unit/**/*.ts" && \
@@ -53,9 +51,7 @@ time test.sh
 # # !/usr/bin/env bash
 # #
 # # Simple script to manually run tests on all subpackages in a single process
-#
 # declare -a packages=('juggler' 'remoting' 'loopback')
-#
 # for p in "${packages[@]}"; do
 #   echo $p
 #   mocha --opts test/mocha.opts "packages/$p/test/unit/**/*.ts" \
