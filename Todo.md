@@ -46,18 +46,20 @@
 - Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+superkhau
 
-## 2017-02-10
+## 2017-02-09
 - [Update current codebase](https://github.com/strongloop/loopback-next/pull/43) to use fastest approach from test run benchmark spike - @superkhau
 - Figure out how to sync miroslav/raymond into the workflow - @superkhau
   - https://github.com/strongloop/loopback-next/wiki/Workflow-considerations
   - @bajtos Feel free to edit that page with your ideas on async workflow
 - Add domain model image to wiki - @ritch
+- Silence root NPM test script - @superkhau
+- Clean up Todo Wiki - @superkhau
 
-## 2017-02-09
+## 2017-02-08
 - Spike for test run benchmarks - @superkhau
 - Verify @rmg's temp CI setup - @superkhau
 
-## 2017-02-08
+## 2017-02-07
 - Setup TSLint checks, see https://github.com/strongloop/loopback-next/pull/35 - @bajtos
 - Talk to @rmg regarding temporary private Travis/cis-jenkins - @bajtos
 - TSLint, especially https://palantir.github.io/tslint/rules/no-unused-expression/ - @bajtos
