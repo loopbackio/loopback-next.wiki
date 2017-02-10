@@ -3,6 +3,8 @@
 
 **Design Time**
 
+The design time `APIDefinition` is a super-set of the OpenAPI specification. This allows you to define your APIs using vanilla swagger, and also use additional capabilities provided by LoopBack.
+
  - `Find` - the name of the `Controller` method to handle the implementation of this operation (endpoint).
  - `Notes` - the response description of the data returned by the operation and how it maps to the `return` of the `Controller` method. Eg. which status code it should respond with.
 
