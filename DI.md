@@ -5,8 +5,8 @@ import {Controller, Collection} from 'loopback';
 import {Customer} from 'models/customers';
 import {Setting} from 'models/customers/settings';
 
-@Injectable
-export class CustomerController extends Controller {
+@Controller
+export class CustomerController {
   @Collection
   private customers : Collection<Customer>;
 
