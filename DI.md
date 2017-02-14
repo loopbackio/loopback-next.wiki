@@ -1,3 +1,39 @@
+
+```
+// Flavor 0
+import {Inject, Injectable} from 'iversify';
+import {Controller, Collection} from 'loopback';
+import {Customer} from 'models/customers';
+import {Setting} from 'models/customers/settings';
+
+@Injectable
+class CustomerController extends Controller {
+  @Collection
+  private customers : Collection<Customer>;
+
+  @Collection
+  private settings : Collection<Setting>;
+
+  public async getCustomerProfile(@customerId cid : string) : Customer {
+    let customer = new Customer(await this.customers.findById(cid));
+    // note: *** => we can call controller methods like a normal method <= ***
+    customer.settings = await this.getSettingsForCustomer(cid);
+    return customer;
+  }
+
+  public async getSettingsForCustomer(@customerId cid : string) {
+    return this.settings.find({where: {customerId: cid}});
+  }
+}
+
+function customerId() {
+  return (desc) => {
+    return inject('customerId')(desc);
+  }
+}
+```
+
+
 ```
 // Flavor 1
 
