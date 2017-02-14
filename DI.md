@@ -6,7 +6,7 @@ import {Customer} from 'models/customers';
 import {Setting} from 'models/customers/settings';
 
 @Injectable
-class CustomerController extends Controller {
+export class CustomerController extends Controller {
   @Collection
   private customers : Collection<Customer>;
 
