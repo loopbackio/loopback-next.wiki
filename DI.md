@@ -1,5 +1,5 @@
 
-```
+```js
 // Flavor 0
 import {Inject, Injectable} from 'iversify';
 import {Controller, Collection} from 'loopback';
