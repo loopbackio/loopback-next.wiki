@@ -1,5 +1,6 @@
 
 ```
+// Flavor 0
 import {Inject, Injectable} from 'iversify';
 import {Controller, Collection} from 'loopback';
 import {Customer} from 'models/customers';
@@ -26,6 +27,12 @@ export class CustomerController {
 
   public async getAllCustomers(limit : number) : Collection<Customer> {
     return this.customers.limit(limit);
+  }
+}
+
+function customerId() {
+  return (desc) => {
+    return inject('customerId')(desc);
   }
 }
 ```
