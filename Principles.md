@@ -14,6 +14,7 @@
   - Choose end-user UX over other considerations when possible
 
 # Coding level
+- [ ] No coding style/preferences, only rules that can be enforced via automation should be respected
 - [ ] Linear Git history
   - Squash all commits before landing on master so we don't get extra merge commits
 - [ ] Use a similar convention to another large project (ie. Mircrosoft, Angular, etc)
