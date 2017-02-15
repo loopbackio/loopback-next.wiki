@@ -9,7 +9,7 @@
 - [x] Facts first
   - Do not bother debating without knowing the facts
   - Get the facts first (ie. like benchmarks for example), then debate over the results of the findings
-- [x] Contributor-first
+- [x] Community/Contributor-first
   - Reduce barrier to entry
   - Choose end-user UX over other considerations when possible
 
