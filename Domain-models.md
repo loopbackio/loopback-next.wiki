@@ -7,6 +7,10 @@
 ## Controller (Resource) - Handling HTTP requests/responses
 - MVC Controller (returns views)
 - REST Controller (returns data)
+  - Templatized Controllers
+    - CRUDController (Controller + CRUDRepository (Model + DataSource))
+    - KVController (Controller + KVRepository (Model + DataSource))
+    - ModelController (Controller backed by a legacy LoopBack Model class)?
 
 What about other protocols such as gRPC or MQTT?
 
