@@ -46,10 +46,11 @@
 - Production grade implementation of application/context - @ritch+superkhau
 
 ## 2017-02-17
+
 ## 2017-02-16
  - @bajtos - multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54).
+
 ## 2017-02-15
-- 
 
 ## 2017-02-14
 - @bajtos on PTO
