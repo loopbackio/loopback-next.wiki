@@ -43,19 +43,21 @@
 
 ---
 
-# Sprint 30 - Prototype router + e2e story - Repository
+# Sprint 30 - Prototype router plus e2e story minus Repository
 # Sprint 29 - Application/Context
-- Multiple module version loading - @bajtos
-  - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
+
 - Routing/controllers - @bajtos
-- Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+superkhau
 
 ## 2017-02-17
 - @superkhau - Add "Context bindings - Unlocking bindings" feature
 
 ## 2017-02-16
-- @bajtos - multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54).
+- @bajtos - Multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54).
+  - Multiple module version loading
+  - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
+- @raymondfeng - Make some design choices around ORM, end with design doc
+  - Some choices made, not sure about design docs
 - @superkhau - Add "Context bindings - Locking bindings" feature: https://github.com/strongloop/loopback-next/pull/56
 
 ## 2017-02-15
