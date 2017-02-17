@@ -1,6 +1,6 @@
 # Architecture
 
-![](https://raw.githubusercontent.com/strongloop/loopback-next/master/docs/img/domain.png?token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
+![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
 
 # Terminology 
 
