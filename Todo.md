@@ -60,15 +60,14 @@
 
 ## 2017-02-15
 - @superkhau - Fix up some failing unit test VS Code tasks
-- @superkhau - Split up large features file into smaller subfeatures
 
 ## 2017-02-14
-- @bajtos on PTO
-- Split out large feature file into smaller feature files
+- @bajtos -  PTO
+- @superkhau - Split out large feature file into smaller feature files
 
 ## 2017-02-13
-- @bajtos on PTO
-- @superkhau on Holiday
+- @bajtos - PTO
+- @superkhau - Holiday
 
 ## 2017-02-10
 - Feature files for bindings, router - @ritch
