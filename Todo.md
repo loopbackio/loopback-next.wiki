@@ -1,6 +1,10 @@
 **Items are listed in priority order, do not shift items around without speaking to @ritch**
 
 ###### Application
+- Prototype router implementation
+- Hello world (takes some query args) controller with minimal annotation using the prototype router, 
+  - min 2 versions annotations + plain js version
+
 - Artifact loading
 - Artifact writer
 - Dependency Injection with Context
@@ -39,6 +43,7 @@
 
 ---
 
+# Sprint 30 - Prototype router + e2e story - Repository
 # Sprint 29 - Application/Context
 - Multiple module version loading - @bajtos
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
