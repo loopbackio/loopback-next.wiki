@@ -3,6 +3,7 @@
 ###### Application
 - Artifact loading
 - Artifact writer
+- Dependency Injection with Context
 - Multiple servers
   - HTTP + HTTPS
   - Bootstrapping
