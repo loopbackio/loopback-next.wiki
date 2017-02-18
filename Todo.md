@@ -50,7 +50,10 @@
 - Production grade implementation of application/context - @ritch+superkhau
 
 ## 2017-02-17
-- @superkhau - Add "Context bindings - Unlocking bindings" feature
+- @superkhau - Add "Context bindings - Unlocking bindings": https://github.com/strongloop/loopback-next/pull/58
+- @superkhau - Add "Context bindings - Resolving bindings": https://github.com/strongloop/loopback-next/pull/59
+- @superkhau - Add "Context bindings - Creating bindings": https://github.com/strongloop/loopback-next/pull/60
+- @superkhau - Add "Context bindings - Finding bindings": https://github.com/strongloop/loopback-next/pull/61
 
 ## 2017-02-16
 - @bajtos - Multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54).
@@ -58,7 +61,7 @@
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
 - @raymondfeng - Make some design choices around ORM, end with design doc
   - Some choices made, not sure about design docs
-- @superkhau - Add "Context bindings - Locking bindings" feature: https://github.com/strongloop/loopback-next/pull/56
+- @superkhau - Add "Context bindings - Locking bindings": https://github.com/strongloop/loopback-next/pull/56
 
 ## 2017-02-15
 - @superkhau - Fix up some failing unit test VS Code tasks
