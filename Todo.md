@@ -50,10 +50,10 @@
 - Production grade implementation of application/context - @ritch+superkhau
 
 ## 2017-02-17
-- @superkhau - Add "Context bindings - Unlocking bindings": https://github.com/strongloop/loopback-next/pull/58
-- @superkhau - Add "Context bindings - Resolving bindings": https://github.com/strongloop/loopback-next/pull/59
-- @superkhau - Add "Context bindings - Creating bindings": https://github.com/strongloop/loopback-next/pull/60
-- @superkhau - Add "Context bindings - Finding bindings": https://github.com/strongloop/loopback-next/pull/61
+- @superkhau - [Add "Context bindings - Unlocking bindings"](https://github.com/strongloop/loopback-next/pull/58)
+- @superkhau - [Add "Context bindings - Resolving bindings"](https://github.com/strongloop/loopback-next/pull/59)
+- @superkhau - [Add "Context bindings - Creating bindings"](https://github.com/strongloop/loopback-next/pull/60)
+- @superkhau - [Add "Context bindings - Finding bindings"](https://github.com/strongloop/loopback-next/pull/61)
 
 ## 2017-02-16
 - @bajtos - Multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54).
