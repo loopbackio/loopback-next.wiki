@@ -14,6 +14,7 @@
   - Shutdown
 - Ensure app can compile via `tsc` in addition to `ts-node`
 - Make it easy to create a new context from an existing one
+  - That way a controller can say, I want "MyContext" type, and DI/IoC framework can create/inject one from the generic "Context" instance provided by LB
 ```
 class MyContext extends Context {
   constructor(ctx) {
