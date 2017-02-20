@@ -13,6 +13,17 @@
   - Bootstrapping
   - Shutdown
 - Ensure app can compile via `tsc` in addition to `ts-node`
+- Make it easy to create a new context from an existing one
+```
+class MyContext extends Context {
+  constructor(ctx) {
+    super(ctx);
+    // pull extra fields and store them
+  }
+ 
+  get myField() { return super.get('myField'); }
+}
+```
 
 ###### Coding standards
 
