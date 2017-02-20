@@ -64,7 +64,7 @@ class MyContext extends Context {
 - Make some design choices around ORM, end with design doc - @raymondfeng
 
 ## 2017-02-20
-- finish spike on Multiple module loading - models/repositories and type inheritance. See https://github.com/strongloop/loopback-next/pull/54 - @bajtos
+- Finish spike on Multiple module loading - models/repositories and type inheritance. See https://github.com/strongloop/loopback-next/pull/54 - @bajtos
 
 ## 2017-02-17
 - [Add "Context bindings - Unlocking bindings"](https://github.com/strongloop/loopback-next/pull/58) - @superkhau
