@@ -50,6 +50,9 @@
 - @ritch+@superkhau - Production grade implementation of application/context
 - @raymondfeng - Make some design choices around ORM, end with design doc
 
+## 2017-02-20
+ - @bajtos - finish spike on Multiple module loading - models/repositories and type inheritance. See https://github.com/strongloop/loopback-next/pull/54
+
 ## 2017-02-17
 - @superkhau - [Add "Context bindings - Unlocking bindings"](https://github.com/strongloop/loopback-next/pull/58)
 - @superkhau - [Add "Context bindings - Resolving bindings"](https://github.com/strongloop/loopback-next/pull/59)
