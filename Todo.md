@@ -13,7 +13,7 @@
   - Bootstrapping
   - Shutdown
 - Ensure app can compile via `tsc` in addition to `ts-node`
-- Make it easy to create a new context from an existing one
+- Make it easy to create a new context from an existing one - @bajtos
   - That way a controller can say, I want "MyContext" type, and DI/IoC framework can create/inject one from the generic "Context" instance provided by LB
   - The first step may be to create that `HttpContext` that I mentioned in a comment in one of your PRs
 ```
@@ -59,35 +59,35 @@ class MyContext extends Context {
 # Sprint 30 - Prototype router plus e2e story minus Repository
 # Sprint 29 - Application/Context
 
-- @bajtos - Routing/controllers
-- @ritch+@superkhau - Production grade implementation of application/context
-- @raymondfeng - Make some design choices around ORM, end with design doc
+- @bajtos - Routing/controllers - @bajtos
+- Production grade implementation of application/context - @ritch+@superkhau
+- Make some design choices around ORM, end with design doc - @raymondfeng
 
 ## 2017-02-20
- - @bajtos - finish spike on Multiple module loading - models/repositories and type inheritance. See https://github.com/strongloop/loopback-next/pull/54
+- finish spike on Multiple module loading - models/repositories and type inheritance. See https://github.com/strongloop/loopback-next/pull/54 - @bajtos
 
 ## 2017-02-17
-- @superkhau - [Add "Context bindings - Unlocking bindings"](https://github.com/strongloop/loopback-next/pull/58)
-- @superkhau - [Add "Context bindings - Resolving bindings"](https://github.com/strongloop/loopback-next/pull/59)
-- @superkhau - [Add "Context bindings - Creating bindings"](https://github.com/strongloop/loopback-next/pull/60)
-- @superkhau - [Add "Context bindings - Finding bindings"](https://github.com/strongloop/loopback-next/pull/61)
+- [Add "Context bindings - Unlocking bindings"](https://github.com/strongloop/loopback-next/pull/58) - @superkhau
+- [Add "Context bindings - Resolving bindings"](https://github.com/strongloop/loopback-next/pull/59) - @superkhau
+- [Add "Context bindings - Creating bindings"](https://github.com/strongloop/loopback-next/pull/60) - @superkhau
+- [Add "Context bindings - Finding bindings"](https://github.com/strongloop/loopback-next/pull/61) - @superkhau
 
 ## 2017-02-16
-- @bajtos - Multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54).
+- Multiple module loading and controllers/decorators. See [#54](https://github.com/strongloop/loopback-next/pull/54). - @bajtos
   - Multiple module version loading
   - Need to spike a somewhat complex app with multiple versions of the same module to see how it works
-- @superkhau - [Add "Context bindings - Locking bindings"](https://github.com/strongloop/loopback-next/pull/56)
+- [Add "Context bindings - Locking bindings"](https://github.com/strongloop/loopback-next/pull/56) - @superkhau
 
 ## 2017-02-15
-- @superkhau - Fix up some failing unit test VS Code tasks
+- Fix up some failing unit test VS Code tasks - @superkhau
 
 ## 2017-02-14
-- @bajtos -  PTO
-- @superkhau - Split out large feature file into smaller feature files
+- PTO - @bajtos
+- Split out large feature file into smaller feature files - @superkhau
 
 ## 2017-02-13
-- @bajtos - PTO
-- @superkhau - Holiday
+- PTO - @bajtos
+- Holiday - @superkhau
 
 ## 2017-02-10
 - Feature files for bindings, router - @ritch
