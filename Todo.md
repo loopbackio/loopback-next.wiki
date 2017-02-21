@@ -67,6 +67,7 @@ class MyContext extends Context {
 - @ritch Create `packages/examples/code-hub` user controller
 - @ritch Code-hub testing example with mocking / DI use cases
 - @superkhau Refactor `Server` / `Application` to support `packages/examples/code-hub`
+- @superkhau Initial impl of `@inject` (including feature files, depends on code-hub testing example)
 - Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+@superkhau
 
