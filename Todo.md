@@ -8,6 +8,7 @@
 - Artifact loading
 - Artifact writer
 - Dependency Injection with Context
+  - Define feature files
 - Multiple servers
   - HTTP + HTTPS
   - Bootstrapping
