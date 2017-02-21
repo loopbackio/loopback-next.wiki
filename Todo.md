@@ -55,7 +55,13 @@ class MyContext extends Context {
 - Setup Coveralls integration for continuous code coverage (maybe not?)
 - Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
 
----
+###### Examples
+
+- Come up with a e2e / real world example (@ritch)
+- Implement first draft of e2e example (@ritch)
+- Review e2e with @raymondfeng / @superkhau / @bajtos (@ritch)
+
+# Timeline
 
 # Sprint 30 - Prototype router plus e2e story minus Repository
 # Sprint 29 - Application/Context
