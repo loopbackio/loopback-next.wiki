@@ -1,10 +1,6 @@
 **Items are listed in priority order, do not shift items around without speaking to @ritch**
 
 ###### Application
-- Prototype router implementation
-- Hello world (takes some query args) controller with minimal annotation using the prototype router, 
-  - min 2 versions annotations + plain js version
-
 - Artifact loading
 - Artifact writer
 - Dependency Injection with Context
@@ -61,14 +57,20 @@ class MyContext extends Context {
 - Implement first draft of e2e example (@ritch)
 - Review e2e with @raymondfeng / @superkhau / @bajtos (@ritch)
 
-# Timeline
+# Timeline (dated = done)
 
 # Sprint 30 - Prototype router plus e2e story minus Repository
-# Sprint 29 - Application/Context
 
-- @bajtos - Routing/controllers - @bajtos
-- Production grade implementation of application/context - @ritch+@superkhau
+- @bajtos Hello world (takes some query args) controller with minimal annotation using the prototype router, 
+  - min 2 versions annotations + plain js version (see router feature file)
+- @bajtos Prototype router implementation
+- @ritch Create `packages/examples/code-hub` user controller
+- @ritch Code-hub testing example with mocking / DI use cases
+- @superkhau Refactor `Server` / `Application` to support `packages/examples/code-hub`
 - Make some design choices around ORM, end with design doc - @raymondfeng
+- Production grade implementation of application/context - @ritch+@superkhau
+
+# Sprint 29 - Application/Context
 
 ## 2017-02-20
 - Finish spike on Multiple module loading - models/repositories and type inheritance. See https://github.com/strongloop/loopback-next/pull/54 - @bajtos
