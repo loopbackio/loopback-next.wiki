@@ -11,6 +11,8 @@ class TodoController: ModelRepositoryController<TodoRepository> {
   constructor(@inject('models.TodoRepository') repo: TodoRepository) {
     super(repo);
   }
+
+  // add custom remote methods here
 }
 ```
 
