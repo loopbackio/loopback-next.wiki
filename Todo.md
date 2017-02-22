@@ -75,6 +75,12 @@ class MyContext extends Context {
 - Make some design choices around ORM, end with design doc - @raymondfeng
 - Production grade implementation of application/context - @ritch+@superkhau
 
+## 2017-02-22
+
+ - Created detailed examples of Controllers to discuss the design before starting the implementation work.
+  See https://github.com/strongloop/loopback-next/pull/69
+  (@bajtos)
+
 # Sprint 29 - Application/Context
 
 ## 2017-02-20
