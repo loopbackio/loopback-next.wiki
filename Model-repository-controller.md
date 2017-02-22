@@ -6,7 +6,7 @@ Usage:
 import {ModelRepositoryController} from 'loopback';
 import {TodoRepository} from '../models/todo';
 
-@controller('/custom-path')
+@controller('/todos')
 class TodoController: ModelRepositoryController<TodoRepository> {
   constructor(@inject('models.TodoRepository') TodoRepository repo) {
     super(repo);
