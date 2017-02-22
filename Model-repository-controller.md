@@ -8,7 +8,7 @@ import {TodoRepository} from '../models/todo';
 
 @controller('/todos')
 class TodoController: ModelRepositoryController<TodoRepository> {
-  constructor(@inject('models.TodoRepository') TodoRepository repo) {
+  constructor(@inject('models.TodoRepository') repo: TodoRepository) {
     super(repo);
   }
 }
@@ -18,7 +18,7 @@ Implementation:
 
 ```ts
 class ModelRepositoryController<Repo> {
-  protected constructor(protected readonly Repo _repo) {
+  protected constructor(protected readonly _repo: Repo) {
   }
 
   @endpoint('GET', '/')
