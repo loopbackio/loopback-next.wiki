@@ -1,5 +1,9 @@
 **Items are listed in priority order, do not shift items around without speaking to @ritch**
 
+###### Project management
+
+- Convert this list to use GitHub projects/issues so we can get rid of this board + ZH
+
 ###### Application
 - Artifact loading
 - Artifact writer
