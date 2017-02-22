@@ -17,7 +17,6 @@ class TodoController: ModelRepositoryController<TodoRepository> {
 Implementation:
 
 ```ts
-@controller
 class ModelRepositoryController<Repo> {
   protected constructor(protected readonly Repo _repo) {
   }
