@@ -14,7 +14,7 @@ Implementation:
 
 ```ts
 // in @loopback/component-auth
-function authenticatedContext(ctx) {
+function authenticatedContext(ctx: Context /* <-- Context must be an interface! */) {
   ctx.bind('accessToken').to(ctx.request.accessToken);
   ctx.bind('currentUser').toDynamicValue(() => User.find(ctx.accessToken.userId);
 }
