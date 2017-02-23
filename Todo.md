@@ -1,9 +1,5 @@
 **Items are listed in priority order, do not shift items around without speaking to @ritch**
 
-###### Project management
-
-- Convert this list to use GitHub projects/issues so we can get rid of this board + ZH
-
 ###### Application
 - Artifact loading
 - Artifact writer
@@ -76,10 +72,10 @@ class MyContext extends Context {
 - Production grade implementation of application/context - @ritch+@superkhau
 
 ## 2017-02-22
-
- - Created detailed examples of Controllers to discuss the design before starting the implementation work.
+- Created detailed examples of Controllers to discuss the design before starting the implementation work.
   See https://github.com/strongloop/loopback-next/pull/69
   (@bajtos)
+- [Add dynamic bindings](
 
 # Sprint 29 - Application/Context
 
