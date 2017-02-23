@@ -72,10 +72,13 @@ class MyContext extends Context {
 - Production grade implementation of application/context - @ritch+@superkhau
 
 ## 2017-02-22
-- Created detailed examples of Controllers to discuss the design before starting the implementation work.
+- @bajtos Created detailed examples of Controllers to discuss the design before starting the implementation work.
   See https://github.com/strongloop/loopback-next/pull/69
-  (@bajtos)
-- [Add dynamic bindings](
+- @superkhau Add tagged bindings
+
+## 2017-02-21
+
+- @superkhau Add dynamic bindings
 
 # Sprint 29 - Application/Context
 
