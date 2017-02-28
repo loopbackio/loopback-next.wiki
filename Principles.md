@@ -12,6 +12,8 @@
 - [x] Community/Contributor-first
   - Reduce barrier to entry
   - Choose end-user UX over other considerations when possible
+- [ ] We only focus on APIs
+  - No SPAs, etc.
 
 # Coding level
 - [ ] No coding style/preferences, only rules that can be enforced via automation should be respected
