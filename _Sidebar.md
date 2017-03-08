@@ -1,6 +1,6 @@
 # Docs
 - [[Overview]]
-- [[Getting Started]]
+- [[Getting started]]
 - [[Install]]
 - [[Examples]]
   - [[CodeHub]]
@@ -20,14 +20,14 @@
  - [[Application]]
  - [[Controller]]
  - [[Context]]
- - [[decorators]]
-  - [[api]]
+ - [[Decorators]]
+  - [[API]]
  - [[Repository]]
 
-**Tools**
-  - [[CLI]]
+# Tools
+- [[CLI]]
   - [[Visual Studio Code Extensions]]
 
-**Misc.**
- - [[Release Notes]]
- - [[Migration Guide]]
+# Miscellaneous
+- [[Release Notes]]
+- [[Migration Guide]]
