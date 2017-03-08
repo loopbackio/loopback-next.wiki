@@ -12,6 +12,7 @@
  - [[Persisting Data with Respositories]]
  - [[Orchestrating REST and SOAP Services]]
  - [[Defining Who Can Access What]]
+ - [[Repository Composition]]
 
 **API Reference**
  - [[Application]]
