@@ -24,4 +24,4 @@
 
 **Misc.**
  - [[Release Notes]]
-
+ - [[Migration Guide]]
