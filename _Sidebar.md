@@ -5,10 +5,10 @@
  - [[Tutorials]]
  - [[Examples]]
   - [[CodeHub]]
- - [[Tools]]
+
+**Tools**
   - [[CLI]]
   - [[Visual Studio Code Extensions]]
- - [[Plugins / Extensions]]
 
 **API Reference**
  - [[Application]]
