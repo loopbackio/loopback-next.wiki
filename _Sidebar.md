@@ -6,10 +6,6 @@
  - [[Examples]]
   - [[CodeHub]]
 
-**Tools**
-  - [[CLI]]
-  - [[Visual Studio Code Extensions]]
-
 **API Reference**
  - [[Application]]
  - [[Controller]]
@@ -21,6 +17,10 @@
  - [[Defining Models]]
  - [[Authentication]]
  - [[Working with Data]]
+
+**Tools**
+  - [[CLI]]
+  - [[Visual Studio Code Extensions]]
 
 **Misc.**
  - [[Release Notes]]
