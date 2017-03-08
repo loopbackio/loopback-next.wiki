@@ -5,7 +5,7 @@
 ## Learning objectives
 
 - [Installation](#installation)
-- Scaffolding a LoopBack Application
+- [Scaffolding the application](#scaffolding-the-application)
   - How to use loopback-cli
 - Testing up front
   - Acceptance testing
