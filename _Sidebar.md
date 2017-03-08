@@ -1,10 +1,13 @@
 **Docs**
  - [[Overview]]
  - [[Getting Started]]
-  - [[Install]]
- - [[Tutorials]]
+ - [[Install]]
  - [[Examples]]
   - [[CodeHub]]
+
+**Tutorials**
+ - [[Testing Your Application]]
+ - [[Dependency Injection]]
 
 **API Reference**
  - [[Application]]
@@ -12,11 +15,6 @@
  - [[Context]]
  - [[decorators]]
   - [[api]]
-
-**Features**
- - [[Defining Models]]
- - [[Authentication]]
- - [[Working with Data]]
 
 **Tools**
   - [[CLI]]
