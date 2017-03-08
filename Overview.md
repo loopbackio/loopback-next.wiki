@@ -1,0 +1,4 @@
+ - Domain Model diagram and explanation
+ - TypeScript vs JavaScript
+ - What is a `Controller`?
+ - What is an `api` spec?
