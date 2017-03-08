@@ -1,8 +1,8 @@
-**Docs**
- - [[Overview]]
- - [[Getting Started]] (MVP version of single simple path in CodeHub)
- - [[Install]]
- - [[Examples]]
+# Docs
+- [[Overview]]
+- [[Getting Started]]
+- [[Install]]
+- [[Examples]]
   - [[CodeHub]]
 
 **Tutorials**
