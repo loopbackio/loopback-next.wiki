@@ -1,4 +1,4 @@
-# Docs
+### Docs
 - [[Overview]]
 - [[Getting started]]
 - [[Install]]
