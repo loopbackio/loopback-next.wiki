@@ -11,6 +11,7 @@
  - [[Application Logic]]
  - [[Persisting Data with Respositories]]
  - [[Orchestrating REST and SOAP Services]]
+ - [[Defining Who Can Access What]]
 
 **API Reference**
  - [[Application]]
