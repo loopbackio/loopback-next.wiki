@@ -8,6 +8,7 @@
 **Tutorials**
  - [[Testing Your Application]]
  - [[Setting up Routes]]
+ - [[Application Logic]]
 
 **API Reference**
  - [[Application]]
