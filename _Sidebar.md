@@ -1,11 +1,11 @@
-### Docs
+**Docs**
 - [[Overview]]
 - [[Getting started]]
 - [[Install]]
 - [[Examples]]
   - [[CodeHub]]
 
-# Tutorials
+**Tutorials**
 - [[Testing Your Application]]
 - [[Setting up Routes]]
 - [[Application Logic]]
@@ -14,11 +14,10 @@
 - [[Defining Who Can Access What]]
 - [[Repository Composition]]
 - [[Installing Connectors]]
+- [[Getting started intermediate]]
+  - Segway into GS2 (Might be actual CodeHub building from this point)
 
-## Getting started intermediate
-- Segway into GS2 (Might be actual CodeHub building from this point)
-
-# API Reference
+**API Reference**
  - [[Application]]
  - [[Controller]]
  - [[Context]]
@@ -26,10 +25,10 @@
   - [[API]]
  - [[Repository]]
 
-# Tools
+**Tools**
 - [[CLI]]
   - [[Visual Studio Code Extensions]]
 
-# Miscellaneous
+**Miscellaneous**
 - [[Release Notes]]
 - [[Migration Guide]]
