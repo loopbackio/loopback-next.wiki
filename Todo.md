@@ -1,5 +1,18 @@
 **Items are listed in priority order, do not shift items around without speaking to @ritch**
 
+###### Alpha Docs
+
+ - [ ] Initial Project Announcement
+  - Goals, what we are trying to accomplish
+ - [ ] Decent Readme 
+ - [ ] Cleanup Wiki, remove out of date and irrelevant pages
+ - [ ] Create custom sidebar
+ - [ ] API Documentation
+  - [ ] `Application`
+  - [ ] `Context`
+  - [ ] decorators
+ - [ ] Getting Started
+
 ###### Application
 - Artifact loading
 - Artifact writer
