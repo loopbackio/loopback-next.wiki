@@ -1,3 +1,15 @@
+Goals for testing / DI design:
+
+ - Simple to understand for junior developers
+ - No need to understand the inner workings of the DI framework to define / use deps
+ - Easily create / generate / write API tests
+
+
+TODO:
+
+ - Define initial documentation for "how to test loopback next apps"
+
+
 ```ts
 // loopback/src/TestClient.ts
 export class TestClient {
