@@ -7,7 +7,7 @@
 
 **Tutorials**
  - [[Testing Your Application]]
- - [[Dependency Injection]]
+ - [[Setting up Routes]]
 
 **API Reference**
  - [[Application]]
