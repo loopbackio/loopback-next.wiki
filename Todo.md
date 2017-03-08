@@ -9,6 +9,7 @@
  - [ ] Create custom sidebar
  - [ ] API Documentation
   - [ ] `Application`
+  - [ ] `Server`
   - [ ] `Context`
   - [ ] decorators
  - [ ] Getting Started
