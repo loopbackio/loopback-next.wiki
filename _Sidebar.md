@@ -13,6 +13,7 @@
  - [[Orchestrating REST and SOAP Services]]
  - [[Defining Who Can Access What]]
  - [[Repository Composition]]
+ - [[Installing Connectors]]
 
 **API Reference**
  - [[Application]]
