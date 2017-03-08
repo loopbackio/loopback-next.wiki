@@ -1,6 +1,6 @@
 **Docs**
  - [[Overview]]
- - [[Getting Started]]
+ - [[Getting Started]] (MVP version of single simple path in CodeHub)
  - [[Install]]
  - [[Examples]]
   - [[CodeHub]]
@@ -14,6 +14,7 @@
  - [[Defining Who Can Access What]]
  - [[Repository Composition]]
  - [[Installing Connectors]]
+ - Segway into GS2 (Might be actual CodeHub building from this point)
 
 **API Reference**
  - [[Application]]
