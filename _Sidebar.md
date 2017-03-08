@@ -27,7 +27,7 @@
 
 **Tools**
 - [[CLI]]
-  - [[Visual Studio Code Extensions]]
+- [[Visual Studio Code extensions]]
 
 **Miscellaneous**
 - [[Release Notes]]
