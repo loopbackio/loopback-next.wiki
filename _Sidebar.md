@@ -2,7 +2,6 @@
  - [[Overview]]
  - [[Getting Started]]
   - [[Install]]
- - [[API Reference]]
  - [[Tutorials]]
  - [[Examples]]
   - [[CodeHub]]
@@ -10,6 +9,13 @@
   - [[CLI]]
   - [[Visual Studio Code Extensions]]
  - [[Plugins / Extensions]]
+
+**API Reference**
+ - [[Application]]
+ - [[Controller]]
+ - [[Context]]
+ - [[decorators]]
+  - [[api]]
 
 **Features**
  - [[Defining Models]]
