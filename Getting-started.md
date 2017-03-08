@@ -19,6 +19,6 @@
   - Defining data sources
   - Using the `Client` to make a request to your `Application`
 
-### Installation
+## Installation
 
 - Link to install page
