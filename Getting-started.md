@@ -4,7 +4,7 @@
 
 ## Learning objectives
 
-- Defining the appliation requirements
+- Defining the application requirements
   - Feature files, etc
 - How to install the command line utility
 - Using the utility to scaffold the skeleton app
