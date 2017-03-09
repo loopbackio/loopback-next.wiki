@@ -6,11 +6,10 @@
 
 - Defining the appliation requirements
 - How to install the command line utility
-- Using the utility to scaffold the skeleton app
 - Test-driven development
-  - Acceptance testing
-- Creating a LoopBack Application
-  - Using builtin Server
+- Using the utility to scaffold the skeleton app
+- Running the app
+- Creating your first API (Swagger? -- maybe intro during GS2)
 - Creating a Controller (HelloWorld?)
   - Defining the API
   - Defining a custom route routes for custom business logic
