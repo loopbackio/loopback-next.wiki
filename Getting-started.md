@@ -6,17 +6,25 @@
 
 - Defining the appliation requirements
 - How to install the command line utility
-- Test-driven development
 - Using the utility to scaffold the skeleton app
-- Running the app
-- Creating your first API (Swagger? -- maybe intro during GS2)
-- Creating a Controller (HelloWorld?)
-  - Defining the API
-  - Defining a custom route routes for custom business logic
+- Test-driven development
+- Running the app (node ., npm start)
+- How to test a running app
+  - Basic health check test
+    - Basic Acceptance test
+    - Basic Integration test
+    - Basic Unit test
+- Creating your first API
+  - Acceptance testing
+  - Creating a Controller
+  - Creating a custom route
+  - Testing the custom route via integration testing
 - Creating a Repository
   - Defining models
   - Defining data sources
-  - Using the `Client` to make a request to your `Application`
+  - Integration testing between Router/Controller + Repository
+- Using the `Client` to make a request to your `Application`
+  - End to end testing
 
 ## Tutorial
 
