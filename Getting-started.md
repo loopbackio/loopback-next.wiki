@@ -15,7 +15,7 @@
     - Basic Integration test
     - Basic Unit test
 - Creating your first API
-  - Acceptance testing
+  - Acceptance testing (should fail here)
   - Creating a Controller
   - Creating a custom route
   - Testing the custom route via integration testing
@@ -24,7 +24,7 @@
   - Defining data sources
   - Integration testing between Router/Controller + Repository
 - Using the `Client` to make a request to your `Application`
-  - End to end testing
+  - Acceptance testing (pass here)
 
 ## Tutorial
 
