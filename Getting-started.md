@@ -5,6 +5,7 @@
 ## Learning objectives
 
 - Defining the appliation requirements
+  - Feature files, etc
 - How to install the command line utility
 - Using the utility to scaffold the skeleton app
 - Test-driven development
