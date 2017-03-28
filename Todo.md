@@ -1,3 +1,14 @@
+## Themes
+
+- Replace lb-next ex with lb-ex-facade
+  - Integration lb-ex-facade
+  - May involve dumping ump GitHub example
+    - Migration of current code to facade ex
+    - force us to figure swagger connector soon
+    - juggler will have to work
+  - Replace lb-next ex with Facade example
+- Documentation  
+
 **Items are listed in priority order, do not shift items around without speaking to @ritch**
 
 ###### Alpha Docs
