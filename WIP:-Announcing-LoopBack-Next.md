@@ -8,9 +8,9 @@
 
 #### History
 
-Let's talk about the origins of LoopBack. Originally LoopBack started as the joining of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a Backend-as-a-Service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We quickly learned that what our users needed wasn't a service itself, but a framework to build those kind of services. A framework like this could not have been proprietary or closed source. We based it on open standards and specifications to ensure compatibility.
+3 and 1/2 years ago, LoopBack started as the joining of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a Backend-as-a-Service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We listened closely to our users and quickly learned that what they needed wasn't a service itself, but a framework to build those kind of services. We based it on open standards and specifications to ensure compatibility. We developed it in the open to ensure extensibility and to ensure our users always had a say.
 
-For 3 and 1/2 years
+Today we're announcing of development have maintained that approach.
 
  - we are announcing a major overhaul of the framework
    - rewriting the core framework in typescript
