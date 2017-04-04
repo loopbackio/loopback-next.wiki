@@ -12,7 +12,7 @@
 
 Today we're announcing of development have maintained that approach.
 
- - we are announcing a major overhaul of the framework
+ - we are announcing the next chapter of the framework
    - rewriting the core framework in typescript
    - keeping support for all connectors and juggler
    - enabling a new style of collab. and development (api design driven development)
