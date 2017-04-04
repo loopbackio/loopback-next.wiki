@@ -1,10 +1,16 @@
 ### Announcing LoopBack Next
 
- - some history on loopback and its principals
+ - some history on loopback and its principals, what we've learned
    - open source framework
    - make data more freely available
    - extensible
    - integration
+
+#### History
+
+Let's talk about the origins of LoopBack. Original the project started as the joining of several efforts to create a Backend-as-a-Service. We quickly learned that what our users needed wasn't a service itself, but a framework to build those kind of services. A framework like this could not have been proprietary or closed source. We based it on open standards and specifications to ensure compatibility.
+
+For 3 and 1/2 years
 
  - we are announcing a major overhaul of the framework
    - rewriting the core framework in typescript
