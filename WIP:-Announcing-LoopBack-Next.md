@@ -14,6 +14,8 @@
    - rewriting the core framework in typescript
    - keeping support for all connectors and juggler
    - enabling a new style of collab. and development (api design driven development)
+   - you will still be able to easily generate an api in a few steps
+   - features we are keeping, features that are going to move to eco system
    - high level roadmap
      - call for contributors
      - initial release of new loopback core with support for juggler@3.x
