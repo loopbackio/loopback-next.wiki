@@ -4,7 +4,7 @@
 
 ---
 
-> All dates are subject to change, this list is more of an estimate.
+All dates are subject to change, this list is more of an estimate.
 
 # June 1, 2017
 
