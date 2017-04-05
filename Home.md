@@ -10,7 +10,15 @@ Welcome to the loopback-next wiki!
 
 How you can extend LoopBack.
 
+Request context:
 ```
-function getEnv @inject('env' env:string) {
+function getEnv( @inject('env') env:string) ) {
   console.log(env);
 }
+```
+
+Application context
+
+```
+app.bind('name').to('foo');
+```
