@@ -1,6 +1,6 @@
 # To be determined
 
-- Alpha release
+- Add known todos here
 
 # June 1, 2017
 
