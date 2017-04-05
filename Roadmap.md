@@ -30,5 +30,5 @@ Project annoucement, a call for contributors
 - Link from `strongloop/loopback` @ritch 
 - Twitter and other Social announcements @DaveYVR
 - YouTube round table @ritch @raymondfeng @bajtos @superkhau
-  - LB.next core team, and other non IBM core members???
+  - LB.next core team and other non IBM core members???
   - Decide on a date and announce
