@@ -1,6 +1,6 @@
 Welcome to the loopback-next wiki!
 
-- Controller: Defines implementation of an API
+- Controller: Defines implementation of an API (remote methods in LB3)
   -  API definition (Swagger file)
 - Repository: collection of data
   - Model: Schema of data in repo.
