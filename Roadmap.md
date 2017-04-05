@@ -1,10 +1,6 @@
 # To be determined
 
-- Alpha
-
----
-
-All dates are subject to change, this list is more of an estimate.
+- Alpha release
 
 # June 1, 2017
 
