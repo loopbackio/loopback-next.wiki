@@ -12,7 +12,7 @@ LoopBack v4.0.0 release
 
 # May 1, 2017
 
-Beta Announcement - Download and Use It (for non-prod)
+Beta Announcement - Download and use it (for non-prod)
 
 - Release to NPM
 - Blog linking to videos, docs, and examples. Also announcing LB to the dev community (not just contributors)
