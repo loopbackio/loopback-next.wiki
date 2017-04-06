@@ -39,6 +39,7 @@ We are committed to providing the same features and user experience as in previo
 
  #### Get Involved
 
- We've been lucky that the users of LoopBack have created an active ecosystem around the framework. With LoopBack.next, there will be even more ways for users to extend, expand, and augment LoopBack functionality. Although there's a long way to go before the first release of LoopBack.next, that means the time to get involved is now. We want you to be closely involved in this next chapter of the LoopBack story. We need your help. We want to hear your thoughts on the direction of the framework and what is important to you.
+ We've been lucky that the users of LoopBack have created an active ecosystem around the framework. With LoopBack.next, there will be even more ways for users to extend, expand, and augment LoopBack functionality. Although there's a long way to go before the first release of LoopBack.next, that means the time to get involved is now. 
 
- Take a look at where we are at now with the project in [the loopback-next repo](github.com/strongloop/loopback-next) and follow the project on GitHub to get updates on changes. Create issues to start conversations about what you care about.
+As Jennifer Pahlka (of Code for America) likes to say, "Decisions are made by those who show up." Want to help decide what happens in LoopBack.next? All you have to do is show up. Take a look at where we are at now with the project in [the loopback-next repo](github.com/strongloop/loopback-next) and follow the project on GitHub to get updates on changes. Create issues to start conversations about what you care about.
+
