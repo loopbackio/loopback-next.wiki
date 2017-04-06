@@ -2,18 +2,18 @@
 
 [Build passing badges][Coverage 100% badge][![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/strongloop/loopback)
 
-
 The pitch. What is loopback, what does it do, what types of problems does it solve.
 clear description of what the project is/does
 
 # Installation
 
-Maybe separate sections for windows/linux/mac, but hopefully can remain the same.
+> May separate out sections for windows/linux/mac, but hopefully can remain the same.
 
-Prepreqs
+Make sure you have the following installed:
 
-- Node.js v7
-- `ts-node` and `typescript` installed globally (`npm i -g ts-node typescript`)
+- [Node.js >= v7](https://nodejs.org)
+- [TypeScript >= v2](https://www.typescriptlang.org/) -- `npm i -g typescript`
+- [`ts-node` >= v3](https://github.com/TypeStrong/ts-node) -- `npm i -g ts-node`
 
 Then:
 
