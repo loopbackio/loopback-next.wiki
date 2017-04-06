@@ -40,7 +40,8 @@ npm link loopback-next
 node index.ts
 ```
 
-For a working project we're using to drive features, see loopback-next-example.
+- Link to getting-started tutorial (which may very well be loopback-next-example)
+- For a working project we're using to drive features, see loopback-next-example.
 
 # Usage
 
@@ -50,14 +51,9 @@ For a working project we're using to drive features, see loopback-next-example.
 - lb controller
 - end with curl for server status/health endpoint which comes OOB
 
-# Getting started
+For more examples of CLI-usage, see [link out to CLI-usage description page on loopback.io]. That page contains:
 
-- Link to getting-started tutorial
-
-# Docs
-
-## CLI/Usage Help
-
+```
 `lb` or `lb -h` - Help for all the top level commands
 
 [Picture of top level usage list]
@@ -65,18 +61,13 @@ For a working project we're using to drive features, see loopback-next-example.
 `lb app -h` - Help for specific commands
 
 [Picture of app level usage list]
+```
 
-## Tutorials and examples
+# Docs
 
-- Link to other tutorials and examples
-
-## Official Docs
-
-Link out to LoopBack.io
-
-## API docs
-
-Link out to apidocs.loopback.io/v4[/en]
+- Tutorials and examples - Link to other tutorials and examples
+- Official Docs - Link out to LoopBack.io
+- API docs - Link out to apidocs.loopback.io/v4[/en]
 
 # Team
 
