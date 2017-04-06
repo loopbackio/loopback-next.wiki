@@ -1,5 +1,6 @@
-**About**
+**Project**
 - [[Roadmap]]
+- [[Badges]]
 
 **Docs**
 - [[Overview]]
