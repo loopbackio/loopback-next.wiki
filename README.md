@@ -54,7 +54,6 @@ For a working project we're using to drive features, see loopback-next-example.
 
 - Link to getting-started tutorial
 
-
 # Docs
 
 ## CLI/Usage Help
@@ -67,7 +66,7 @@ For a working project we're using to drive features, see loopback-next-example.
 
 [Picture of app level usage list]
 
-# Tutorials and examples
+## Tutorials and examples
 
 - Link to other tutorials and examples
 
@@ -84,6 +83,9 @@ Link out to apidocs.loopback.io/v4[/en]
 - Core members/leads
 - Link to all internal members
 - Link to key community contributors
+
+# Contributing
+
 - Join the team link/contribute yourself link
 
 # License
