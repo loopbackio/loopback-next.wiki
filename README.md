@@ -19,7 +19,7 @@ Then:
 
 ```
 # install loopback-next
-git clone git@github.com:strongloop/loopback-next
+git clone https://github.com/strongloop/loopback-next
 cd loopback-next
 npm i
 npm i -g lerna
@@ -27,21 +27,30 @@ lerna bootstrap
 npm link
 ```
 
-If you want to try LB-next in your own project:
+If you want to try out `loopback-next` in your own project:
 
 ```
-# install loopback-next-example
 cd ..
 mkdir my-project
 cd my-project
-npm init -y
 npm link loopback-next
-# code up your index.ts file (with Applications, Servers, etc)
-node index.ts
+# start coding up your project as you would any other Node/TypeScript project
+# ie. code up your index.ts file (with Applications, Servers, etc)
+ts-node index.ts
 ```
 
 - Link to getting-started tutorial (which may very well be loopback-next-example)
 - For a working project we're using to drive features, see loopback-next-example.
+
+If you want to try out our working sample project:
+
+```
+# install loopback-next-example
+cd ..
+git clone https://github.com/strongloop/loopback-next-example
+cd loopback-next-example
+ts-node index.ts
+```
 
 # Usage
 
