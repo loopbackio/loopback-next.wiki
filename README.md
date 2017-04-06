@@ -11,9 +11,9 @@ clear description of what the project is/does
 
 Make sure you have the following installed:
 
-- [Node.js >= v7](https://nodejs.org)
-- [TypeScript >= v2](https://www.typescriptlang.org/) -- `npm i -g typescript`
-- [`ts-node` >= v3](https://github.com/TypeStrong/ts-node) -- `npm i -g ts-node`
+- [Node.js >= 7.0.0](https://nodejs.org)
+- [TypeScript >= 2.0.0](https://www.typescriptlang.org/) -- `npm i -g typescript`
+- [`ts-node` >= 3.0.0](https://github.com/TypeStrong/ts-node) -- `npm i -g ts-node`
 
 Then:
 
