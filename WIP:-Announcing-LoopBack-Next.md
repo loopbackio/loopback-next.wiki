@@ -6,7 +6,7 @@ In 2013 LoopBack started as the joining of several efforts ([Deployd](http://dep
 
 #### What's Next?
 
-Recently the core team has been discussing what the next chapter should be in the LoopBack story. What we should do beyond our commitment to maintaining the framework. We are looking closely at specific features you are asking for and how we can build them. Such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841).
+LoopBack's very active user base means that the core team gets many feature requests. LoopBack users have asked for support for [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841).
 
 The core code has reached a point in complexity which makes these sort of features hard or impossible to add. As we are on-boarding more developers onto the project, it has become more difficult to maintain code consistency and effectively educate everyone about the nuances of certain areas of the source.
 
