@@ -50,7 +50,14 @@ For a working project we're using to drive features, see loopback-next-example.
 - lb controller
 - end with curl for server status/health endpoint which comes OOB
 
-## Help
+# Getting started
+
+- Link to getting-started tutorial
+
+
+# Docs
+
+## CLI/Usage Help
 
 `lb` or `lb -h` - Help for all the top level commands
 
@@ -60,15 +67,15 @@ For a working project we're using to drive features, see loopback-next-example.
 
 [Picture of app level usage list]
 
-# Getting started
-
-- Link to getting-started tutorial
-
 # Tutorials and examples
 
 - Link to other tutorials and examples
 
-# API
+## Official Docs
+
+Link out to LoopBack.io
+
+## API docs
 
 Link out to apidocs.loopback.io/v4[/en]
 
