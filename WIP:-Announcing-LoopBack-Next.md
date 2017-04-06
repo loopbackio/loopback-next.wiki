@@ -6,9 +6,9 @@
 
 #### What's Next?
 
-Recently the core team has been discussing what the next chapter should be in the LoopBack story. What we should do beyond our commitment to maintaining the framework. There are specific features you, our users, are asking for. Such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841).
+Recently the core team has been discussing what the next chapter should be in the LoopBack story. What we should do beyond our commitment to maintaining the framework. We are looking closely at specific features you are asking for and how we can build them. Such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841).
 
-The core code has gotten a little long in the tooth. Features aren't easy to add and in some cases not possible given our current code-base. As we are on-boarding more developers onto the project, it has become more difficult to maintain code consistency and effectively educate everyone about the nuances of certain areas of the source.
+The core code has reached a point in complexity which makes these sort of features hard or impossible to add. As we are on-boarding more developers onto the project, it has become more difficult to maintain code consistency and effectively educate everyone about the nuances of certain areas of the source.
 
 We also have new ideas on how to make developing with LoopBack better. Improved tooling, better integration with Swagger/OpenAPI, significant performance improvements to name a few.
 
