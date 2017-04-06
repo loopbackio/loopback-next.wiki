@@ -8,7 +8,19 @@
 
 #### History
 
-3 and 1/2 years ago, LoopBack started as the joining of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a Backend-as-a-Service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We listened closely to our users and quickly learned that what they needed wasn't a service itself, but a framework to build those kind of services. We based the framework on open standards and specifications to ensure compatibility. We developed it in the open to ensure extensibility but also so we could pay close attention to the problems faced by members of the LoopBack community.
+3 and 1/2 years ago, LoopBack started as the joining of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a Backend-as-a-Service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We listened closely to our users and quickly learned that what they needed wasn't a Backend-as-a-Service itself, but a framework to build those kind of services. We based the framework on open standards and specifications to ensure compatibility. We developed it in the open to ensure so we could pay close attention to the problems faced by members of the LoopBack community.
+
+Over the past year, the core team has been discussing what the next chapter should be in the LoopBack story. What we should do beyond our commitment to maintaining the framework. There are specific features you, our users, are asking for. Such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841).
+
+These and other issues and features aren't easy, and in some cases not possible to fix given our current codebase. Also as we are onboarding new developers to the project, it is becoming more difficult to maintain code consistency and effectively educate everyone about the nuances of certain areas of the source.
+
+Besides things you are asking us for, we also have ideas on how to make developing with LoopBack better. Improved tooling, better integration with Swagger/OpenAPI, significant performance improvements to name a few.
+
+We came to the conclusion that the best way to achieve this was to rewrite LoopBack core using the lessons we've learned over the past 3 and 1/2 years. Our goal is to create a small, focused, and solid core that acts as a foundation that anyone can effortlessly extend to solve new and old problems.
+
+Although we are rewriting the core code and tooling, we are still committing to the following:
+
+ - maintaining the same simple API creation UX
 
  - we are announcing the next chapter of the framework
    - rewriting the core framework in typescript
