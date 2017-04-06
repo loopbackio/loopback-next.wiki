@@ -34,7 +34,7 @@ We plan on adding some important new features:
 We are committed to providing the same features and user experience as in previous versions of LoopBack. We are aware that migrating major versions can suck, and we will work to make upgrading to LoopBack.next as easy as possible.
 
  - You'll still be able to automatically generate APIs based on a model
- - You'll still be able to use the DataJuggler and connectors from 3.x
+ - You'll still be able to use the DataSource Juggler and connectors from 3.x
  - You'll still be able to use the same query syntax
 
  #### Get Involved
