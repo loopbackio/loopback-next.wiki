@@ -8,15 +8,16 @@ In 2013 LoopBack started as the joining of several efforts ([Deployd](http://dep
 
 LoopBack's very active user base means that the core team gets many feature requests. LoopBack users have asked for support for features such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841) and many others.
 
-The core code has reached a point in complexity which makes these sort of features hard or impossible to add. As we are on-boarding more developers onto the project, it has become more difficult to maintain code consistency and effectively educate everyone about the nuances of certain areas of the source.
+The core code has reached a point in complexity which makes these sort of features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project.
 
-We also have new ideas on how to make developing with LoopBack better. Improved tooling, better integration with Swagger/OpenAPI, significant performance improvements to name a few.
+We also have ideas about how to make developing with LoopBack faster and easier. We're working on adding improved tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements.
 
-We came to the conclusion that the best way to achieve all of what is mentioned above is to rewrite LoopBack core and the relevant tooling using the lessons we've learned over the past 3 and 1/2 years. Our goal is to create a small, focused, and solid core that acts as a foundation that anyone can effortlessly extend to solve new and old problems.
+The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. What we've learned has changed our thinking about what users need and how frameworks like LoopBack should be built. 
+
+The basic goal of LoopBack remains the same: to make your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
+
 
 #### What's Changing?
-
-Although we are rewriting the core code and tooling, we are still committed to providing the same features and user experience as in previous version of LoopBack. We are aware that migrating major versions can suck, and we will try to make that as easy as possible. We're keeping support for all connectors and the DataSource Juggler, which means any connector written against the 3.x API will continue to work in the next version of LoopBack (eg. 4.x).
 
 We plan on adding some important new features:
 
@@ -28,8 +29,16 @@ We plan on adding some important new features:
  - Better routing performance / using new Trie-based router
  - plus other user driven features
 
+#### What's The Same? 
+
+We are committed to providing the same features and user experience as in previous versions of LoopBack. We are aware that migrating major versions can suck, and we will work to make upgrading to LoopBack.next as easy as possible.
+
+ - You'll still be able to automatically generate APIs based on a model
+ - You'll still be able to use the DataJuggler and connectors from 3.x
+ - You'll still be able to use the same query syntax
+
  #### Get Involved
 
- This is just the beginning. We want you to be closely involved in this next chapter of the LoopBack story. We need your help. We want to hear your thoughts on the direction of the framework and what is important to you.
+ We've been lucky that the users of LoopBack have created an active ecosystem around the framework. With LoopBack.next, there will be even more ways for users to extend, expand, and augment LoopBack functionality. Although there's a long way to go before the first release of LoopBack.next, that means the time to get involved is now. We want you to be closely involved in this next chapter of the LoopBack story. We need your help. We want to hear your thoughts on the direction of the framework and what is important to you.
 
  Take a look at where we are at now with the project in [the loopback-next repo](github.com/strongloop/loopback-next) and follow the project on GitHub to get updates on changes. Create issues to start conversations about what you care about.
