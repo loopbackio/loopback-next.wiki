@@ -5,23 +5,59 @@
 The pitch. What is loopback, what does it do, what types of problems does it solve.
 clear description of what the project is/does
 
-# Install
+# Installation
 
 Maybe separate sections for windows/linux/mac, but hopefully can remain the same.
 
-```
+Prepreqs
+
+- Node.js v7
+- `ts-node` and `typescript` installed globally (`npm i -g ts-node typescript`)
+
+Then:
 
 ```
+# install loopback-next
+git clone git@github.com:strongloop/loopback-next
+cd loopback-next
+npm i
+npm i -g lerna
+lerna bootstrap
+npm link
+```
 
-# Installation
+If you want to try LB-next in your own project:
 
-Prepreqs -- You will need node v7 (link to node js page to download, or recommend nvm)
+```
+# install loopback-next-example
+cd ..
+mkdir my-project
+cd my-project
+npm init -y
+npm link loopback-next
+# code up your index.ts file (with Applications, Servers, etc)
+node index.ts
+```
+
+For a working project we're using to drive features, see loopback-next-example.
 
 # Usage
 
 [gif with simple CLI usage?]
 
-end with curl for server status/health endpoint which comes OOB.
+- lb app
+- lb controller
+- end with curl for server status/health endpoint which comes OOB
+
+## Help
+
+`lb` or `lb -h` - Help for all the top level commands
+
+[Picture of top level usage list]
+
+`lb app -h` - Help for specific commands
+
+[Picture of app level usage list]
 
 # Getting started
 
