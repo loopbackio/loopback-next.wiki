@@ -81,11 +81,12 @@ Link out to apidocs.loopback.io/v4[/en]
 # Team
 
 - Core members/leads
-- Link to all internal members
-- Link to key community contributors
+- Link to all internal members on loopback.io
+- Link to key community contributors page on loopback.io
 
 # Contributing
 
+- Link to contributing guidelines/overview
 - Join the team link/contribute yourself link
 
 # License
