@@ -49,5 +49,3 @@ Want to get involved but not sure where to start? Try one of these:
  - [Join the LoopBack.next contributors list](https://github.com/strongloop/loopback-next/issues/110)
  - [Chime in on the Controllers MegaThread](https://github.com/strongloop/loopback-next/issues/111)
  - [Read more about whats on the Roadmap](https://github.com/strongloop/loopback-next/wiki/Roadmap)
- - <!-- Place this tag where you want the button to render. -->
-<a class="github-button" href="https://github.com/strongloop/loopback-next" data-style="mega" data-count-href="/strongloop/loopback-next/stargazers" data-count-api="/repos/strongloop/loopback-next#stargazers_count" data-count-aria-label="# stargazers on GitHub" aria-label="Star strongloop/loopback-next on GitHub">Star</a>
