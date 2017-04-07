@@ -14,9 +14,9 @@ Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) an
 
 ## What is a `Controller`?
 
-In the Classic Loopback (2.x/3.x), models were mixing two responsibilities: how to access the data stored in 3rd party systems (databases, SOAP services, etc.) and how to provide a REST API to application's clients. This design made it easy to quickly builds a REST interface for an existing database, but made it difficult to customize the REST API and fine-tune it to the needs of application clients.
+In Loopback (2.x/3.x), models were responsible for both accessing data in other systems (databases, SOAP services, etc.) and providing the application's external REST API. This made it easy to quickly build a REST interface for an existing database, but difficult to customize the REST API and fine-tune it to the needs of application clients.
 
-In LoopBack Next, we are moving to a well-known Model-(View-)Controller pattern, where the code responsible for data access and manipulation is separated from the code responsible for implementing the REST API.
+LoopBack v4 is moving to the well-known Model-(View-)Controller pattern, where the code responsible for data access and manipulation is separated from the code responsible for implementing the REST API.
 
 So again, what's a `Controller`? 
 
