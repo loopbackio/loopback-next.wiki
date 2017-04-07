@@ -76,16 +76,16 @@ export class UserController {
 - API docs - Link out to apidocs.loopback.io/v4[/en]
 
 # Team
-
 <table>
 <tr>
-<td><h4><a href="">Ritchie Martori<br /><img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a></h4></td>
-<td><h4><a href="">Raymond Feng<br /><img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a></h4></td>
-<td><h4><a href="">Miroslav Bajtos<br /><img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a></h4></td>
-<td><h4><a href="">Rand McKinney<br /><img src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a></h4></td>
-<td><h4><a href="">Simon Ho<br /><img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a></h4></td>
+<td><a href="">Ritchie Martori<img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a></td>
+<td><a href="">Raymond Feng<img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a></td>
+<td><a href="">Miroslav Bajtos<img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a></td>
+<td><a href="">Rand McKinney<img src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a></td>
+<td><a href="">Simon Ho<img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a></td>
 </tr>
 </table>
+
 
 
 # Contributing
