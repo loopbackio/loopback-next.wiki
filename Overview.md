@@ -36,6 +36,8 @@ export class UserController {
 }
 ```
 
+The code provides a `UserController` class that implements a single operation `getUserByName`.
+
 ## What is an `api` spec?
 
 API specification describes the API provided by the application. In Classic Loopback, the API was controlled by models and their remote methods, and API specification in Swagger format was generated using `loopback-swagger` module.
@@ -61,6 +63,8 @@ paths:
           schema:
             $ref: '#/definitions/ErrorNotFound'
 ```
+
+The Swagger spec describes a single endpoint `GET /users/{username}` mapped to a controller method `getUserByName`.
 
 ## What is a `Repository`
 
