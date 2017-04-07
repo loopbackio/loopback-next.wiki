@@ -77,16 +77,12 @@ export class UserController {
 
 # Team
 
-<a href=""><img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a>
-<h4>Ritchie Martori</h4>
-<a href=""><img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a>
-<h4>Raymond Feng</h4>
-<a href=""><img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a>
-<h4>Miroslav Bajtos</h4>
-<a href=""><img src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a>
-<h4>Rand McKinney</h4>
-<a href=""><img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a>
-<h4>Simon Ho</h4>
+<h4><a href="">Ritchie Martori<img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a></h4>
+<h4><a href="">Raymond Feng<img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a></h4>
+<h4><a href="">Miroslav Bajtos<img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a></h4>
+<h4><a href="">Rand McKinneyimg src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a></h4>
+<h4><a href="">Simon Ho<img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a></h4>
+
 
 # Contributing
 
