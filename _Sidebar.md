@@ -20,7 +20,7 @@
 - [[Repository Composition]]
 - [[Installing Connectors]]
 - [[Getting started intermediate]]
-  - Segway into GS2 (Might be actual CodeHub building from this point)
+  - Segue into GS2 (Might be actual CodeHub building from this point)
 
 **API Reference**
  - [[Application]]
