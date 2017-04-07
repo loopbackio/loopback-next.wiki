@@ -11,8 +11,6 @@ LoopBack makes it easy to build modern applications that require complex integra
 
 # Installation
 
-> May separate out sections for windows/linux/mac, but hopefully can remain the same.
-
 Make sure you have the following installed:
 
 - [Node.js](https://nodejs.org) >= 7.0.0
@@ -22,7 +20,7 @@ Make sure you have the following installed:
 Then:
 
 ```
-# install loopback-next
+# install loopback-next dev version
 git clone https://github.com/strongloop/loopback-next
 cd loopback-next
 npm i
@@ -58,11 +56,18 @@ ts-node index.ts
 
 # Usage
 
-API definition example
-
-Controller example
-
-Repository example
+```ts
+export class UserController {
+  public async getUserByName(username: string): Promise<UserResponse> {
+    const users = new UserRepository();
+    const user = await users.findOne({where: {username: username}});
+    if (!user) {
+      throw createHttpError.NotFound(`User ${username} not found.`);
+    }
+    return new UserResponse(user);
+  }
+}
+```
 
 # Docs
 
