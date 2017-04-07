@@ -2,7 +2,12 @@
 
 [Build passing badges][Coverage 100% badge][![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/strongloop/loopback)
 
-LoopBack makes your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible.
+LoopBack makes it easy to build modern applications that require complex integrations.
+
+ - Fast, small, extensible core
+ - Generate real APIs with a single command
+ - Define your data and endpoints with OpenAPI 
+ - No maintaining generated code
 
 # Installation
 
