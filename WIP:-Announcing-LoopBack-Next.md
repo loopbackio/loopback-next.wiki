@@ -43,3 +43,9 @@ We are committed to providing the same features and user experience as in previo
 
 As Jennifer Pahlka (of Code for America) likes to say, "Decisions are made by those who show up." Want to help decide what happens in LoopBack.next? All you have to do is show up. Take a look at where we are at now with the project in [the loopback-next repo](github.com/strongloop/loopback-next) and follow the project on GitHub to get updates on changes. Create issues to start conversations about what you care about.
 
+Want to get involved but not sure where to start? Try one of these:
+
+ - [Take a look at the LoopBack.next Overview](https://github.com/strongloop/loopback-next/wiki/Overview)
+ - [Join the LoopBack.next contributors list](https://github.com/strongloop/loopback-next/issues/110)
+ - [Chime in on the Controllers MegaThread](https://github.com/strongloop/loopback-next/issues/111)
+ - [Read more about whats on the Roadmap](https://github.com/strongloop/loopback-next/wiki/Roadmap)
