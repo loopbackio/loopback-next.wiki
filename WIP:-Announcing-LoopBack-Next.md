@@ -2,7 +2,7 @@
 
 #### History
 
-In 2013 LoopBack started as the joining of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a Backend-as-a-Service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We listened closely to our users and quickly learned that what they needed wasn't a Backend-as-a-Service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility. We developed LoopBack in the open to ensure so we could pay close attention users' problems and needs.
+In 2013, we started LoopBack as the evolutijon of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We listened closely to our users and quickly learned that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility. We developed LoopBack in the open to ensure so we could pay close attention users' problems and needs.
 
 #### What's Next?
 
@@ -14,7 +14,7 @@ The core code has reached a point in complexity which makes such features hard o
 
 > Begs the question of how LB4 addresses the complexity issue?  Above states the problem but not how it's being fixed.
 
-We also have ideas about how to make developing with LoopBack faster and easier. We're working on adding better  tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements. 
+We also have ideas about how to make it easier and faster to develop with LoopBack. We're working on adding better tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements. 
 
 The basic goal of LoopBack remains the same: to make your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
 
@@ -23,16 +23,16 @@ The basic goal of LoopBack remains the same: to make your data usable. With Loop
 We plan on adding some important new features:
 
  - 100% promise-based APIs and `async` and `await` as first-class keywords.
- - Being able to choose to use JavaScript or **TypeScript**
- - Better extensibility, ability to override any aspect of the framework (eg. no more built in User model pain, easily replace parts of ACL with your own)
- - Define APIs / remote methods with OpenAPI (Swagger)
- - Organize business and other logic into controllers with their own opinionated API or generate an PersistedModel style API
- - Better routing performance / using new Trie-based router
- - plus other user driven features
+ - Being able to choose to use JavaScript or **TypeScript**.
+ - Better extensibility, ability to override any aspect of the framework (for example, no more built-in User model pain, easily replace parts of ACL with your own).
+ - Define APIs / remote methods with OpenAPI (Swagger).
+ - Organize business and other logic into controllers with their own opinionated API or generate an PersistedModel style API.
+ - Better routing performance / using new Trie-based router.
+ - plus other user-driven features.
 
 #### What's The Same? 
 
-We are committed to providing the same features and user experience as in previous versions of LoopBack. We are aware that migrating major versions can suck, and we will work to make upgrading to LoopBack.next as easy as possible.
+We are committed to providing the same features and user experience as in previous versions of LoopBack. We know  that migrating major versions can suck, and we will work to make upgrading to LoopBack.next as easy as possible.
 
 You'll still be able to:
 
@@ -42,7 +42,7 @@ You'll still be able to:
 
  #### Get Involved
 
- We've been lucky that the users of LoopBack have created an active ecosystem around the framework. With LoopBack.next, there will be even more ways for users to extend, expand, and augment LoopBack functionality. Although there's a long way to go before the first release of LoopBack.next, that means the time to get involved is now. 
+We've been lucky that the users of LoopBack have created an active ecosystem around the framework. With LoopBack.next, there will be even more ways for users to extend, expand, and augment LoopBack functionality. Although there's a long way to go before the first release of LoopBack.next, that means the time to get involved is now. 
 
 As Jennifer Pahlka (of Code for America) likes to say, "Decisions are made by those who show up." Want to help decide what happens in LoopBack.next? All you have to do is show up. Take a look at where we are at now with the project in [the loopback-next repo](http://github.com/strongloop/loopback-next) and follow the project on GitHub to get updates on changes. Create issues to start conversations about what you care about.
 
