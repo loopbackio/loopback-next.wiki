@@ -2,8 +2,7 @@
 
 [Build passing badges][Coverage 100% badge][![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/strongloop/loopback)
 
-The pitch. What is loopback, what does it do, what types of problems does it solve.
-clear description of what the project is/does
+LoopBack makes your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible.
 
 # Installation
 
