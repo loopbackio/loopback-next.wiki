@@ -77,9 +77,16 @@ export class UserController {
 
 # Team
 
-- Core members/leads
-- Link to all internal members on loopback.io
-- Link to key community contributors page on loopback.io
+<a href=""><img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a>
+<h4>Ritchie Martori</h4>
+<a href=""><img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a>
+<h4>Raymond Feng</h4>
+<a href=""><img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a>
+<h4>Miroslav Bajtos</h4>
+<a href=""><img src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a>
+<h4>Rand McKinney</h4>
+<a href=""><img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a>
+<h4>Simon Ho</h4>
 
 # Contributing
 
