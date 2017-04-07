@@ -79,4 +79,4 @@ Repository example
 
 # License
 
-MIT - Maybe link to /LICENSE
+[MIT](https://github.com/strongloop/loopback-next/blob/master/LICENSE)
