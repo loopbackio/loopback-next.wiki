@@ -10,9 +10,11 @@ The core LoopBack team has talked to thousands of people about LoopBack over the
 
 LoopBack's very active user base means that the core team gets many feature requests. LoopBack users have asked for support for features such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841) and many others.
 
-The core code has reached a point in complexity which makes these sort of features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project.
+The core code has reached a point in complexity which makes such features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project.
 
-We also have ideas about how to make developing with LoopBack faster and easier. We're working on adding improved tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements. 
+> Begs the question of how LB4 addresses the complexity issue?  Above states the problem but not how it's being fixed.
+
+We also have ideas about how to make developing with LoopBack faster and easier. We're working on adding better  tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements. 
 
 The basic goal of LoopBack remains the same: to make your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
 
@@ -20,7 +22,7 @@ The basic goal of LoopBack remains the same: to make your data usable. With Loop
 
 We plan on adding some important new features:
 
- - 100% promise based APIs + `async` and `await` as first class keywords
+ - 100% promise-based APIs and `async` and `await` as first-class keywords.
  - Being able to choose to use JavaScript or **TypeScript**
  - Better extensibility, ability to override any aspect of the framework (eg. no more built in User model pain, easily replace parts of ACL with your own)
  - Define APIs / remote methods with OpenAPI (Swagger)
