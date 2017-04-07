@@ -86,6 +86,7 @@ export class UserController {
 </tr>
 </table>
 
+[See all contributors](https://github.com/strongloop/loopback-next/graphs/contributors)
 
 # Contributing
 
