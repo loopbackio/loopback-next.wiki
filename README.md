@@ -74,8 +74,8 @@ Repository example
 
 # Contributing
 
-- Link to contributing guidelines/overview
-- Join the team link/contribute yourself link
+- [Guidelines](http://loopback.io/doc/en/lb4/Contributing.html)
+- [Join the team](http://loopback.io/doc/en/lb4/Contributing.html)
 
 # License
 
