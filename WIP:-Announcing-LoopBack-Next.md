@@ -6,16 +6,15 @@ In 2013 LoopBack started as the joining of several efforts ([Deployd](http://dep
 
 #### What's Next?
 
+The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. These discussions have molded our thinking about what users need and how to build and maintain a robust framework such as LoopBack.
+
 LoopBack's very active user base means that the core team gets many feature requests. LoopBack users have asked for support for features such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841) and many others.
 
 The core code has reached a point in complexity which makes these sort of features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project.
 
-We also have ideas about how to make developing with LoopBack faster and easier. We're working on adding improved tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements.
-
-The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. What we've learned has changed our thinking about what users need and how frameworks like LoopBack should be built. 
+We also have ideas about how to make developing with LoopBack faster and easier. We're working on adding improved tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements. 
 
 The basic goal of LoopBack remains the same: to make your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
-
 
 #### What's Changing?
 
