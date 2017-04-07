@@ -78,14 +78,13 @@ export class UserController {
 # Team
 <table>
 <tr>
-<td><a href="">Ritchie Martori<img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a></td>
-<td><a href="">Raymond Feng<img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a></td>
-<td><a href="">Miroslav Bajtos<img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a></td>
-<td><a href="">Rand McKinney<img src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a></td>
-<td><a href="">Simon Ho<img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a></td>
+<td><a href="http://github.com/ritch">Ritchie Martori<img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60"></a></td>
+<td><a href="http://github.com/raymondfeng">Raymond Feng<img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a></td>
+<td><a href="http://github.com/bajtos">Miroslav Bajtos<img src="https://avatars2.githubusercontent.com/u/1140553?v=3&s=60"></a></td>
+<td><a href="http://github.com/crandmck">Rand McKinney<img src="https://avatars2.githubusercontent.com/u/2925364?v=3&s=60"></a></td>
+<td><a href="http://github.com/superkhau">Simon Ho<img src="https://avatars1.githubusercontent.com/u/1617364?v=3&s=60"></a></td>
 </tr>
 </table>
-
 
 
 # Contributing
