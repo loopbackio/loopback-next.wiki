@@ -27,7 +27,8 @@ A `Controller` is an ES6/TypeScript class that provides implementation of operat
 ```ts
 export class UserController {
   public async getUserByName(username: string): Promise<UserResponse> {
-    const user = await db.Users.findOne({where: {username: username}});
+    const users = new UserRepository();
+    const user = await users.findOne({where: {username: username}});
     if (!user) {
       throw createHttpError.NotFound(`User ${username} not found.`);
     }
