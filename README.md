@@ -4,10 +4,10 @@
 
 LoopBack makes it easy to build modern applications that require complex integrations.
 
- - Fast, small, extensible core
- - Generate real APIs with a single command
- - Define your data and endpoints with OpenAPI 
- - No maintaining generated code
+- Fast, small, extensible core
+- Generate real APIs with a single command
+- Define your data and endpoints with OpenAPI
+- No maintaining generated code
 
 # Installation
 
@@ -38,19 +38,6 @@ cd my-project
 npm link loopback-next
 # start coding up your project as you would any other Node/TypeScript project
 # ie. code up your index.ts file (with Applications, Servers, etc)
-ts-node index.ts
-```
-
-- Link to getting-started tutorial (which may very well be loopback-next-example)
-- For a working project we're using to drive features, see loopback-next-example.
-
-If you want to try out our working sample project:
-
-```
-# install loopback-next-example
-cd ..
-git clone https://github.com/strongloop/loopback-next-example
-cd loopback-next-example
 ts-node index.ts
 ```
 
