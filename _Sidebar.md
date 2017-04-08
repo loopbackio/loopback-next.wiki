@@ -1,5 +1,7 @@
 **Project**
 - [[Roadmap]]
+- [[Tutorials and Examples]]
+
 - [[Badges]]
 - [[README]]
 
@@ -7,8 +9,7 @@
 - [[Overview]]
 - [[Getting started]]
 - [[Install]]
-- [[Examples]]
-  - [[CodeHub]]
+
 
 **Tutorials**
 - [[Testing Your Application]]
