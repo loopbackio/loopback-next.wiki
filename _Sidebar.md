@@ -1,12 +1,17 @@
 **Project**
 - [[Roadmap]]
 - [[Tutorials and Examples]]
-- [[README]]
 
 **Docs**
 - [[Overview]]
-- [[Getting started]]
+
+---
+
+# WIP
+
+- [[README]]
 - [[Install]]
+- [[Getting started]]
 
 **Tutorials**
 - [[Testing Your Application]]
