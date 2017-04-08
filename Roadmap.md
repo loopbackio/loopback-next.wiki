@@ -1,7 +1,3 @@
-# To be determined
-
-- Add known todos here
-
 # June 1, 2017
 
 LoopBack v4.0.0 release
