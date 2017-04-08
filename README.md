@@ -45,9 +45,9 @@ export class UserController {
 
 # Docs
 
-- Tutorials and examples - Link to other tutorials and examples
-- Official Docs - Link out to LoopBack.io
-- API docs - Link out to apidocs.loopback.io/v4[/en]
+- [[Tutorials and examples]]
+- [Official Docs](http://loopback.io/doc/en/lb4/index.html)
+>- API docs
 
 # Team
 <table>
