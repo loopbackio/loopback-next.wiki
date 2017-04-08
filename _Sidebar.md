@@ -1,8 +1,6 @@
 **Project**
 - [[Roadmap]]
 - [[Tutorials and Examples]]
-
-- [[Badges]]
 - [[README]]
 
 **Docs**
