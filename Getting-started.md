@@ -1,4 +1,4 @@
-> Work in progress
+> WORK IN PROGRESS
 
 - What are the basic building blocks
   - Link to domain model
