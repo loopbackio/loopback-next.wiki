@@ -4,14 +4,16 @@
 
 **Docs**
 - [[Overview]]
+- [[Installation]]
+- [[Getting started]]
 
 ---
 
 # WIP
 
 - [[README]]
-- [[Install]]
-- [[Getting started]]
+
+
 
 **Tutorials**
 - [[Testing Your Application]]
