@@ -4,8 +4,6 @@
 
 In 2013, we started LoopBack as the evolution of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility and developed it in the open to ensure so we could address users' problems and needs.
 
-> What's "Free-Lunch"?  (Google didn't return any obvious hits).  If you're going to mention it, then provide a link, otherwise it doesn't add any value.
-
 #### What's Next?
 
 The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. These discussions have molded our thinking about what users need and how to proceed.
