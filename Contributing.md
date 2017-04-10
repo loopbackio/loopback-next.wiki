@@ -1,4 +1,16 @@
-## Running tests
+# Package management
+
+## Shared dependencies
+
+Regular NPM install at the package root:
+
+```
+npm i -D mocha
+```
+
+You DO NOT need to install in the submodules as Lerna figures it out for you.
+
+# Running tests
 
 ```shell
 git clone https://github.com/strongloop/loopback-next.git
@@ -8,7 +20,7 @@ lerna bootstrap
 npm run test
 ```
 
-### Commands
+## Commands
 
 Run all tests (unit, then integration, then acceptance) for all packages:
 
