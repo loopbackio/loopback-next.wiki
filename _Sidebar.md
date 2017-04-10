@@ -1,6 +1,7 @@
 **Project**
 - [[Roadmap]]
 - [[Tutorials and Examples]]
+- [[Contributing]]
 
 **Docs**
 - [[Overview]]
