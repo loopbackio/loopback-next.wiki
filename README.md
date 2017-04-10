@@ -73,8 +73,8 @@ export class UserController {
 
 # Contributing
 
-- [Guidelines](http://loopback.io/doc/en/lb4/Contributing.html)
-- [Join the team](http://loopback.io/doc/en/lb4/Contributing.html)
+- [[Guidelines]]
+- [[Join the team]]
 
 # License
 
