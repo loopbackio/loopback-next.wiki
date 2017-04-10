@@ -10,13 +10,11 @@ The core LoopBack team has talked to thousands of people about LoopBack over the
 
 LoopBack's very active user base means that the core team gets many feature requests. LoopBack users have asked for support for features such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841) and many others.
 
-The core code has reached a point in complexity which makes such features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project.
+The core code has reached a point in complexity which makes such features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project. LoopBack.next is and attempt to solve these problems by building a new small, powerful, fast, and flexible core. 
 
-> Begs the question of how LB4 addresses the complexity issue?  Above states the problem but not how it's being fixed.
+This new core will allow us to greatly improve the LoopBack developer experience. On top of the core, we're working on adding better tooling, new integrations with OpenAPI (Swagger), as well as making significant performance improvements to routing.
 
-We also have ideas about how to make it easier and faster to develop with LoopBack. We're working on adding better tooling, better integration with OpenAPI (Swagger), as well as making significant performance improvements. 
-
-The basic goal of LoopBack remains the same: to make your data usable. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
+The basic goal of LoopBack remains the same: to make it easy to build apps that use new or existing data. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
 
 #### What's Changing?
 
