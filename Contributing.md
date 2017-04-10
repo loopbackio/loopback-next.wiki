@@ -1,3 +1,9 @@
+
+- [Package management]
+- [Running tests]
+
+---
+
 # Package management
 
 ## Shared dependencies
