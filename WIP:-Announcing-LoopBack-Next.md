@@ -27,7 +27,7 @@ We plan on adding some important new features:
  - Better extensibility, ability to override any aspect of the framework (for example, no more built-in User model pain, easily replace parts of ACL with your own).
  - Define APIs / remote methods with OpenAPI (Swagger).
  - Organize business and other logic into controllers with their own opinionated API or generate an PersistedModel style API.
- - Better routing performance / using new Trie-based router.
+ - Better routing performance (new Trie-based router).
  - plus other user-driven features.
 
 #### What's The Same? 
