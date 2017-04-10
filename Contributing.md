@@ -1,4 +1,4 @@
-## Testing
+## Running tests
 
 ```shell
 git clone https://github.com/strongloop/loopback-next.git
