@@ -2,17 +2,19 @@
 
 #### History
 
-In 2013, we started LoopBack as the evolutijon of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). We listened closely to our users and quickly learned that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility. We developed LoopBack in the open to ensure so we could pay close attention users' problems and needs.
+In 2013, we started LoopBack as the evolution of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility and developed it in the open to ensure so we could address users' problems and needs.
+
+> What's "Free-Lunch"?  (Google didn't return any obvious hits).  If you're going to mention it, then provide a link, otherwise it doesn't add any value.
 
 #### What's Next?
 
-The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. These discussions have molded our thinking about what users need and how to build and maintain a robust framework such as LoopBack.
+The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. These discussions have molded our thinking about what users need and how to proceed.
 
-LoopBack's very active user base means that the core team gets many feature requests. LoopBack users have asked for support for features such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841) and many others.
+LoopBack's active user base means that the core team gets many feature requests. LoopBack users have asked for support for features such as [ES6 classes](https://github.com/strongloop/loopback/issues/2083), [TypeScript](https://github.com/strongloop/loopback/issues/1692), and [GraphQL](https://github.com/strongloop/loopback/issues/1841) and many others.
 
-The core code has reached a point in complexity which makes such features hard or impossible to add. This complexity also makes it difficult to add new contributors to the project. LoopBack.next is and attempt to solve these problems by building a new small, powerful, fast, and flexible core. 
+The core code has reached a point in complexity that makes hard or impossible to add such features. This complexity also makes it difficult to add new contributors to the project. The next version addresses these problems by starting from a new small, powerful, fast, and flexible core. 
 
-This new core will allow us to greatly improve the LoopBack developer experience. On top of the core, we're working on adding better tooling, new integrations with OpenAPI (Swagger), as well as making significant performance improvements to routing.
+This new core will allow us to greatly improve the LoopBack developer experience. On top of the core, we're working on adding better tooling, new integrations with OpenAPI (Swagger), and making significant performance improvements to routing.
 
 The basic goal of LoopBack remains the same: to make it easy to build apps that use new or existing data. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
 
