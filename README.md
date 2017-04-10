@@ -1,13 +1,21 @@
+# Todo
+
+- Add page logo
+- Add build passing badges
+- Add coverage badges
+
+---
+
 [Page Logo]
 
-[Build passing badges][Coverage 100% badge][![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/strongloop/loopback)
+[Build passing badges][Coverage 100% badge]
 
 LoopBack makes it easy to build modern applications that require complex integrations.
 
-- Fast, small, extensible core
+- Small, fast, powerful, extensible
 - Generate real APIs with a single command
 - Define your data and endpoints with OpenAPI
-- No maintaining generated code
+- No maintenance of generated code
 
 # Installation
 
