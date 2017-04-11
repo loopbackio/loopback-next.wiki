@@ -5,12 +5,11 @@
 
 # Package management
 
-## Shared dependencies
-
 Regular NPM install at the package root:
 
 ```
 npm i -D mocha
+lerna bootstrap
 ```
 
 You DO NOT need to install in the submodules as Lerna figures it out for you.
