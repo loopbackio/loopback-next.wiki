@@ -1,9 +1,10 @@
+- For things we want app devs to customize, we should be injecting behaviour/strategy
+  - This should be independent of our bindings implementation
+- 
+
 ```
 const app = new Application();
-
-
     app.bind(Bindings.AUTHORIZATION).to(() => {
-
       const ctx = this;
 
       const args = ctx.get(OPERATION_ARGS);
