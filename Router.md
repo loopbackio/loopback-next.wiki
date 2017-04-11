@@ -13,6 +13,185 @@ I think the second option is better, because it makes it easier to inject depend
 
 TODO: clean up the bottom, make the code examples more concise
 
+**Class-based customization**
+
+Raw code - clean me up please!
+
+```ts
+    class LoopBackParser extends SwaggerParser {
+
+      constructor(private swagger){}
+
+      parseArgs(req) {
+
+        const args = super.parseArgs(req);
+
+        // massage args
+
+        return args;
+
+      }
+
+      
+
+      validateArgs(req, args) {
+
+        super.validateArgs(req, args);
+
+        // extra validation - call 3rd party postal address validation service
+
+      }
+
+    }
+
+
+    // THIS IS WHAT WE WANT TO BIND
+
+    app.bind('RequestParser').to(LoopBackParser);
+
+
+    // SOMEWHERE IN APP/SERVER
+
+    app.bind('LoopBackRouter').to(LoopBackRouter);
+
+    app.bind('routerInstance').to(() => { app.createInstance('LoopBackRouter'); });
+
+
+    // INSIDE CONTEXT 
+
+    Context.createInstance(ctorBindingKey: string) {
+
+      const Ctor = this.get('LoopBackRouter');
+
+      const args = [];
+
+      for (argMeta of Reflect.metadata for Ctor arguments) {
+
+        args.push this.get(argMeta.inject); // .inject was set via @inject
+
+      }
+
+      return Ctor.apply(new what?, args);
+
+    }
+
+
+    // INJECT BEHAVIOUR (STRATEGY), NOT VALUES        
+
+    class SwaggerRouter {
+
+      constructor(@inject('RequestParser') private parser: RequestParser) {
+
+      }
+
+    }
+
+  
+  
+  class 
+
+    new SwaggerRouter({
+
+      parseArgs: (req, swagger) => { // someth
+
+    app.bind(OPERATION_ARGS).toDynamic(() => {
+
+      // call binding function from before my customization
+
+      // this fn may have been already customized by somebody else
+
+      const args = await super();
+
+      // do our customization
+
+      massage(args, this.get('req'));
+
+      // return the result
+
+      return args;
+
+    });
+```
+
+**Function-based customization**
+
+Raw code - clean me up please!
+
+```ts
+    // Bad - rebinding values - this cannot be injected via DependencyInjection/IoC
+
+    // because values are not dependencies of SwaggerRouter
+
+    // They are computed by the router as part of router's job,
+
+    // they are intermediate output of router.
+
+    ctx.bind(OPERATION_ARGS).to({ id: 1, name: 'Jane' });
+
+
+    // Good - rebinding behaviour - this can be injected
+
+    // Because behaviour/stragegy is what the router depends on.
+
+    // The strategy determines how the router works under the hood
+
+    ctx.bind(OPERATION_ARGS_PARSER).to((req) => {
+
+      return { id: 1, name: 'Jane' };
+
+    });
+
+        
+
+
+    // EXAMPLE of doing DependencyInjection with IoC at function-level 
+
+    // Too many levels of inception, Miroslav prefers class-based design
+
+    // shown a bit above
+
+
+    // default
+
+    app.bind(OPERATION_ARGS_PARSER_BUILDER).toDynamic(() => app.get('OPERATION_ARGS_PARSER'));
+
+    app.bind(OPERATIONS_ARGS_PARSER).toDynamic(() => SwaggerRouter.parseOperationArgs(app.get(SPEC))).memoize();
+
+    app.bind(SPEC).onChange(() => app.bind(OPERATION_ARGS_PARSER).invalidateCache());
+
+
+    // customization
+
+    app.bind(OPERATION_ARGS_PARSER).toDynamic(() => {
+
+      return (req) => {
+
+        const args = SwaggerRouter.parseOperationArgs(spec, req);
+
+        massage(args);
+
+        return args;
+
+      };
+
+    });
+
+
+    class SwaggerRouter {
+
+      constructor(@inject('OPERATION_ARGS_PARSER_BUILDER') private parserBuilder:
+
+         (spec: SwaggerObject) => (req: Request) => Object {
+
+      }
+
+    }
+```
+
+---
+
+Full unprocessed notes from our chat:
+
 ```
 const app = new Application();
     app.bind(Bindings.AUTHORIZATION).to(() => {
@@ -113,7 +292,7 @@ http.createServer handler fn
 
         const args = super.parseArgs(req);
 
-        // massage
+        // massage args
 
         return args;
 
