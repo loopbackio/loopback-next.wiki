@@ -5,14 +5,14 @@
 
 # Package management
 
-Regular NPM install at the package root:
+Regular NPM install at the package root and use lerna to install submodule dependencies.
 
 ```
 npm i -D mocha
 lerna bootstrap
 ```
 
-You DO NOT need to install in the submodules as Lerna figures it out for you.
+>You DO NOT need to install in the submodules as Lerna figures it out for you.
 
 # Running tests
 
