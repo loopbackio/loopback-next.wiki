@@ -1,6 +1,17 @@
-- For things we want app devs to customize, we should be injecting behaviour/strategy
-  - This should be independent of our bindings implementation
-- 
+For things we want app devs to customize, we should be injecting behaviour/strategy, not re-binding values. That way the code implementing the actual (business) logic can stay decoupled from our IoC container (`ctx.bind`).
+
+For example:
+ - In order to customize the operation arguments, the developer should rebind the strategy we use to compute the arguments inside the router. They should not be rebinding getter functions for OPERATION_ARGS bindings.
+
+Miroslav sees two approaches:
+ 1. customize at individual function level (parse args, lookup operation name, etc.)
+ 2. customize at more coarse-grained level, e.g. define a Strategy class/interface for customizing Router's behaviour, where the class/interface provides public methods implementing individual strategy functions from above.
+
+I think the second option is better, because it makes it easier to inject dependencies via class constructors, cache class instances, etc. If we take the function-level approach, then we have to deal with DI and caching manually, which creates too many levels of inception.
+
+---
+
+TODO: clean up the bottom, make the code examples more concise
 
 ```
 const app = new Application();
