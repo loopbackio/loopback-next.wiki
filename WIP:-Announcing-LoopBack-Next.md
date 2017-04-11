@@ -14,7 +14,7 @@ The core code has reached a point in complexity that makes hard or impossible to
 
 This new core will allow us to greatly improve the LoopBack developer experience. On top of the core, we're working on adding better tooling, new integrations with OpenAPI (Swagger), and making significant performance improvements to routing.
 
-The basic goal of LoopBack remains the same: to make it easy to build apps that use new or existing data. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible.   We're referring to this release as "LoopBack.next" (even though it will almost certainly end up being LoopBack version 4) to emphasize the fact that it will be a major departure from previous releases, while retaining the same overall goal.
+The basic goal of LoopBack remains the same: to make it easy to build apps that use new or existing data. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible.   We're referring to this release as "LoopBack.next" (even though it likely will be LoopBack version 4) to emphasize the fact that it will be a major advance from previous releases, while retaining the same overall goal.
 
 #### What's Changing?
 
