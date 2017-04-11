@@ -7,7 +7,7 @@ Miroslav sees two approaches:
  1. customize at individual function level (parse args, lookup operation name, etc.)
  2. customize at more coarse-grained level, e.g. define a Strategy class/interface for customizing Router's behaviour, where the class/interface provides public methods implementing individual strategy functions from above.
 
-I think the second option is better, because it makes it easier to inject dependencies via class constructors, cache class instances, etc. If we take the function-level approach, then we have to deal with DI and caching manually, which creates too many levels of inception.
+~~I think the second option is better, because it makes it easier to inject dependencies via class constructors, cache class instances, etc. If we take the function-level approach, then we have to deal with DI and caching manually, which creates too many levels of inception.~~
 
 ---
 
@@ -23,168 +23,107 @@ Raw code - clean me up please!
       constructor(private swagger){}
 
       parseArgs(req) {
-
         const args = super.parseArgs(req);
-
         // massage args
-
         return args;
-
       }
-
-      
 
       validateArgs(req, args) {
-
         super.validateArgs(req, args);
-
         // extra validation - call 3rd party postal address validation service
-
       }
-
     }
 
 
     // THIS IS WHAT WE WANT TO BIND
-
     app.bind('RequestParser').to(LoopBackParser);
 
-
     // SOMEWHERE IN APP/SERVER
-
     app.bind('LoopBackRouter').to(LoopBackRouter);
-
     app.bind('routerInstance').to(() => { app.createInstance('LoopBackRouter'); });
 
-
     // INSIDE CONTEXT 
-
     Context.createInstance(ctorBindingKey: string) {
-
       const Ctor = this.get('LoopBackRouter');
-
       const args = [];
-
       for (argMeta of Reflect.metadata for Ctor arguments) {
-
         args.push this.get(argMeta.inject); // .inject was set via @inject
-
       }
-
       return Ctor.apply(new what?, args);
-
     }
 
-
-    // INJECT BEHAVIOUR (STRATEGY), NOT VALUES        
-
+    // THE ROUTER IMPLEMENTATION
     class SwaggerRouter {
-
-      constructor(@inject('RequestParser') private parser: RequestParser) {
-
+      constructor(
+        @inject(SPEC) private spec: SwaggerObject,
+        @inject('RequestParser') private parser: RequestParser) {
       }
 
+      handle(req, res) {
+        const args = parser.parseArgs(req);
+        const validationResult = await parser.validateArgs(req, args);
+        // etc.
+      }
     }
-
-  
-  
-  class 
-
-    new SwaggerRouter({
-
-      parseArgs: (req, swagger) => { // someth
-
-    app.bind(OPERATION_ARGS).toDynamic(() => {
-
-      // call binding function from before my customization
-
-      // this fn may have been already customized by somebody else
-
-      const args = await super();
-
-      // do our customization
-
-      massage(args, this.get('req'));
-
-      // return the result
-
-      return args;
-
-    });
-```
+ ```
 
 **Function-based customization**
 
 Raw code - clean me up please!
 
 ```ts
-    // Bad - rebinding values - this cannot be injected via DependencyInjection/IoC
-
-    // because values are not dependencies of SwaggerRouter
-
-    // They are computed by the router as part of router's job,
-
-    // they are intermediate output of router.
-
-    ctx.bind(OPERATION_ARGS).to({ id: 1, name: 'Jane' });
-
-
-    // Good - rebinding behaviour - this can be injected
-
-    // Because behaviour/stragegy is what the router depends on.
-
-    // The strategy determines how the router works under the hood
-
-    ctx.bind(OPERATION_ARGS_PARSER).to((req) => {
-
-      return { id: 1, name: 'Jane' };
-
-    });
-
-        
-
-
     // EXAMPLE of doing DependencyInjection with IoC at function-level 
 
-    // Too many levels of inception, Miroslav prefers class-based design
-
-    // shown a bit above
-
-
     // default
-
-    app.bind(OPERATION_ARGS_PARSER_BUILDER).toDynamic(() => app.get('OPERATION_ARGS_PARSER'));
-
     app.bind(OPERATIONS_ARGS_PARSER).toDynamic(() => SwaggerRouter.parseOperationArgs(app.get(SPEC))).memoize();
-
     app.bind(SPEC).onChange(() => app.bind(OPERATION_ARGS_PARSER).invalidateCache());
 
-
     // customization
-
     app.bind(OPERATION_ARGS_PARSER).toDynamic(() => {
-
-      return (req) => {
-
-        const args = SwaggerRouter.parseOperationArgs(spec, req);
-
+      const spec = app.get(SPEC);
+      const defaultParser = SwaggerRouter.createArgsParser(spec)
+      return function customizeArguments => {
+        const args = defaultParser(req);
         massage(args);
-
         return args;
-
       };
-
     });
 
+    // PROPOSED SUGAR API
+    app.rebindToDynamic(OPERATION_ARGS_PARSER, (ctx, oldGetter) => {
+      // returns whatever OPERATION_ARGS_PARSER was bind to previously
+      const defaultParser = oldGetter();
 
+      return function customizeArguments(req) {
+        const args = defaultParser(req);
+        massage(args);
+        return args;
+      };
+    });
+
+    // WHAT WE ARE MISSING BTW - INJECT PARAMETERS TO DYNAMIC GETTER FUNCTIONS
+    app.bind('API_VERSION').toDynamic(
+      (@inject spec: SwaggerObject) => spec.info.version
+    );
+
+    // ROUTER IMPLEMENTATION
     class SwaggerRouter {
+      constructor(
+        @inject(SPEC) private spec: SwaggerObject,
+        @inject('OPERATIONS_ARGS_PARSER') private parseArgs?: (req: Request) => Object),
+        @inject(...) private validateArgs?: (req, args) => ValidationResult) {
 
-      constructor(@inject('OPERATION_ARGS_PARSER_BUILDER') private parserBuilder:
-
-         (spec: SwaggerObject) => (req: Request) => Object {
-
+        if (!parseArgs)
+          parseArgs = SwaggerRouter.createArgsParser(spec);
+        if (!validateArgs)
+          validateArts = SwaggerRouter.createArgsValidator(spec);
       }
 
+      handle(req, res) {
+        const args = parseArgs(req);
+        const validationResult = await validateArgs(req, args);
+        // etc.
+      }
     }
 ```
 
