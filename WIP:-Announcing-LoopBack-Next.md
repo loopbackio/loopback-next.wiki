@@ -4,6 +4,9 @@
 
 In 2013, we started LoopBack as the evolution of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility and developed it in the open to ensure so we could address users' problems and needs.
 
+> No one is going to know about "Free-Lunch" so either explain it, or (preferably) just remove mention of it.
+It might be worth mentioning that LB builds on Express, even though this is well-known.
+
 #### What's Next?
 
 The core LoopBack team has talked to thousands of people about LoopBack over the past three and a half years. These discussions have molded our thinking about what users need and how to proceed.
@@ -14,14 +17,14 @@ The core code has reached a point in complexity that makes hard or impossible to
 
 This new core will allow us to greatly improve the LoopBack developer experience. On top of the core, we're working on adding better tooling, new integrations with OpenAPI (Swagger), and making significant performance improvements to routing.
 
-The basic goal of LoopBack remains the same: to make it easy to build apps that use new or existing data. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible. 
+The basic goal of LoopBack remains the same: to make it easy to build apps that use new or existing data. With LoopBack.next, our goal is to take the solid foundation of LoopBack and make it effortlessly extensible.   We're referring to this release as "LoopBack.next" (even though it will almost certainly end up being LoopBack version 4) to emphasize the fact that it will be a major departure from previous releases, while retaining the same overall goal.
 
 #### What's Changing?
 
 We plan on adding some important new features:
 
  - 100% promise-based APIs and `async` and `await` as first-class keywords.
- - Being able to choose to use JavaScript or **TypeScript**.
+ - Ability to use either JavaScript or **TypeScript**.
  - Better extensibility, ability to override any aspect of the framework (for example, no more built-in User model pain, easily replace parts of ACL with your own).
  - Define APIs / remote methods with OpenAPI (Swagger).
  - Organize business and other logic into controllers with their own opinionated API or generate an PersistedModel style API.
