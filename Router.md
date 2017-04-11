@@ -1,0 +1,267 @@
+```
+const app = new Application();
+
+
+    app.bind(Bindings.AUTHORIZATION).to(() => {
+
+      const ctx = this;
+
+      const args = ctx.get(OPERATION_ARGS);
+
+
+      const role = await ctx.get('currentUser.role');
+
+      const operation = ctx.get(OPERATION); // <====
+
+      const acl = ctx.get('${operation.name}.acl'); // <====
+
+
+      for (ctrl of acl) {
+
+        if (ctrl.denies(role) || ctrl.denies(ctx)) return ctrl.denial(ctx);
+
+      }
+
+      return new Authorization(Authorization.DENY, 'you do not have permission to...');
+
+    });
+
+
+    http.createServer((req, res) => {
+
+      app.get(OPERATION);
+
+      
+
+      router.invoke = () => {
+
+         
+
+      }
+
+    });
+
+
+
+http.createServer handler fn
+
+    router.handle
+
+    NO METADATA AVAILABLE YET
+
+    figure out request metadata (atomic step)
+
+    parse path & path parameters
+
+    look up the controller & method
+
+    parse input parameters to build args array
+
+    METADATA FOR CTX AVAILABLE HERE
+
+    router.invoke
+
+    INVOKE CUSTOM EXTENSIONS
+
+    Controller.method(args)
+
+
+    LoopBackSwaggerRouter extends SwaggerRouter {
+
+      invoke: function(Controller, method, args) {
+
+        // enhance per-invocation context
+
+        ctx.bind(OPERATION_ARGS, args);
+
+        ctx.bind(OPERATION, method);
+
+        ctx.bind(OPERATION_NAME, Controller.name + '.' + method.name);
+
+           
+
+        c authorize, etc.
+
+
+        const result = await super.invoke(Controller, method, args);
+
+
+         // perform any post-processing
+
+      }
+
+    }
+
+
+    class LoopBackParser extends SwaggerParser {
+
+      constructor(private swagger){}
+
+      parseArgs(req) {
+
+        const args = super.parseArgs(req);
+
+        // massage
+
+        return args;
+
+      }
+
+      
+
+      validateArgs(req, args) {
+
+        super.validateArgs(req, args);
+
+        // extra validation - call 3rd party postal address validation service
+
+      }
+
+    }
+
+
+    // THIS IS WHAT WE WANT TO BIND
+
+    app.bind('RequestParser').to(LoopBackParser);
+
+
+    // SOMEWHERE IN APP/SERVER
+
+    app.bind('LoopBackRouter').to(LoopBackRouter);
+
+    app.bind('routerInstance').to(() => { app.createInstance('LoopBackRouter'); });
+
+
+    // INSIDE CONTEXT 
+
+    Context.createInstance(ctorBindingKey: string) {
+
+      const Ctor = this.get('LoopBackRouter');
+
+      const args = [];
+
+      for (argMeta of Reflect.metadata for Ctor arguments) {
+
+        args.push this.get(argMeta.inject); // .inject was set via @inject
+
+      }
+
+      return Ctor.apply(new what?, args);
+
+    }
+
+
+    // INJECT BEHAVIOUR (STRATEGY), NOT VALUES        
+
+    class SwaggerRouter {
+
+      constructor(@inject('RequestParser') private parser: RequestParser) {
+
+      }
+
+    }
+
+  
+  
+  class 
+
+    new SwaggerRouter({
+
+      parseArgs: (req, swagger) => { // someth
+
+    app.bind(OPERATION_ARGS).toDynamic(() => {
+
+      // call binding function from before my customization
+
+      // this fn may have been already customized by somebody else
+
+      const args = await super();
+
+      // do our customization
+
+      massage(args, this.get('req'));
+
+      // return the result
+
+      return args;
+
+    });
+
+
+    -- UPDATED BY MIROSLAV --
+
+    -- FOR THINGS WE WANT TO CUSTOMIZE: INJECT BEHAVIOUR (STRATEGY), NOT VALUES --
+
+
+    // Bad - rebinding values - this cannot be injected via DependencyInjection/IoC
+
+    // because values are not dependencies of SwaggerRouter
+
+    // They are computed by the router as part of router's job,
+
+    // they are intermediate output of router.
+
+    ctx.bind(OPERATION_ARGS).to({ id: 1, name: 'Jane' });
+
+
+    // Good - rebinding behaviour - this can be injected
+
+    // Because behaviour/stragegy is what the router depends on.
+
+    // The strategy determines how the router works under the hood
+
+    ctx.bind(OPERATION_ARGS_PARSER).to((req) => {
+
+      return { id: 1, name: 'Jane' };
+
+    });
+
+        
+
+
+    // EXAMPLE of doing DependencyInjection with IoC at function-level 
+
+    // Too many levels of inception, Miroslav prefers class-based design
+
+    // shown a bit above
+
+
+    // default
+
+    app.bind(OPERATION_ARGS_PARSER_BUILDER).toDynamic(() => app.get('OPERATION_ARGS_PARSER'));
+
+    app.bind(OPERATIONS_ARGS_PARSER).toDynamic(() => SwaggerRouter.parseOperationArgs(app.get(SPEC))).memoize();
+
+    app.bind(SPEC).onChange(() => app.bind(OPERATION_ARGS_PARSER).invalidateCache());
+
+
+    // customization
+
+    app.bind(OPERATION_ARGS_PARSER).toDynamic(() => {
+
+      return (req) => {
+
+        const args = SwaggerRouter.parseOperationArgs(spec, req);
+
+        massage(args);
+
+        return args;
+
+      };
+
+    });
+
+
+    class SwaggerRouter {
+
+      constructor(@inject('OPERATION_ARGS_PARSER_BUILDER') private parserBuilder:
+
+         (spec: SwaggerObject) => (req: Request) => Object {
+
+      }
+
+    }
+
+
+
+```
