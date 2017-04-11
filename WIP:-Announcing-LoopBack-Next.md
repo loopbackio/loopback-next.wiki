@@ -2,10 +2,7 @@
 
 #### History
 
-In 2013, we started LoopBack as the evolution of several efforts ([Deployd](http://deployd.com), Free-Lunch) [to create a backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We based LoopBack on open standards and specifications to ensure compatibility and developed it in the open to ensure so we could address users' problems and needs.
-
-> No one is going to know about "Free-Lunch" so either explain it, or (preferably) just remove mention of it.
-It might be worth mentioning that LB builds on Express, even though this is well-known.
+In 2013, we started LoopBack as a [backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/), evolving out of earlier efforts such as [Deployd](http://deployd.com). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We built LoopBack on top of the popular and building on [Express](http://expressjs.com/) framework and based it on open standards to ensure compatibility; We developed it in the open to ensure we could address users' problems and needs.
 
 #### What's Next?
 
