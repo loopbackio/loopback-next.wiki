@@ -1,27 +1,24 @@
-# 4.0.0
+# v4.0.0-alpha-1 (
 
-LoopBack v4.0.0 release
+**Target: May '17**
 
-- In person talk at TBD Conf @ritch
-- Formal 4.0.0 announce blogs, social, etc
-- Production ready testing
+ - The first official release of the new LoopBack core **v4**.
+ - Not suitable for production.
+ - Each subsequent alpha release will have major breaking changes.
 
-# 4.0.0-beta-1
+# v4.0.0-beta-1 (Developer Preview Only)
 
-Beta Announcement - Download and use it (for non-prod)
+**Target: June '17**
 
-- Release to NPM
-- Blog linking to videos, docs, and examples. Also announcing LB to the dev community (not just contributors)
-- Video explaining how awesome it is to use LB.next (more TBD)
-- Example applications demonstrating usage and helping folks get up to speed
-- Getting started guide and other rough documentation in the wiki @crandmck @superkhau
-- Basic API docs _somewhere_ @crandmck
+ - The first official beta release.
+ - Not suitable for production.
+ - Each subsequent beta release will have minor breaking changes.
 
-# Kick Off
+# v4.0.0 Release (Production Ready)
 
-Project annoucement, a call for contributors
+**Target: July '17**
 
-- Blog post detailing the what, who, why behind LB.next @ritch @ashumz @raymondfeng @chandadharap
-- Change Repo from private => public @ritch
-- Link from `strongloop/loopback` @ritch 
-- Twitter and other Social announcements @DaveYVR
+ - The first official release.
+ - Suitable for production.
+ - Supported by IBM.
+ - Each subsequent beta release will have no breaking changes. Only patches/bugfixes and additional features
