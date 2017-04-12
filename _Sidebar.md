@@ -15,6 +15,13 @@
 
 ---
 
+**Design**
+
+- [[Agenda/minutes]]
+- [[Principles]]
+
+---
+
 # WIP
 
 - [[README]]
