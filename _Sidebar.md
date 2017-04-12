@@ -5,6 +5,7 @@
 
 **Design**
 - [[Principles]]
+- [[Meeting minutes]]
 
 **Docs**
 - [[Overview]]
