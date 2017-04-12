@@ -11,3 +11,11 @@
   - [Generating OAS 3.0](https://github.com/strongloop-internal/scrum-asteroid/issues/62)
   - Blog
   - OAS 3 support in LBN
+- CI
+  - General - Make sure all repos have Travis and AppVeyor (Not so critical as we still cis-jenkins ATM)
+  - Loopback-Next needs to be open have CI configured ASAP (Critical)
+- Transpilation pipelines
+  - Relying too much on ts-node
+  - Already finding bugs that might bite us in the future
+    - ie. require('testlab') versus require('@loopback/testlab')
+    - tests should be testing real shipped code, not ts-node code
