@@ -18,4 +18,5 @@
   - Relying too much on ts-node
   - Already finding bugs that might bite us in the future
     - ie. require('testlab') versus require('@loopback/testlab')
-    - tests should be testing real shipped code, not ts-node code
+  - tests should be testing real shipped code, not ts-node code
+- Start publishing loopback-next packages to npmjs.org as `-alpha.X` versions
