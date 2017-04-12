@@ -10,7 +10,7 @@
 - [[Roadmap]]
 
 **Design**
-- [[Agenda]]
+- [[Agenda/minutes]]
 - [[Principles]]
 
 **Benchmarks**
