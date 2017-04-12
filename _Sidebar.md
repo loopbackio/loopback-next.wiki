@@ -9,10 +9,6 @@
 - [[Contributing]]
 - [[Roadmap]]
 
-**Design**
-- [[Agenda and minutes]]
-- [[Principles]]
-
 **Benchmarks**
 - [[async/await benchmarks]]
 - [[Testing benchmarks]]
