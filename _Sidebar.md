@@ -13,7 +13,7 @@
 - [[Principles]]
 
 **Benchmarks**
-- [[async/await benchmarks]]
+- [[`async/await` benchmarks]]
 - [[Testing benchmarks]]
 
 ---
