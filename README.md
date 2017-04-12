@@ -17,20 +17,7 @@ LoopBack makes it easy to build modern applications that require complex integra
 - Define your data and endpoints with OpenAPI
 - No maintenance of generated code
 
-# Usage
 
-```ts
-export class UserController {
-  public async getUserByName(username: string): Promise<UserResponse> {
-    const users = new UserRepository();
-    const user = await users.findOne({where: {username: username}});
-    if (!user) {
-      throw createHttpError.NotFound(`User ${username} not found.`);
-    }
-    return new UserResponse(user);
-  }
-}
-```
 
 # Docs
 
