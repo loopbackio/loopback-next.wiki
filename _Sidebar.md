@@ -3,6 +3,9 @@
 - [[Tutorials and Examples]]
 - [[Contributing]]
 
+**Design**
+- [[Principles]]
+
 **Docs**
 - [[Overview]]
 - [[Installation]]
