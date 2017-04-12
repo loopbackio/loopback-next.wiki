@@ -1,3 +1,5 @@
+**Disclaimer: Target dates are subject to change without notice.**
+
 # v4.0.0-alpha-1
 
 **Target: May '17**
