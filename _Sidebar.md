@@ -5,15 +5,8 @@
 - [[Tutorials and Examples]]
 
 **Project**
-- [[Badges]]
 - [[Contributing]]
 - [[Roadmap]]
-
-**Benchmarks**
-- [[async/await benchmarks]]
-- [[Testing benchmarks]]
-
----
 
 **Design**
 
