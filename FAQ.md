@@ -18,7 +18,7 @@ Look at the [loopback-next-example](https://github.com/strongloop/loopback-next-
  - Better extensibility, ability to override any aspect of the framework (for example, no more built-in User  - model pain, easily replace parts of ACL with your own).
  - Define APIs / remote methods with OpenAPI (Swagger).
  - Organize business and other logic into controllers with their own opinionated API or generate an PersistedModel style API.
- - Better routing performance (new Trie-based router).
+ - Better routing performance
  - React SDK
  - Create GraphQL based APIs
  - GraphQL => juggler integration
