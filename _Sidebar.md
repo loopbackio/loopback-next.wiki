@@ -18,8 +18,6 @@
 
 # WIP
 
-**Internal**
-- [scrum-asteroid](https://github.com/strongloop-internal/scrum-asteroid/wiki)
 - [[README]]
 
 **Tutorials**
