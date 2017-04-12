@@ -13,7 +13,7 @@
 - [[Principles]]
 
 **Internal**
-- [Scrum](https://github.com/strongloop-internal/scrum-asteroid/wiki)
+- [scrum-asteroid](https://github.com/strongloop-internal/scrum-asteroid/wiki)
 
 ---
 
