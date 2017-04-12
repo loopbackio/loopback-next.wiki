@@ -1,7 +1,7 @@
 ### 1. What’s the vision behind LB.next -- what are the top three drivers behind LB.next?
  - Simpler, smaller, extensible, less opinionated well built core = fuel for the Ecosystem
- - Suitable for large teams (250 devs building LB app)
- - Handle high demand use cases (Caching, facade pattern, Microservices)
+ - Suitable for small and large teams
+ - Drastically improved performance
 
 ### 2. What’s the timeline for LoopBack.next?
 
