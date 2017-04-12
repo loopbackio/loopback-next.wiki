@@ -2,7 +2,7 @@
 
 #### History
 
-In 2013, we started LoopBack as a [backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/), evolving out of earlier efforts such as [Deployd](http://deployd.com). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build those kind of services. We built LoopBack on top of the popular and building on [Express](http://expressjs.com/) framework and based it on open standards to ensure compatibility; We developed it in the open to ensure we could address users' problems and needs.
+In 2013, we started LoopBack as a [mobile-backend-as-a-service](https://strongloop.com/strongblog/announcing-loopback-an-open-source-mobile-backend-as-a-service-based-on-node-js/), evolving out of earlier efforts such as [Deployd](http://deployd.com) and [JugglingDB](https://github.com/1602/jugglingdb). Users quickly told us that what they needed wasn't a backend-as-a-service itself, but a framework to build their own [MBaaS](https://en.wikipedia.org/wiki/Mobile_backend_as_a_service). We built LoopBack on top of the popular [Express](http://expressjs.com/) library and based it on open standards to ensure compatibility; We developed it in the open to ensure we could address users' problems and needs.
 
 #### What's Next?
 
