@@ -1,4 +1,4 @@
-# June 1, 2017
+# 4.0.0
 
 LoopBack v4.0.0 release
 
@@ -6,7 +6,7 @@ LoopBack v4.0.0 release
 - Formal 4.0.0 announce blogs, social, etc
 - Production ready testing
 
-# May 1, 2017
+# 4.0.0-beta-1
 
 Beta Announcement - Download and use it (for non-prod)
 
@@ -17,7 +17,7 @@ Beta Announcement - Download and use it (for non-prod)
 - Getting started guide and other rough documentation in the wiki @crandmck @superkhau
 - Basic API docs _somewhere_ @crandmck
 
-# April 7, 2017
+# Kick Off
 
 Project annoucement, a call for contributors
 
