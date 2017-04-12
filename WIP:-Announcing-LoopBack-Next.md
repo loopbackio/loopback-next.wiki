@@ -26,7 +26,7 @@ We plan on adding some important new features:
  - Define APIs / remote methods with OpenAPI (Swagger).
  - Organize business and other logic into controllers with their own opinionated API or generate an PersistedModel style API.
  - Better routing performance (new Trie-based router).
- - plus other user-driven features.
+ - Plus other user-driven features. [Propose your ideas on GitHub](https://github.com/strongloop/loopback-next/issues).
 
 #### What's The Same? 
 
