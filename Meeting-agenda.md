@@ -1,4 +1,4 @@
-# Sprint 33 - 2016 April 11
+# Sprint 33 - 2016 April 13
 
 - Architecture meeting topics
   - Talk about Strong-pubsub integration pub/sub - kv - sql/nosql
