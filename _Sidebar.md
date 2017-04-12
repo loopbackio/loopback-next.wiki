@@ -1,17 +1,16 @@
-**Project**
-- [[Roadmap]]
-- [[Tutorials and Examples]]
-- [[Contributing]]
-
-**Design**
-
-- [[Meeting agenda]]
-- [[Principles]]
-
 **Docs**
 - [[Overview]]
 - [[Installation]]
 - [[Getting started]]
+- [[Tutorials and Examples]]
+
+**Project**
+- [[Contributing]]
+- [[Roadmap]]
+
+**Design**
+- [[Agenda]]
+- [[Principles]]
 
 ---
 
