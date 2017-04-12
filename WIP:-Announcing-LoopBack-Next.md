@@ -50,4 +50,4 @@ Want to get involved but not sure where to start? Try one of these:
  - [Take a look at the LoopBack.next Overview](https://github.com/strongloop/loopback-next/wiki/Overview)
  - [Join the LoopBack.next contributors list](https://github.com/strongloop/loopback-next/issues/110)
  - [Chime in on the Controllers MegaThread](https://github.com/strongloop/loopback-next/issues/111)
- - [Read more about whats on the Roadmap](https://github.com/strongloop/loopback-next/wiki/Roadmap)
+ - [Read more about upcoming releases](https://github.com/strongloop/loopback-next/wiki/Roadmap)
