@@ -46,6 +46,7 @@ As Jennifer Pahlka (of Code for America) likes to say, "Decisions are made by th
 
 Want to get involved but not sure where to start? Try one of these:
 
+ - [Read the FAQ](https://github.com/strongloop/loopback-next/wiki/FAQ)
  - [Take a look at the LoopBack.next Overview](https://github.com/strongloop/loopback-next/wiki/Overview)
  - [Join the LoopBack.next contributors list](https://github.com/strongloop/loopback-next/issues/110)
  - [Chime in on the Controllers MegaThread](https://github.com/strongloop/loopback-next/issues/111)
