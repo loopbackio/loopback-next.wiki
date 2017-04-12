@@ -1,5 +1,6 @@
 **Docs**
 - [[Overview]]
+- [[FAQ]]
 - [[Installation]]
 - [[Getting started]]
 - [[Tutorials and Examples]]
