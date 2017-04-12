@@ -4,21 +4,6 @@
 - Add build passing badges
 - Add coverage badges
 
----
-
-[Page Logo]
-
-[Build passing badges][Coverage 100% badge]
-
-LoopBack makes it easy to build modern applications that require complex integrations.
-
-- Small, fast, powerful, extensible
-- Generate real APIs with a single command
-- Define your data and endpoints with OpenAPI
-- No maintenance of generated code
-
-
-
 # Docs
 
 - [[Tutorials and examples]]
