@@ -1,4 +1,5 @@
 **Docs**
+
 - [[Overview]]
 - [[FAQ]]
 - [[Installation]]
@@ -6,10 +7,12 @@
 - [[Tutorials and Examples]]
 
 **Project**
+
 - [[Contributing]]
 - [[Upcoming Releases]]
 
 **Design**
+
 - [[Architecture]]
 - [[Agenda/minutes]]
 - [[Principles]]
