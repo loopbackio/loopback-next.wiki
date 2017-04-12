@@ -9,18 +9,17 @@
 - [[Roadmap]]
 
 **Design**
-
 - [[Agenda/minutes]]
 - [[Principles]]
 
+**Internal**
+- [Scrum](https://github.com/strongloop-internal/scrum-asteroid/wiki)
 
 ---
 
 # WIP
 
 - [[README]]
-- [Internal](https://github.com/strongloop-internal/scrum-asteroid/wiki)
-
 
 **Tutorials**
 - [[Testing Your Application]]
