@@ -5,6 +5,7 @@
 - [[Tutorials and Examples]]
 
 **Project**
+- [[Badges]]
 - [[Contributing]]
 - [[Roadmap]]
 
