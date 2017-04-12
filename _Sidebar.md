@@ -11,6 +11,9 @@
 **Design**
 - [[Agenda]]
 - [[Principles]]
+
+**Benchmarks**
+- [[async/await benchmarks]]
 - [[Testing benchmarks]]
 
 ---
