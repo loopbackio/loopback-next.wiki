@@ -1,7 +1,8 @@
-### 1. What’s the vision behind LB.next -- what are the top three drivers behind LB.next?
- - Simpler, smaller, extensible, less opinionated well built core = fuel for the Ecosystem
+### 1. What’s the vision behind LoopBack.next?
+ - Make it even easier to build apps that require complex integrations
+ - Enabling an ecosystem of extensions
+ - Small, fast, flexible, powerful core
  - Suitable for small and large teams
- - Drastically improved performance
 
 ### 2. What’s the timeline for LoopBack.next?
 
