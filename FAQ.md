@@ -27,4 +27,4 @@ Look at the [loopback-next-example](https://github.com/strongloop/loopback-next-
  - Advanced declarative caching support
  - New DSL for defining APIs / Models
  - Completely new tooling w/ Visual Studio Code integration
-
+ - and more... [create an issue](https://github.com/strongloop/loopback-next/issues)
