@@ -10,6 +10,7 @@
 - [[Upcoming Releases]]
 
 **Design**
+- [[Architecture]]
 - [[Agenda/minutes]]
 - [[Principles]]
 
