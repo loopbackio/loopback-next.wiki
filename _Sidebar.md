@@ -4,8 +4,9 @@
 - [[Contributing]]
 
 **Design**
+
+- [[Meeting agenda]]
 - [[Principles]]
-- [[Agenda]]
 
 **Docs**
 - [[Overview]]
