@@ -11,7 +11,7 @@ See the [[roadmap]].
 
 Look at the [loopback-next-example](https://github.com/strongloop/loopback-next-example)
 
-5. What are the planned features for LoopBack.next?
+### 4. What are the planned features for LoopBack.next?
 
  - 100% promise-based APIs and async and await as first-class keywords.
  - Being able to choose to use JavaScript or TypeScript.
