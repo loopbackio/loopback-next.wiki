@@ -3,6 +3,7 @@
  - Enabling an ecosystem of extensions
  - Small, fast, flexible, powerful core
  - Suitable for small and large teams
+ - Minimally opinionated, enforce your teams opinions instead
 
 ### 2. What’s the timeline for LoopBack.next?
 
