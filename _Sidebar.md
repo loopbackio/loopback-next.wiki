@@ -12,13 +12,14 @@
 - [[Agenda/minutes]]
 - [[Principles]]
 
-**Internal**
-- [scrum-asteroid](https://github.com/strongloop-internal/scrum-asteroid/wiki)
+
 
 ---
 
 # WIP
 
+**Internal**
+- [scrum-asteroid](https://github.com/strongloop-internal/scrum-asteroid/wiki)
 - [[README]]
 
 **Tutorials**
