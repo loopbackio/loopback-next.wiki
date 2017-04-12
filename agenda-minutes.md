@@ -1,3 +1,5 @@
+- Add a new controller for a persisted model, code generate all the endpoint methods for you including swagger, so that when you go to step 2 to customize your rest API, delete those methods from your generated code, edit/do what you want
+
 # Sprint 34 - 2016 April 20
 # Sprint 33 - 2016 April 13 - Next
 
