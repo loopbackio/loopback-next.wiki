@@ -23,3 +23,5 @@
   - Just an idea to consider: `@loopback/next` as the top-level package people will `require()`. When we get closer to beta/RC status, we can switch the name to `loopback` if desired. This will also allow us to release a new major version from LB 3.x code line if needed.
 - Loading artifacts/entities into app/IoC container automatically based on LoopBack project conventions (e.g. `controllers/*.spec.yaml` and `controllers/*.{ts,js}`).
 - Project templates, CLI tooling for adding new entities (at minimum: add a new Controller)
+  1. A CLI command to create a new lb-next project. After it finishes, one can run `node .` (or `ts-node .`) to start the server.
+  2. A CLI command to add a new Controller to the project
