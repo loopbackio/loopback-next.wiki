@@ -14,7 +14,7 @@
 - CI
   - General - Make sure all repos have Travis and AppVeyor (Not so critical as we still cis-jenkins ATM)
   - Loopback-Next needs to be open have CI configured ASAP (Critical)
-- Transpilation pipelines
+- Transpilation pipelines (beginning of GS1)
   - Relying too much on ts-node
   - Already finding bugs that might bite us in the future
     - ie. require('testlab') versus require('@loopback/testlab')
