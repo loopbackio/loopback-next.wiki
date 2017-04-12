@@ -28,3 +28,4 @@
 - Start publishing loopback-next packages to npmjs.org as `-alpha.X` versions
   - Just an idea to consider: `@loopback/next` as the top-level package people will `require()`. When we get closer to beta/RC status, we can switch the name to `loopback` if desired. This will also allow us to release a new major version from LB 3.x code line if needed.
 - Loading artifacts/entities into app/IoC container automatically based on LoopBack project conventions (e.g. `controllers/*.spec.yaml` and `controllers/*.{ts,js}`).
+- Repo(s) for governance and meeting minutes (github.com/loopback-next) -- repos based on groups of people maintaining the changes/FAs/squads, etc
