@@ -1,11 +1,11 @@
-1. What’s the vision behind LB.next -- what are the top three drivers behind LB.next?
+### 1. What’s the vision behind LB.next -- what are the top three drivers behind LB.next?
  - Simpler, smaller, extensible, less opinionated well built core = fuel for the Ecosystem
  - Suitable for large teams (250 devs building LB app)
  - Handle high demand use cases (Caching, facade pattern, Microservices)
 
-2. What’s the timeline for LB.next?
- - GA release in June
- - Alpha/Beta in May
+### 2. What’s the timeline for LB.next?
+
+See the [[roadmap]].
 
 3. What’s the community outreach plan, incl FAQ, outreach responsibilities (who will answer q’s on Twitter, Github, NPM?)
  - Need help with this
