@@ -3,9 +3,6 @@
 - [[Overview]]
 - [[FAQ]]
 - [[Official documentation]]
-  - [[Installation]]
-  - [[Getting started]]
-  - [[Tutorials and Examples]]
 - [[API documentation]]
 
 **Project**
