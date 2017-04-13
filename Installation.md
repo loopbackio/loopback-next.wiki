@@ -1,5 +1,3 @@
-> WORK IN PROGRESS
-
 ```
 # install loopback-next dev version
 git clone https://github.com/strongloop/loopback-next
