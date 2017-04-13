@@ -25,3 +25,6 @@
 - [ ] No classes unless necessary
   - No useless wrapper classes just to make things work
 - [ ] Promote compile time errors over run time errors when possible
+- Separate the IOC complexity from the simple parser, router behavior
+- Everything the router / parser outputs should be bind-able
+- `ctx` complexity should not prevent simple debugging / code navigation
