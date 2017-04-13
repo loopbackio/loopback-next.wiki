@@ -1,3 +1,3 @@
 Welcome to the loopback-next wiki!
 
-**Please note, wiki contents are considered work in progress and subject to change without notice.**
+**Please note, all wiki pages and content are considered work in progress and subject to change without notice.**
