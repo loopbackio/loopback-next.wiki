@@ -6,8 +6,8 @@
 
 # Team
 Ritchie Martori|Raymond Feng
----|---
-<a href="http://github.com/ritch">Ritchie Martori<img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60">|<a href="http://github.com/raymondfeng">Raymond Feng<img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a>
+:-:|:-:
+<a href="http://github.com/ritch"><img src="https://avatars2.githubusercontent.com/u/462228?v=3&s=60">|<a href="http://github.com/raymondfeng"><img src="https://avatars0.githubusercontent.com/u/540892?v=3&s=60"></a>
 
 <table>
 <tr>
