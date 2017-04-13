@@ -4,14 +4,6 @@
 - Add build passing badges
 - Add coverage badges
 
-# Docs
-
-- [[Tutorials and examples]]
->WIP
->- [Official Docs](http://loopback.io/doc/en/lb4/index.html)
->- API docs
-- [[FAQ]]
-
 # Team
 <table>
 <tr>
