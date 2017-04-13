@@ -20,8 +20,6 @@
 
 ---
 
-# WIP
-
 - [[README]]
 
 **Tutorials**
