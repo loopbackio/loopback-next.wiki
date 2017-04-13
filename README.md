@@ -25,11 +25,3 @@
 
 [See all contributors](https://github.com/strongloop/loopback-next/graphs/contributors)
 
-# Contributing
-
-- [[Guidelines]]
-- [[Join the team]]
-
-# License
-
-[MIT](https://github.com/strongloop/loopback-next/blob/master/LICENSE)
