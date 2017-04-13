@@ -29,3 +29,15 @@
   - Just an idea to consider: `@loopback/next` as the top-level package people will `require()`. When we get closer to beta/RC status, we can switch the name to `loopback` if desired. This will also allow us to release a new major version from LB 3.x code line if needed.
 - Loading artifacts/entities into app/IoC container automatically based on LoopBack project conventions (e.g. `controllers/*.spec.yaml` and `controllers/*.{ts,js}`).
 - Repo(s) for governance and meeting minutes (github.com/loopback-next) -- repos based on groups of people maintaining the changes/FAs/squads, etc
+- [ ] CI (@bajtos confirm with @ritch) -- MUST BECAUSE IS PUBLIC SOON, NEED TO VERIFY CONTRIBUTIONS
+- [ ] Transpilation + modify test infrastructure to run against production (transpiled) code - @bajtos
+- [ ] NPM publish - @bajtos
+- [ ] [Decomposing Router](https://github.com/strongloop/loopback-next/issues/113) - @bajtos
+  - [ ] Sync up with @bajtos to go over no Router/Context-first (ASAP, weds, apr 12) - @ritch
+- [ ] Acceptance for validate input parameters - @bajtos
+  - [ ] [Validate input parameters](https://github.com/strongloop/loopback-next/issues/118) - @bajtos
+- [ ] [First cut of Juggler integration](https://github.com/strongloop-internal/scrum-asteroid/issues/76)
+- [ ] Support authorization via pluggable authorization @ritch/@superkhau
+  - Should be able to customize our ACL system
+  - Example of testing the user-defined AAA
+- [ ] [Speedy router](https://github.com/strongloop/loopback-next/issues/98)
