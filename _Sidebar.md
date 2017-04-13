@@ -16,11 +16,7 @@
 - [[Agenda/minutes]]
 - [[Principles]]
 
-
-
 ---
-
-- [[README]]
 
 **Tutorials**
 - [[Testing Your Application]]
