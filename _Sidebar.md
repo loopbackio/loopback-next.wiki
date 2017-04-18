@@ -1,6 +1,7 @@
 **Docs**
 
 - [[Overview]]
+- [[Installation]]
 - [[Getting started]]
 - [[FAQ]]
 - [[Official documentation]]
