@@ -8,6 +8,7 @@
 **Project**
 
 - [[Contributing]]
+- [[Terminology]]
 - [[Upcoming Releases]]
 
 **Design**
