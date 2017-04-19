@@ -12,17 +12,11 @@ Additional documentation
 Project references
 - [[Contributing]]
 - [[FAQ]]
+- [[Migration Guide]]
+- [[Release notes]]
 - [[Terminology]]
-- [[Upcoming releases]]
 
 # Design
 
 - [[Agenda/minutes]]
 - [[Principles]]
-
----
-
-
-**Miscellaneous**
-- [[Release Notes]]
-- [[Migration Guide]]
