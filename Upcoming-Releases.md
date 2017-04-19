@@ -1,4 +1,4 @@
-# v4.0.0-alpha-1 (Alpha release)
+# v4.0.0-alpha-1 (Alpha)
 
  - First official release of the new LoopBack v4 core
  - Not suitable for production
