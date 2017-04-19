@@ -1,5 +1,3 @@
-> The following sections will eventually be promoted to http://loopback.io/doc/en/lb4/index.html
-
+- [[Overview]]
 - [[Installation]]
-- [[Getting started]]
-- [[Tutorials and Examples]]
+- [[Getting started tutorial]]
