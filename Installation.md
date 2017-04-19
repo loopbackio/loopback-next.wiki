@@ -22,4 +22,4 @@ npm i -S loopback-next
 
 ---
 
-Next step: [[Getting started tutorial]]
+Next: [[Getting started tutorial]]
