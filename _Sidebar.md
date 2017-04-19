@@ -4,11 +4,13 @@ Getting started
 
 - [[Overview]]
 - [[Installation]]
-- [Tutorial]
+- [Tutorial](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
 
 Constructs
 
-- Application
+- [[Application]]
+- [[Controller]]
+- [[Repository]]
 
 Other
 
