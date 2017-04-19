@@ -31,10 +31,10 @@ Other
 
 ### Project
 
-Discussion
+Design
 
 - [[Minutes]]
-- [[Design notes]]
+- [[Sketchpad]]
 - [[Feature sandbox]]
 - [[Principles]]
 
