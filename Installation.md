@@ -6,7 +6,7 @@ Make sure you have the following installed:
 
 Then create your Node.js project as usual and add `loopback-next` as a dependency.
 
-# MacOS and Linux
+# Mac/Linux
 
 ```shell
 mkdir my-project
@@ -18,7 +18,7 @@ npm i -S loopback-next
 
 # Windows
 
-- WIP
+- TBD, hopefully the same as Mac/Linux
 
 # Next steps
 
