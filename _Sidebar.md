@@ -12,7 +12,7 @@ Additional documentation
 Project references
 - [[Contributing]]
 - [[FAQ]]
-- [[Migration Guide]]
+- [[Migration guide]]
 - [[Release notes]]
 - [[Terminology]]
 
