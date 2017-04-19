@@ -17,6 +17,21 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 ![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
 
+```
++-------------------
+|Application
+|+------------------
+||Server
+||+-----------------
+|||API specification
+|||Controller
+|||Repository
+|||Model
+|||DataSource
+|||Connector
+
+```
+
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
