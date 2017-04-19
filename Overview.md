@@ -7,7 +7,7 @@ A development environtment consisting of a Node.js framework with related tools 
 - Define your data and endpoints with OpenAPI
 - No maintenance of generated code
 
-Built with [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/strongloop/loopback-next/wiki/Overview#why-typescript).
+Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/strongloop/loopback-next/wiki/Overview#why-typescript).
 
 # Architecture
 
