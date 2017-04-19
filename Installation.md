@@ -22,4 +22,4 @@ npm i -S loopback-next
 
 ---
 
-Next article -- [[Getting started]]
+Next: [[Getting started]]
