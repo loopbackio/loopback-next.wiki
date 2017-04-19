@@ -1,3 +1,0 @@
-- [[Overview]]
-- [[Installation]]
-- [[Getting started tutorial]]
