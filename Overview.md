@@ -1,12 +1,32 @@
-## Domain Model diagram and explanation
+- [What is LoopBack.next?]()
+- [Why TypeScript?]()
+- [Constructs]
+  - [API spec]
+  - [Application]
+  - [Server]
+  - [Controller]
+  - [Repository]
+- [LB3 vs LB4] -- I think move to LB3 vs LB4 wiki section
+- [What happened to models?] -- +1
 
-(TODO)
+---
 
-## TypeScript vs JavaScript
+# What is LoopBack.next?
 
-(TODO)
+# Architecture
+
+- Include domain model diagram
+- Short explanation of diagram and how some of the constructs link together
+
+# Why TypeScript?
+
+## Does JavaScript still work?
+
+- Yes + brief explanation of how we plan on supporting it
 
 Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289)
+
+# Constructs
 
 ## What is an `Application`?
 
