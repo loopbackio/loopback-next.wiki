@@ -21,7 +21,10 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
-## Controller (Resource) - Handling HTTP requests/responses
+## Controller
+
+A resource for handling HTTP requests/responses.
+
 - MVC Controller (returns views)
 - REST Controller (returns data)
   - Templatized Controllers
@@ -32,24 +35,26 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 What about other protocols such as gRPC or MQTT?
 
 ## Collection (Repository) - Handling DB access
+
 - CRUD
 - KV
 - Custom
 
 ## Model - Representing schemas
+
 - ValueObject (without ID)
 - Entity (with ID)
 
 What about DTO?
 
 ## Mixin - Representing interfaces?
+
 - Properties
 - Methods
 
 ## DataSource - A named configuration for a connector instance
 
 ## Connector - Implementing a set of operations to interact with its underlying backend
-
 
 - [Server]()
 - [API spec]()
