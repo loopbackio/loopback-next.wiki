@@ -16,3 +16,20 @@ LoopBack v4 is moving to the well-known Model-(View-)Controller pattern, where t
 So again, what's a `Controller`? 
 
 A `Controller` is an ES6/TypeScript class that provides implementation of operations defined by application's REST API (see the next section). It implements application's business logic and acts as a bridge between the HTTP/REST API and Domain/Database models.
+
+#### Example
+
+```ts
+export class UserController {
+  public async getUserByName(username: string): Promise<UserResponse> {
+    const users = new UserRepository();
+    const user = await users.findOne({where: {username: username}});
+    if (!user) {
+      throw createHttpError.NotFound(`User ${username} not found.`);
+    }
+    return new UserResponse(user);
+  }
+}
+```
+
+The code provides a `UserController` class that implements a single operation `getUserByName`.
