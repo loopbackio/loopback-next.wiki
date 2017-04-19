@@ -1,4 +1,6 @@
-# Current e2e
+# Context design
+
+## Current e2e
 ```
 let app = new Context();
 let server = new Server();
@@ -68,7 +70,7 @@ server.on('request', async (req, res) {
 });
 ```
 
-# Prototype
+## Prototype
 
 ```
 let container = new Container();
