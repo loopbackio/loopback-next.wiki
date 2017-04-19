@@ -31,7 +31,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 A resource for handling HTTP requests/responses.
 
-> See [[Controllers]]
+> See [[Controller]]
 
 #### Example
 
