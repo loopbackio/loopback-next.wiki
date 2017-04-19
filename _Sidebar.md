@@ -8,23 +8,23 @@ Getting started
 Constructs
 - Application
 
-## Other documentation
+Additional references
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
-- [[Tutorials and Examples]]
-- [[Migration guide]]
-- [[Tools]]
-- [[Benchmarks]]
-- [[Badges]]
-
-## Project references
 - [[Contributing]]
 - [[FAQ]]
+- [[Migration guide]]
+- [[Tools]]
 - [[Terminology]]
+- [[Tutorials and Examples]]
 - [[Upcoming releases]]
 
-## Discussions
+## Discussion
 
 - [[Minutes]]
 - [[Design]]
 - [[Feature sandbox]]
 - [[Principles]]
+
+## Project
+- [[Badges]]
+- [[Benchmarks]]
