@@ -1,0 +1,1 @@
+A named configuration for a connector instance.
