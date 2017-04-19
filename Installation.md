@@ -16,4 +16,10 @@ npm i -S loopback-next
 # proceed to creating index.ts
 ```
 
-That's it! To learn more about what to put in `index.ts`, see [[Getting started]].
+# Windows
+
+- WIP
+
+# Next steps
+
+[[Getting started]]
