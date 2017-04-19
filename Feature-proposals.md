@@ -1,5 +1,3 @@
-# Features
-
 This is a staging ground for feature files.
 
 ## Applications
