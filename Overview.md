@@ -27,6 +27,10 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 > See [[Application]]
 
+## API specification
+
+An artifact that describes the API provided by the application.
+
 ## Controller
 
 A resource for handling HTTP requests/responses.
