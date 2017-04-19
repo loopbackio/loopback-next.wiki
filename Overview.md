@@ -33,23 +33,6 @@ A resource for handling HTTP requests/responses.
 
 > See [[Controller]]
 
-#### Example
-
-```ts
-export class UserController {
-  public async getUserByName(username: string): Promise<UserResponse> {
-    const users = new UserRepository();
-    const user = await users.findOne({where: {username: username}});
-    if (!user) {
-      throw createHttpError.NotFound(`User ${username} not found.`);
-    }
-    return new UserResponse(user);
-  }
-}
-```
-
-The code provides a `UserController` class that implements a single operation `getUserByName`.
-
 ## Collection
 
 - (TODO) AKA Repository - For handling DB access
