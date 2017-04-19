@@ -9,7 +9,7 @@ Getting started
 Constructs
 
 - [[Application]]
-- [[API Specification]]
+- [[API specification]]
 - [[Controller]]
 - [[Repository]]
 
