@@ -1,3 +1,104 @@
+- Ability to use either JavaScript or TypeScript.
+- Better extensibility, ability to override any aspect of the framework (for example, no more built-in User model pain, easily replace parts of ACL with your own).
+- [Standards] 100% promise-based APIs and async and await as first-class keywords.
+- Define APIs / remote methods with OpenAPI (Swagger).
+- Organize business and other logic into controllers with their own   opinionated API or generate an PersistedModel style API.
+- Better routing performance (new Trie-based router).
+- Plus other user-driven features. Propose your ideas on GitHub.
+- Compatibility with Express middleware
+- Support existing Juggler
+
+---
+
+- Verify input parameters acceptance - @ritch/superkhau
+- [New DSL for defining APIs / Models](https://github.com/strongloop/loopback-next/issues/120) - @ritch/@superkhau
+
+```
+lang
+ 5 dsl GET /account/summary/{id} => AccountSummary
+ 6 js - first class, we gotta compile
+   const loopback = require('loopback-next');
+   loopback.Application
+   loopback.Server
+ 4 tsc - first class (typescript itself)
+ 7 ts-node
+   import * as 'loopback' from 'loopback-next'
+   import {Application, Server} from 'loopback-next'
+   import loopback = require('loopback-next');
+gs
+ 6 vscode - acceptance
+ 4 cli - or acceptance
+   3 workspace abstraction -> do after above acceptance
+ext/lifecycle/phases
+
+4 lb - help
+4 lb app - create app
+4 lb api - create an api from 3 simple questions
+
+---builtin
+
+4 lb model
+4 lb datasource
+4 lb repo
+4 lb remote-method
+
+---ext
+7 lb ext npm|github/lb-acl-passport (custom extension)
+ list of in models
+7 lb acl (builtin extension)
+7 lb relation
+
+@request-extension
+function aclPassp(ctx) {
+   ctx.bind('allowed', () => {
+       return true;
+   });
+}
+```
+
+- Availability (Release to NPM)
+  - Release Notes
+  - Roadmap/timeline
+- Social
+  - Call for Contributors (Blog posts)
+  - The Beta
+  - GA
+  - Conversation with community
+- Education
+  - Getting Started
+  - Testing Your Application
+  - The State of the Request
+  - Setting up Routes
+              Application Logic
+              Persisting Data with Respositories
+              Repository Composition
+              Installing Connectors
+              Migration
+              Extensions
+                  By StrongLoop
+                      Orchestrating REST and SOAP Services
+                      Defining Who Can Access What
+            Extensible Core
+              Application
+              Controller
+              Context
+              Decorators
+              Repository
+              Tools
+                CLI
+                Visual Studio Code extensions
+
+- Architecture meeting topics
+  - Talk about Strong-pubsub integration pub/sub - kv - sql/nosql
+  - integrating an express middleware
+- Open API spec 3.0 support in LoopBack-current
+  - Integrate new swagger-ui that supports 3.0 spec, etc
+  - How to support loopback swagger command to support OAS 3.0
+  - Open API spec 3.0 support in LoopBack-current
+  - [Generating OAS 3.0](https://github.com/strongloop-internal/scrum-asteroid/issues/62)
+  - Blog
+  - OAS 3 support in LBN
+
 ## Themes
 
 - Replace lb-next ex with lb-ex-facade
