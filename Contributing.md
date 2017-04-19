@@ -1,3 +1,6 @@
+- Join the team
+- Guidelines
+
 - [Package management](https://github.com/strongloop/loopback-next/wiki/Contributing#package-management)
 - [Running tests](https://github.com/strongloop/loopback-next/wiki/Contributing#running-tests)
 
