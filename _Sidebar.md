@@ -3,7 +3,7 @@
 - Getting started
   - [[Overview]]
   - [[Installation]]
-  - [Tutorial](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial
+  - [Tutorial](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
 
 - Other resources
   - [[FAQ]]
