@@ -15,7 +15,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 - Short explanation of diagram and how some of the constructs link together
 
-> The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details.
+> The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
 ## Why TypeScript?
 
