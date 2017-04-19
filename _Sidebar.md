@@ -13,8 +13,8 @@ Additional documentation
 Project references
 - [[Contributing]]
 - [[FAQ]]
-- [[Release notes]]
 - [[Terminology]]
+- [[Upcoming releases]]
 
 # Design
 
