@@ -93,11 +93,11 @@ The Swagger spec describes a single endpoint `GET /users/{username}` mapped to a
 
 ## LoopBack 3 to 4
 
-(TODO)
+We should move this section to FAQ or maybe a LB3 vs LB4 section - @superkhau
 
-### What happened to models?
+### What happened to models? 
 
-(TODO)
+We should move this section to FAQ or maybe a LB3 vs LB4 section - @superkhau
 
 ---
 
