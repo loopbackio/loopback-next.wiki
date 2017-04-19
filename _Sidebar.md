@@ -5,8 +5,8 @@ Getting started
 - [Tutorial](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
 
 Documentation
-- [[Official]]
-- [[API]]
+- [Official](https://github.com/strongloop/loopback-next/wiki/Official-documentation)
+- [API](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 
 Project
 - [[Contributing]]
