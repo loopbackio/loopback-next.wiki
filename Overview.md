@@ -7,9 +7,11 @@ A development environtment consisting of a Node.js framework with related tools 
 - Define your data and endpoints with OpenAPI
 - No maintenance of generated code
 
-# Architecture/Domain model diagram
+# Architecture
 
 ![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
+
+- Short explanation of diagram and how some of the constructs link together
 
 ## Why TypeScript?
 
@@ -18,17 +20,6 @@ Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) an
 ## Does JavaScript still work?
 
 - Yes + brief explanation of how we plan on supporting it
-
-# Architecture
-
-- Include domain model diagram
-- Short explanation of diagram and how some of the constructs link together
-
-- [Application]()
-
-# Architecture
-
-
 
 # Terminology 
 
