@@ -4,6 +4,29 @@ Leave a message at https://github.com/strongloop/loopback-next/issues/110.
 
 # Current list of contributors
 
+- @ritch
+- @superkhau
+- @raymondfeng
+- @bajtos
+- @deepakrkris
+- @crandmck
+- @mpatsute
+- @rashmihunt
+- @siddhipai 
+- @jannyHou
+- @davidcheung
+- @loay
+- @0candy
+- @kjdelisle
+- @jonathan-casarrubias 
+- @doublemarked
+- @karthicktv 
+- @carlosroec
+- @jcurlier 
+- @jesperbruunhansen
+- @rajivramv
+- @jonathanfoster
+
 See https://github.com/strongloop/loopback-next/issues/110#issuecomment-295336980
 
 # Ideas / Requests
