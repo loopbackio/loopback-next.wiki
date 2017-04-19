@@ -1,6 +1,6 @@
 Make sure you have the following installed:
 
-- [Node.js](https://nodejs.org) >= 7.0.0
+- [Node.js](https://nodejs.org/en/download/) >= 7.0.0
 - [TypeScript](https://www.typescriptlang.org/) >= 2.0.0 `npm i -g typescript`
 - [TypeScript Node](https://github.com/TypeStrong/ts-node) >= 3.0.0 `npm i -g ts-node`
 
