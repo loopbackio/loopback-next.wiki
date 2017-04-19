@@ -7,6 +7,11 @@ A development environtment consisting of a Node.js framework with related tools 
 - Define your data and endpoints with OpenAPI
 - No maintenance of generated code
 
+Built on:
+
+- [Node.js](https://nodejs.org/en/)
+- [TypeScript]()
+
 # Architecture
 
 ![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
