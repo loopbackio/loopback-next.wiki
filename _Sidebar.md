@@ -35,7 +35,7 @@ Design
 
 - [[Sketchpad]]
 - [[Feature proposals]]
-- [[Minutes]]
+- [[Meeting minutes]]
 - [[Principles]]
 
 References
