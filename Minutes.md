@@ -1,6 +1,9 @@
-# Sprint 34 - 2016 April 20
-# Sprint 33 - 2016 April 13 - Next
+# Sprint 34 - 2016 April 20 - Next
+Agenda
 
+Minutes
+
+# Sprint 33 - 2016 April 13
 Agenda
 
 - Architecture meeting topics
@@ -13,5 +16,4 @@ Agenda
   - [Generating OAS 3.0](https://github.com/strongloop-internal/scrum-asteroid/issues/62)
   - Blog
   - OAS 3 support in LBN
-
 Minutes
