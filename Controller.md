@@ -1,4 +1,4 @@
-> WIP
+A resource for handling HTTP requests/responses.
 
 - MVC Controller (returns views)
 - REST Controller (returns data)
