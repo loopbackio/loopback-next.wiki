@@ -18,5 +18,5 @@ Project references
 
 # Design
 
-- [[Agenda/minutes]]
 - [[Principles]]
+- [[Agenda/minutes]]
