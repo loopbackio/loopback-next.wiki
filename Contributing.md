@@ -1,10 +1,10 @@
-- Join the team
-- Guidelines
+# Join the team
 
-- [Package management](https://github.com/strongloop/loopback-next/wiki/Contributing#package-management)
-- [Running tests](https://github.com/strongloop/loopback-next/wiki/Contributing#running-tests)
+Leave a message at https://github.com/strongloop/loopback-next/issues/110.
 
----
+# Current list of contributors
+
+See https://github.com/strongloop/loopback-next/issues/110#issuecomment-295336980
 
 # Ideas / Requests
 
