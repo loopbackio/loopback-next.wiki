@@ -46,32 +46,45 @@ A resource for handling HTTP requests/responses.
   - KV
   - Custom
 
-## Model - Representing schemas
+
+
+What about DTO?
+
+
+## Repository
+
+> See [[Repository]]
+
+### Model
+
+Represents a schema.
 
 - ValueObject (without ID)
 - Entity (with ID)
 
-What about DTO?
+> See [[Model]]
 
-## Mixin - Representing interfaces?
+#### Mixin
+
+Representing interfaces?
 
 - Properties
 - Methods
 
-## DataSource - A named configuration for a connector instance
+> See [[Mixin]]
 
-## Connector - Implementing a set of operations to interact with its underlying backend
+### DataSource - A named configuration for a connector instance
+
+> See [[DataSource]]
+
+### Connector - Implementing a set of operations to interact with its underlying backend
 
 - [Server]()
 - [API spec]()
 - [Controller]()
 - [Repository]()
 
-
-
-## Repository
-
-(TODO)
+> See [[Connector]]
 
 ---
 
