@@ -40,55 +40,15 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
-## Application
-
-- (TODO) and Servers?
-
-> See [[Application]]
-
-## API specification
-
-An artifact that describes the API provided by the application.
-
-> See [[API specification]]
-
-## Controller
-
-A resource for handling HTTP requests/responses.
-
-> See [[Controller]]
-
-## Repository
-
-- (TODO) AKA collection - For handling DB access
-  - CRUD
-  - KV
-  - Custom
-
-> See [[Repository]]
-
-### Model
-
-Represents a schema.
-
-- ValueObject (without ID)
-- Entity (with ID)
-
-What about DTO?
-
-> See [[Model]]
-
-### DataSource
-
-A named configuration for a connector instance.
-
-> See [[DataSource]]
-
-### Connector
-
-Implementing a set of operations to interact with its underlying backend.
-
-> See [[Connector]]
+Contruct|Definition
+:--|:--
+[[Application]]|(TODO) and Servers?
+[[API specification]]|An artifact that describes the API provided by the application.
+[[Controller]]|A resource for handling HTTP requests/responses.
+[[Repository]]/Collection|A resource for handling DB access.
+[[Model]]|Represents a schema.
+[[DataSource]]|A named configuration for a connector instance.
+[[Connector]]|Implementing a set of operations to interact with its underlying backend.
 
 ---
 
