@@ -21,6 +21,10 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
+## Application
+
+- (TODO) and Servers?
+
 ## Controller
 
 A resource for handling HTTP requests/responses.
@@ -33,39 +37,6 @@ A resource for handling HTTP requests/responses.
     - ModelController (Controller backed by a legacy LoopBack Model class)?
 
 What about other protocols such as gRPC or MQTT?
-
-## Collection (Repository) - Handling DB access
-
-- CRUD
-- KV
-- Custom
-
-## Model - Representing schemas
-
-- ValueObject (without ID)
-- Entity (with ID)
-
-What about DTO?
-
-## Mixin - Representing interfaces?
-
-- Properties
-- Methods
-
-## DataSource - A named configuration for a connector instance
-
-## Connector - Implementing a set of operations to interact with its underlying backend
-
-- [Server]()
-- [API spec]()
-- [Controller]()
-- [Repository]()
-
-## What is an `Application`?
-
-(TODO)
-
-## What is a `Controller`?
 
 In Loopback (2.x/3.x), models were responsible for both accessing data in other systems (databases, SOAP services, etc.) and providing the application's external REST API. This made it easy to quickly build a REST interface for an existing database, but difficult to customize the REST API and fine-tune it to the needs of application clients.
 
@@ -92,7 +63,35 @@ export class UserController {
 
 The code provides a `UserController` class that implements a single operation `getUserByName`.
 
-## What is an `api` spec?
+## Collection
+
+- (TODO) AKA Repository - For handling DB access
+  - CRUD
+  - KV
+  - Custom
+
+## Model - Representing schemas
+
+- ValueObject (without ID)
+- Entity (with ID)
+
+What about DTO?
+
+## Mixin - Representing interfaces?
+
+- Properties
+- Methods
+
+## DataSource - A named configuration for a connector instance
+
+## Connector - Implementing a set of operations to interact with its underlying backend
+
+- [Server]()
+- [API spec]()
+- [Controller]()
+- [Repository]()
+
+## API Specification
 
 API specification describes the API provided by the application. In Classic Loopback, the API was controlled by models and their remote methods, and API specification in Swagger format was generated using `loopback-swagger` module.
 
@@ -120,7 +119,7 @@ paths:
 
 The Swagger spec describes a single endpoint `GET /users/{username}` mapped to a controller method `getUserByName`.
 
-## What is a `Repository`
+## Repository
 
 (TODO)
 
