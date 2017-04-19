@@ -1,5 +1,16 @@
 # What is LoopBack.next?
 
+A development environtment consisting of a Node.js framework with related tools and best practices that make it easy to build modern applications that require complex integrations.
+
+- Fast, small, powerful, extensible core
+- Generate real APIs with a single command
+- Define your data and endpoints with OpenAPI
+- No maintenance of generated code
+
+# Architecture/Domain model diagram
+
+![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
+
 ## Why TypeScript?
 
 Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289)
@@ -17,7 +28,7 @@ Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) an
 
 # Architecture
 
-![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
+
 
 # Terminology 
 
