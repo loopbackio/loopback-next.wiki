@@ -21,8 +21,7 @@ Project references
 
 # Discussions
 
-
-- [[Features sandbox]]
+- [[Feature sandbox]]
 - [[Minutes]]
 - [[Design]]
 - [[Principles]]
