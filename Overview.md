@@ -39,19 +39,12 @@ A resource for handling HTTP requests/responses.
 
 > See [[Controller]]
 
-## Collection
+## Repository
 
-- (TODO) AKA Repository - For handling DB access
+- (TODO) AKA collection - For handling DB access
   - CRUD
   - KV
   - Custom
-
-
-
-What about DTO?
-
-
-## Repository
 
 > See [[Repository]]
 
@@ -62,22 +55,28 @@ Represents a schema.
 - ValueObject (without ID)
 - Entity (with ID)
 
+What about DTO?
+
 > See [[Model]]
 
 #### Mixin
 
-Representing interfaces?
+Representing model interfaces.
 
 - Properties
 - Methods
 
 > See [[Mixin]]
 
-### DataSource - A named configuration for a connector instance
+### DataSource
+
+A named configuration for a connector instance.
 
 > See [[DataSource]]
 
-### Connector - Implementing a set of operations to interact with its underlying backend
+### Connector
+
+Implementing a set of operations to interact with its underlying backend.
 
 - [Server]()
 - [API spec]()
