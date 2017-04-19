@@ -33,9 +33,9 @@ Other
 
 Design
 
-- [[Minutes]]
 - [[Sketchpad]]
-- [[Feature sandbox]]
+- [[Feature proposals]]
+- [[Minutes]]
 - [[Principles]]
 
 References
