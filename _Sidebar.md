@@ -1,6 +1,6 @@
-# Documentation
+### Documentation
 
-## Getting started
+#### Getting started
 
 - [[Overview]]
 - [[Installation]]
