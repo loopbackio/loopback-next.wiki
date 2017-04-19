@@ -5,11 +5,11 @@ Official documentation
 - [[Installation]]
 - [[Getting started tutorial]]
 
-Additional references
+Additional documentation
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Tutorials and Examples]]
 
-Project
+Project references
 - [[Contributing]]
 - [[FAQ]]
 - [[Terminology]]
