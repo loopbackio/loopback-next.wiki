@@ -1,3 +1,5 @@
+- [[https://github.com/strongloop/loopback-next/wiki/Overview#what-is-loopbacknext]]
+
 # What is LoopBack.next?
 
 A development environtment consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
