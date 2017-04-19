@@ -87,3 +87,182 @@ Todos authentication package
   - express interop
   - agree on signature for koa/middleware
 - all the component constructs that need register
+
+- Ability to use either JavaScript or TypeScript.
+- Better extensibility, ability to override any aspect of the framework (for example, no more built-in User model pain, easily replace parts of ACL with your own).
+- [Standards] 100% promise-based APIs and async and await as first-class keywords.
+- Define APIs / remote methods with OpenAPI (Swagger).
+- Organize business and other logic into controllers with their own   opinionated API or generate an PersistedModel style API.
+- Better routing performance (new Trie-based router).
+- Plus other user-driven features. Propose your ideas on GitHub.
+- Compatibility with Express middleware
+- Support existing Juggler
+
+---
+
+- Verify input parameters acceptance - @ritch/superkhau
+- [New DSL for defining APIs / Models](https://github.com/strongloop/loopback-next/issues/120) - @ritch/@superkhau
+
+```
+lang
+ 5 dsl GET /account/summary/{id} => AccountSummary
+ 6 js - first class, we gotta compile
+   const loopback = require('loopback-next');
+   loopback.Application
+   loopback.Server
+ 4 tsc - first class (typescript itself)
+ 7 ts-node
+   import * as 'loopback' from 'loopback-next'
+   import {Application, Server} from 'loopback-next'
+   import loopback = require('loopback-next');
+gs
+ 6 vscode - acceptance
+ 4 cli - or acceptance
+   3 workspace abstraction -> do after above acceptance
+ext/lifecycle/phases
+
+4 lb - help
+4 lb app - create app
+4 lb api - create an api from 3 simple questions
+
+---builtin
+
+4 lb model
+4 lb datasource
+4 lb repo
+4 lb remote-method
+
+---ext
+7 lb ext npm|github/lb-acl-passport (custom extension)
+ list of in models
+7 lb acl (builtin extension)
+7 lb relation
+
+@request-extension
+function aclPassp(ctx) {
+   ctx.bind('allowed', () => {
+       return true;
+   });
+}
+```
+
+- Availability (Release to NPM)
+  - Release Notes
+  - Roadmap/timeline
+- Social
+  - Call for Contributors (Blog posts)
+  - The Beta
+  - GA
+  - Conversation with community
+- Education
+  - Getting Started
+  - Testing Your Application
+  - The State of the Request
+  - Setting up Routes
+              Application Logic
+              Persisting Data with Respositories
+              Repository Composition
+              Installing Connectors
+              Migration
+              Extensions
+                  By StrongLoop
+                      Orchestrating REST and SOAP Services
+                      Defining Who Can Access What
+            Extensible Core
+              Application
+              Controller
+              Context
+              Decorators
+              Repository
+              Tools
+                CLI
+                Visual Studio Code extensions
+
+- Architecture meeting topics
+  - Talk about Strong-pubsub integration pub/sub - kv - sql/nosql
+  - integrating an express middleware
+- Open API spec 3.0 support in LoopBack-current
+  - Integrate new swagger-ui that supports 3.0 spec, etc
+  - How to support loopback swagger command to support OAS 3.0
+  - Open API spec 3.0 support in LoopBack-current
+  - [Generating OAS 3.0](https://github.com/strongloop-internal/scrum-asteroid/issues/62)
+  - Blog
+  - OAS 3 support in LBN
+
+## Themes
+
+- Replace lb-next ex with lb-ex-facade
+  - Integration lb-ex-facade
+  - May involve dumping ump GitHub example
+    - Migration of current code to facade ex
+    - force us to figure swagger connector soon
+    - juggler will have to work
+  - Replace lb-next ex with Facade example
+- Documentation  
+
+**Items are listed in priority order, do not shift items around without speaking to @ritch**
+
+###### Alpha Docs
+
+ - [ ] Initial Project Announcement
+  - Goals, what we are trying to accomplish
+ - [ ] Decent Readme 
+ - [ ] Cleanup Wiki, remove out of date and irrelevant pages
+ - [ ] Create custom sidebar
+ - [ ] API Documentation
+  - [ ] `Application`
+  - [ ] `Server`
+  - [ ] `Context`
+  - [ ] decorators
+ - [ ] Getting Started
+
+###### Application
+- Artifact loading
+- Artifact writer
+- Dependency Injection with Context
+  - Define feature files
+- Multiple servers
+  - HTTP + HTTPS
+  - Bootstrapping
+  - Shutdown
+- Ensure app can compile via `tsc` in addition to `ts-node`
+- Make it easy to create a new context from an existing one - @bajtos
+  - That way a controller can say, I want "MyContext" type, and DI/IoC framework can create/inject one from the generic "Context" instance provided by LB
+  - The first step may be to create that `HttpContext` that I mentioned in a comment in one of your PRs
+```
+class MyContext extends Context {
+  constructor(ctx) {
+    super(ctx);
+    // pull extra fields and store them
+  }
+ 
+  get myField() { return super.get('myField'); }
+}
+```
+
+###### Coding standards
+
+- Add [editor config](https://github.com/strongloop/loopback-next/issues/44)
+
+###### Community
+- Document feature based workflow in wiki article - @superkhau
+
+###### Marketing
+- Initial blog/announcment - @raymondfeng
+  - High level from the programming model
+  - Defer till next sprint (noted on Feb. 7)
+- Blog post for VS Code task integration/as first-class citizen in LoopBack next - @superkhau
+  - How it came about
+  - The decisions that drove it
+  - This should happen AFTER @raymondfeng release his blog
+
+###### Testing
+- When I run tests from VS Code, I want the assertion failures to be clickable, so that I can quickly move from the error to the source code which produced the error.
+- Travis integration (is a blocker to other production grade dev such as application.js)
+- Travis setup (blocked, repo needs to be public)
+- Mocha/Tap/Tape benchmark spike - @bajtos
+- Test watcher integration (spike) - @superkhau
+- Spike on build system candidates such as gulp/webpack (gulp/webpack), take notes in wiki
+- Appveyor integration/setup
+- Setup Coveralls integration for continuous code coverage (maybe not?)
+- Setup Codacy integration for style checks reported to GitHub pull requests (https://support.codacy.com/hc/en-us/articles/207994735-Supported-Languages, maybe not?)
