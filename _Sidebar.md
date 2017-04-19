@@ -1,15 +1,14 @@
-### Documentation
+**Documentation**
 
-#### Getting started
+- Getting started
+  - [[Overview]]
+  - [[Installation]]
+  - [[Getting started]]
 
-- [[Overview]]
-- [[Installation]]
-- [[Getting started]]
-
-## Other resources
-- [[FAQ]]
-- [[Official documentation]]
-- [[API documentation]]
+- Other resources
+  - [[FAQ]]
+  - [[Official documentation]]
+  - [[API documentation]]
 
 **Project**
 
