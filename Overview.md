@@ -20,16 +20,18 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 ```
 +-------------------
 |Application
-|+------------------
-||Server
-||+-----------------
-|||API specification
-|||Controller
-|||Repository
-|||Model
-|||DataSource
-|||Connector
-
+| +------------------
+| |Server(s)
+| | +-----------------
+| | |API specification(s)
+| | | +--------------------
+| | | |Controller(s)
+| | | | +-------------------
+| | | | |Repository
+| | | | | +-----------------
+| | | | | |Model
+| | | | | |DataSource
+| | | | | |Connector
 ```
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
