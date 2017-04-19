@@ -18,20 +18,22 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 ![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
 
 ```
-+-------------------
++--------------------------
 |Application
-| +------------------
+| +------------------------
 | |Server(s)
-| | +-----------------
+| | +----------------------
 | | |API specification(s)
 | | | +--------------------
 | | | |Controller(s)
-| | | | +-------------------
-| | | | |Repository
-| | | | | +-----------------
-| | | | | |Model
-| | | | | |DataSource
-| | | | | |Connector
+| | | | +------------------
+| | | | |Repository(s)
+| | | | | +----------------
+| | | | | |Model(s)
+| | | | | | +--------------
+| | | | | | |DataSource(s)
+| | | | | | | +------------
+| | | | | | | |Connector(s)
 ```
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
