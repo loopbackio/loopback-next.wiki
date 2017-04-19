@@ -4,18 +4,18 @@ Getting started
 - [[Installation]]
 - [Tutorial](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
 
-Other resources
-  - [[FAQ]]
-  - [[Official documentation]]
-  - [[API documentation]]
+Resources
+- [[FAQ]]
+- [[Official documentation]]
+- [[API documentation]]
 
-**Project**
+# Project
 
 - [[Contributing]]
 - [[Terminology]]
 - [[Upcoming Releases]]
 
-**Design**
+# Design
 
 - [[Architecture]]
 - [[Agenda/minutes]]
