@@ -10,6 +10,7 @@ Additional documentation
 - [[Tutorials and Examples]]
 - [[Migration guide]]
 - [[Benchmarks]]
+- [[Badges]]
 
 Project references
 - [[Contributing]]
