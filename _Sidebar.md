@@ -8,11 +8,11 @@ Official documentation
 Additional documentation
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Tutorials and Examples]]
+- [[Migration guide]]
 
 Project references
 - [[Contributing]]
 - [[FAQ]]
-- [[Migration guide]]
 - [[Release notes]]
 - [[Terminology]]
 
