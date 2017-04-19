@@ -1,5 +1,3 @@
-# Resources
-
 ## Official documentation
 
 Getting started
@@ -18,13 +16,13 @@ Constructs
 - [[Benchmarks]]
 - [[Badges]]
 
-Project references
+## Project references
 - [[Contributing]]
 - [[FAQ]]
 - [[Terminology]]
 - [[Upcoming releases]]
 
-# Discussions
+## Discussions
 
 - [[Minutes]]
 - [[Design]]
