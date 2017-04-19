@@ -24,13 +24,6 @@ Project
 
 
 
-**API Reference**
- - [[Application]]
- - [[Controller]]
- - [[Context]]
- - [[Decorators]]
-  - [[API]]
- - [[Repository]]
 
 **Tools**
 - [[CLI]]
