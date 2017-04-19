@@ -1,11 +1,3 @@
-- [What is LoopBack.next?]()
-  - [Why TypeScript?]()
-  - [Does JavaScript still work?]()
-- [Architecture]()
-
-
----
-
 # What is LoopBack.next?
 
 ## Why TypeScript?
