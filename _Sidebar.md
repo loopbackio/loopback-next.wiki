@@ -23,3 +23,4 @@ Project references
 
 - [[Principles]]
 - [[Minutes]]
+- [[Design]]
