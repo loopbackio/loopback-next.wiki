@@ -36,10 +36,6 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 | | | | | | | |Connector(s)
 ```
 
-- (TODO) Short explanation of diagram and how some of the constructs link together
-
-
-
 Contruct|Definition
 :--|:--
 [[Application]]|(TODO) and Servers?
@@ -49,6 +45,8 @@ Contruct|Definition
 [[Model]]|Represents a schema.
 [[DataSource]]|A named configuration for a connector instance.
 [[Connector]]|Implementing a set of operations to interact with its underlying backend.
+
+- (TODO) Short explanation of diagram and how some of the constructs link together
 
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
