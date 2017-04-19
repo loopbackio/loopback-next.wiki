@@ -8,7 +8,7 @@ Getting started
 Constructs
 - Application
 
-Additional references
+Other references
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Contributing]]
 - [[FAQ]]
