@@ -19,4 +19,4 @@ Project references
 # Design
 
 - [[Principles]]
-- [[Agenda/minutes]]
+- [[Minutes]]
