@@ -16,7 +16,7 @@ Project references
 - [[Terminology]]
 - [[Upcoming releases]]
 
-# Discussion
+# Discussions
 
 - [[Principles]]
 - [[Minutes]]
