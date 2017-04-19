@@ -1,4 +1,5 @@
 - [What is LoopBack.next?]()
+- [Architecture]()
 - [Why TypeScript?]()
 - [Constructs]
   - [API spec]
