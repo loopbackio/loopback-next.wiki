@@ -20,6 +20,8 @@ npm i -S loopback-next
 
 - TBD, hopefully the same as Mac/Linux
 
+---
+
 # Next steps
 
 [[Getting started]]
