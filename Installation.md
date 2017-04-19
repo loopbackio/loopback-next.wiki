@@ -1,21 +1,19 @@
-```
-# install loopback-next dev version
-git clone https://github.com/strongloop/loopback-next
-cd loopback-next
-npm i
-npm i -g lerna
-lerna bootstrap
-npm link
-```
+Make sure you have the following installed:
 
-If you want to try out `loopback-next` in your own project:
+- [Node.js](https://nodejs.org) >= 7.0.0
+- [TypeScript](https://www.typescriptlang.org/) >= 2.0.0 `npm i -g typescript`
+- [TypeScript Node](https://github.com/TypeStrong/ts-node) >= 3.0.0 `npm i -g ts-node`
 
-```
-cd ..
+Then create your Node.js project as usual and add `loopback-next` as a dependency.
+
+# MacOS and Linux
+
+```shell
 mkdir my-project
 cd my-project
-npm link loopback-next
-# start coding up your project as you would any other Node/TypeScript project
-# ie. code up your index.ts file (with Applications, Servers, etc)
-ts-node index.ts
+npm init -y
+npm i -S loopback-next
+# proceed to creating index.ts
 ```
+
+That's it! To learn more about what to put in `index.ts`, see [[Getting started]].
