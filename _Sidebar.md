@@ -30,7 +30,7 @@ Other
 Discussion
 
 - [[Minutes]]
-- [[Design]]
+- [[Design notes]]
 - [[Feature sandbox]]
 - [[Principles]]
 
