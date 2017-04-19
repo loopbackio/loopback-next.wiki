@@ -21,9 +21,9 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
 
-## Constructs (building blocks)
+# Framework constructs
 
-### Controller (Resource) - Handling HTTP requests/responses
+## Controller (Resource) - Handling HTTP requests/responses
 - MVC Controller (returns views)
 - REST Controller (returns data)
   - Templatized Controllers
