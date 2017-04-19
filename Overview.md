@@ -119,15 +119,6 @@ The Swagger spec describes a single endpoint `GET /users/{username}` mapped to a
 
 (TODO)
 
-
-## Why TypeScript?
-
-Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289)
-
-## Does JavaScript still work?
-
-- Yes + brief explanation of how we plan on supporting it
-
 ---
 
 Next: [[Installation]]
