@@ -1,6 +1,6 @@
 # What is LoopBack.next?
 
-A development environtment consisting of a Node.js framework with related tools and best practices that make it easy to build modern applications that require complex integrations.
+A development environtment consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
 
 - Fast, small, powerful, extensible core
 - Generate real APIs with a single command
