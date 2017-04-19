@@ -1,5 +1,5 @@
 - [What is LoopBack.next](https://github.com/strongloop/loopback-next/wiki/Overview#what-is-loopbacknext)
-- [Framework architecture](
+- [Framework architecture](https://github.com/strongloop/loopback-next/wiki/Overview#framework-architecture)
 
 # What is LoopBack.next?
 
