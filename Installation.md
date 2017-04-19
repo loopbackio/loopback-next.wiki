@@ -22,6 +22,6 @@ npm i -S loopback-next
 
 ---
 
-# Next steps
+# Next step
 
 [[Getting started]]
