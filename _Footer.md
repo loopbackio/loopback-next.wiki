@@ -1,1 +1,1 @@
-**Please note, all wiki contents and links are currently considered work in progress and subject to change without notice.**
+**All wiki contents/links are work in progress and subject to change without notice**
