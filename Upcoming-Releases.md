@@ -1,18 +1,18 @@
 # v4.0.0-alpha-1 (Alpha release)
 
- - The first official release of the new LoopBack core **v4**
+ - First official release of the new LoopBack v4 core
  - Not suitable for production
- - Each subsequent alpha release will have major breaking changes
+ - Subsequent alpha releases will have major breaking changes
 
 # v4.0.0-beta-1 (Developer preview)
 
- - The first official beta release
+ - First official beta release
  - Not suitable for production
- - Each subsequent beta release will have minor breaking changes
+ - Subsequent beta releases will have minor breaking changes
 
 # v4.0.0 (Production ready)
 
- - The first official release
+ - First official release
  - Suitable for production
  - Supported by IBM
- - Each subsequent beta release will have no breaking changes. Only patches/bugfixes and additional features
+ - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
