@@ -11,8 +11,8 @@ Documentation
 Project
 - [[Contributing]]
 - [[FAQ]]
-- [[Roadmap]]
 - [[Terminology]]
+- [[Upcoming releases]]
 
 # Design
 
