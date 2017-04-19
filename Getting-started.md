@@ -1,4 +1,8 @@
-> WORK IN PROGRESS
+We recommend going through the documentation in the following order to start with:
+
+- [[Overview]]
+- [[Installation]]
+- [[Getting started tutorial]]
 
 - What are the basic building blocks
   - Link to domain model
