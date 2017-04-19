@@ -1,4 +1,3 @@
-# LoopBack.next
 Official documentation
 - [[Overview]]
 - [[Installation]]
