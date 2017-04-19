@@ -3,7 +3,7 @@
 - Getting started
   - [[Overview]]
   - [[Installation]]
-  - [[Getting started]]
+  - [[Getting started tutorial]]
 
 - Other resources
   - [[FAQ]]
