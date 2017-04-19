@@ -1,14 +1,17 @@
 ## Official documentation
 
 Getting started
+
 - [[Overview]]
 - [[Installation]]
 - [Tutorial]
 
 Constructs
+
 - Application
 
-Other references
+Other
+
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Contributing]]
 - [[FAQ]]
@@ -17,6 +20,8 @@ Other references
 - [[Terminology]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
+
+---
 
 ## Discussion
 
