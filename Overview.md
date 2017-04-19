@@ -78,15 +78,6 @@ What about DTO?
 
 > See [[Model]]
 
-#### Mixin
-
-Representing model interfaces.
-
-- Properties
-- Methods
-
-> See [[Mixin]]
-
 ### DataSource
 
 A named configuration for a connector instance.
