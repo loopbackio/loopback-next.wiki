@@ -1,4 +1,4 @@
-LoopBack.next is a development environtment consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
+LoopBack.next is a development environment consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
 
 - Fast, small, powerful, extensible core
 - Generate real APIs with a single command
