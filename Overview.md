@@ -3,8 +3,6 @@
   - [Does JavaScript still work?]()
 - [Architecture]()
 
-- [LB3 vs LB4] -- I think move to LB3 vs LB4 wiki section
-- [What happened to models?] -- +1
 
 ---
 
