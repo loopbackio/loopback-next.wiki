@@ -1,10 +1,5 @@
 - [What is LoopBack.next](https://github.com/strongloop/loopback-next/wiki/Overview#what-is-loopbacknext)
 - [Framework architecture](https://github.com/strongloop/loopback-next/wiki/Overview#framework-architecture)
-  - [Application](https://github.com/strongloop/loopback-next/wiki/Overview#application)
-  - [Controller](https://github.com/strongloop/loopback-next/wiki/Overview#controller)
-  - [Repository](https://github.com/strongloop/loopback-next/wiki/Overview#repository)
-    - [Model](https://github.com/strongloop/loopback-next/wiki/Overview#model)
-    - [Connector](https://github.com/strongloop/loopback-next/wiki/Overview#model)
 
 # What is LoopBack.next?
 
