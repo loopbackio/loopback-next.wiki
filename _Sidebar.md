@@ -1,4 +1,4 @@
-## Official documentation
+### Official documentation
 
 Getting started
 
@@ -21,7 +21,7 @@ Other
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
 
-## Project
+### Project
 
 Discussion
 
