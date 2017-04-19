@@ -88,11 +88,6 @@ A named configuration for a connector instance.
 
 Implementing a set of operations to interact with its underlying backend.
 
-- [Server]()
-- [API spec]()
-- [Controller]()
-- [Repository]()
-
 > See [[Connector]]
 
 ---
