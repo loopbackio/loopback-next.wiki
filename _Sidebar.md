@@ -23,13 +23,16 @@ Other
 
 ---
 
-## Discussion
+## Project
+
+Discussion
 
 - [[Minutes]]
 - [[Design]]
 - [[Feature sandbox]]
 - [[Principles]]
 
-## Project
+References
+
 - [[Badges]]
 - [[Benchmarks]]
