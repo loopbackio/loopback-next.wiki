@@ -1,6 +1,6 @@
 # Resources
 
-Official documentation
+## Official documentation
 - Getting started
   - [[Overview]]
   - [[Installation]]
