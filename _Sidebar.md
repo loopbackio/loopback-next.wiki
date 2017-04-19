@@ -23,12 +23,6 @@ Project references
 ---
 
 
-
-
-**Tools**
-- [[CLI]]
-- [[Visual Studio Code extensions]]
-
 **Miscellaneous**
 - [[Release Notes]]
 - [[Migration Guide]]
