@@ -16,7 +16,6 @@ Project
 
 # Design
 
-- [[Architecture]]
 - [[Agenda/minutes]]
 - [[Principles]]
 
