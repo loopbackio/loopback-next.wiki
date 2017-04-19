@@ -21,6 +21,8 @@ Other
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
 
+---
+
 ### Project
 
 Discussion
