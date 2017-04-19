@@ -1,1 +1,1 @@
-**All wiki contents/links are work in progress and subject to change without notice**
+**Everything in the wiki is work in progress and subject to change without notice**
