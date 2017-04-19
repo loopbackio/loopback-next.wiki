@@ -1,4 +1,4 @@
-# Project
+# LoopBack.next
 Official documentation
 - [[Overview]]
 - [[Installation]]
@@ -8,7 +8,7 @@ Additional resources
 - [API](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Tutorials and Examples]]
 
-Other
+Project related
 - [[Contributing]]
 - [[FAQ]]
 - [[Terminology]]
