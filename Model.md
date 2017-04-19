@@ -6,5 +6,3 @@ Representing model interfaces.
 
 - Properties
 - Methods
-
-> See [[Mixin]]
