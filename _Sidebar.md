@@ -9,6 +9,7 @@ Additional documentation
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Tutorials and Examples]]
 - [[Migration guide]]
+- [[Benchmarks]]
 
 Project references
 - [[Contributing]]
