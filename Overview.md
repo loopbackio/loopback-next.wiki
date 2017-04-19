@@ -99,3 +99,6 @@ The Swagger spec describes a single endpoint `GET /users/{username}` mapped to a
 
 (TODO)
 
+---
+
+Next: [[Installation]]
