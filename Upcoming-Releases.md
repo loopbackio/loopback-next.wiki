@@ -10,7 +10,7 @@
  - Not suitable for production.
  - Each subsequent beta release will have minor breaking changes.
 
-# v4.0.0 Release (Production ready)
+# v4.0.0 (Production ready)
 
  - The first official release.
  - Suitable for production.
