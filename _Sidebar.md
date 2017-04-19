@@ -4,9 +4,9 @@ Getting started
 - [[Installation]]
 - [Tutorial](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
 
-Official resources
+Resources
 - [[FAQ]]
-- [[Documentation]]
+- [[Official Documentation]]
 - [[API documentation]]
 
 # Project
