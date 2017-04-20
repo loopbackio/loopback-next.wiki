@@ -34,7 +34,7 @@ Contruct|Definition
 :--|:--
 [[Application]]|The logic to route/resolve/handle request processing
 [[Server]]|Each server represents a configured transport/protocol for the application to listen on (such as http, https, grpc, mqtt, websocket, jsonrpc, etc)
-[[API specification]]|endpoint spec/mapping + API signature (controller+method+params+returns+…)
+[[API specification]]|endpoint spec/mapping + API signature (controller + method + params + returns + …)
 [[Controller]]|A resource for handling HTTP requests/responses.
 [[Repository]]/Collection|A resource for handling DB access.
 [[Model]]|Represents a schema.
