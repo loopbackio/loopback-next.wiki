@@ -32,7 +32,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 Contruct|Definition
 :--|:--
-[[Application]]|The logic to route/resolve/handle request processing
+[[Application]]|A container for `Bindings`, `Controllers`, `Repositories`, and `Models`
 [[Server]]|Endpoint for incoming requests
 [[API specification]]|Endpoint spec/mapping + API signature (controller + method + params + returns + …)
 [[Controller]]|A resource for handling HTTP requests/responses
