@@ -33,12 +33,12 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 Contruct|Definition
 :--|:--
 [[Application]]|The logic to route/resolve/handle request processing
-[[Server]]|Each server represents a configured transport/protocol for the application to listen on (such as http, https, grpc, mqtt, websocket, jsonrpc, etc)
+[[Server]]|Endpoint for incoming requests
 [[API specification]]|endpoint spec/mapping + API signature (controller + method + params + returns + …)
-[[Controller]]|A resource for handling HTTP requests/responses.
-[[Repository]]/Collection|A resource for handling DB access.
-[[Model]]|Represents a schema.
-[[DataSource]]|A named configuration for a connector instance.
+[[Controller]]|A resource for handling HTTP requests/responses
+[[Repository]]|A resource for handling DB access
+[[Model]]|Represents a schema
+[[DataSource]]|A named configuration for a connector instance
 [[Connector]]|Outbound connection to other systems
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
