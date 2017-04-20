@@ -19,11 +19,12 @@ Constructs
 Other
 
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
+- [[Benchmarks]]
 - [[Contributing]]
 - [[FAQ]]
 - [[Migration guide]]
-- [[Tools]]
 - [[Terminology]]
+- [[Tools]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
 
@@ -38,7 +39,7 @@ Design
 - [[Meeting minutes]]
 - [[Principles]]
 
-References
+Resources
 
 - [[Badges]]
-- [[Benchmarks]]
+- [[Images]]
