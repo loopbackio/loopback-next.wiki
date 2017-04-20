@@ -34,7 +34,7 @@ Contruct|Definition
 :--|:--
 [[Application]]|The logic to route/resolve/handle request processing
 [[Server]]|Endpoint for incoming requests
-[[API specification]]|endpoint spec/mapping + API signature (controller + method + params + returns + …)
+[[API specification]]|Endpoint spec/mapping + API signature (controller + method + params + returns + …)
 [[Controller]]|A resource for handling HTTP requests/responses
 [[Repository]]|A resource for handling DB access
 [[Model]]|Represents a schema
