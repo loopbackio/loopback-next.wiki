@@ -33,7 +33,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 Contruct|Definition
 :--|:--
 [[Application]]|(TODO) and Servers?
-Server?|?
+[[Server]]|Each server represents a configured transport/protocol for the application to listen on (such as http, https, grpc, mqtt, websocket, jsonrpc, etc)
 [[API specification]]|An artifact that describes the API provided by the application.
 [[Controller]]|A resource for handling HTTP requests/responses.
 [[Repository]]/Collection|A resource for handling DB access.
