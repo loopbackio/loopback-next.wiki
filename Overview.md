@@ -32,7 +32,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 Contruct|Definition
 :--|:--
-[[Application]]|Application is the container that handles inbound and outbound interactions with a registry of constructs that be used to build the processing chain
+[[Application]]|The logic to route/resolve/handle request processing
 [[Server]]|Each server represents a configured transport/protocol for the application to listen on (such as http, https, grpc, mqtt, websocket, jsonrpc, etc)
 [[API specification]]|An artifact that describes the API provided by the application.
 [[Controller]]|A resource for handling HTTP requests/responses.
