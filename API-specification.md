@@ -23,3 +23,19 @@ paths:
 ```
 
 The Swagger spec describes a single endpoint `GET /users/{username}` mapped to a controller method `getUserByName`.
+
+For the api spec, it can be used for both bottom-up and top-down
+
+# Top-down
+
+For top-down, it has the complete info as swagger, for bottom-up, we can specify a subset, such as:
+
+```basePath: '/'
+paths:
+  '/users/{username}':
+    get:
+      x-operation-name: getUserByName
+```
+
+The params/schemas should be inferred from LB.
+We probably either need to add x-controller-name or expand x-operation-name to support `controller.method`
