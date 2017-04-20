@@ -39,7 +39,7 @@ Contruct|Definition
 [[Repository]]/Collection|A resource for handling DB access.
 [[Model]]|Represents a schema.
 [[DataSource]]|A named configuration for a connector instance.
-[[Connector]]|Implementing a set of operations to interact with its underlying backend.
+[[Connector]]|Outbound connection to other systems
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
