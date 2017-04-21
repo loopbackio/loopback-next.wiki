@@ -1,1 +1,1 @@
-A named configuration for a connector instance.
+A named configuration for data that exists in an external system.
