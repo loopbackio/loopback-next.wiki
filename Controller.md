@@ -2,7 +2,7 @@ The implementation of API endpoints.
 
 ```
 class HelloWorldController extend Controller {
-  // API endpoint (GET / maps to greet())
+  // API endpoint
   @get('/')
   greet() {
     return 'hello world';
