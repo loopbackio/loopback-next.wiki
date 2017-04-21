@@ -1,9 +1,8 @@
-The implementation of API endpoints.
+The implementation of API endpoints (ie. `GET /greet`).
 
 ```
 class HelloWorldController extend Controller {
-  // API endpoint
-  @get('/')
+  @get('/greet')
   greet() {
     return 'hello world';
   }
