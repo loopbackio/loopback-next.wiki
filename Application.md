@@ -1,4 +1,4 @@
-A container for Bindings, Controllers, Repositories, and Models
+A container for Bindings, Controllers, Repositories, and Models.
 
 App --> the container for … that makes up the logic to route/resolve/handle request processing (including api impl)
 
