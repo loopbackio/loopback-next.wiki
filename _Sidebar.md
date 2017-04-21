@@ -12,6 +12,7 @@ Constructs
 - [[API specification]]
 - [[Controller]]
 - [[Repository]]
+  - [[Service]]
   - [[Model]]
   - [[DataSource]]
   - [[Connector]]
