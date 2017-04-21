@@ -1,4 +1,16 @@
-A resource for handling HTTP requests/responses.
+The implementation of API endpoints.
+
+```
+class HelloWorldController extend Controller {
+  // The "greet" endpoint --  GET `/` maps to `greet()`
+  @get('/')
+  greet() {
+    return 'hello world';
+  }
+}
+```
+
+---
 
 - MVC Controller (returns views)
 - REST Controller (returns data)
