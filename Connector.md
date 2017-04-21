@@ -1,1 +1,1 @@
-Implementing a set of operations to interact with its underlying backend.
+An interface that abstracts underlying backend systems (ie. database, webservice, etc).
