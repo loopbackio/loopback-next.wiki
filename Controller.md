@@ -1,4 +1,6 @@
-The implementation of API endpoints (ie. `GET /greet`).
+The implementation of API endpoints
+
+# GET /greet in a custom HelloWorld controller
 
 ```
 class HelloWorldController extend Controller {
