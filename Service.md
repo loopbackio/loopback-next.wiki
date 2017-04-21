@@ -1,0 +1,1 @@
+A collection of operations implemented in an external system.
