@@ -13,7 +13,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
-_The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details_
+> The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
 Contruct|Definition
 :--|:--
