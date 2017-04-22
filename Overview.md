@@ -13,6 +13,8 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
+_The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details_
+
 Contruct|Definition
 :--|:--
 [[Application]]|A container for `Bindings`, `Controllers`, `Repositories`, and `Models`
@@ -23,8 +25,6 @@ Contruct|Definition
 [[Model]]|Defines your application data and how it is connected to other data
 [[DataSource]]|A named configuration for data that exists in an external system
 [[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc)
-
-> The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
 ---
 
