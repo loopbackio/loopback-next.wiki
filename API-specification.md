@@ -1,4 +1,4 @@
-An [OpenAPI document] containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
+An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
 
 <!--
 API specification describes the API provided by the application. In Classic Loopback, the API was controlled by models and their remote methods, and API specification in Swagger format was generated using `loopback-swagger` module.
