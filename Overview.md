@@ -24,7 +24,7 @@ Contruct|Definition
 [[DataSource]]|A named configuration for data that exists in an external system
 [[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc)
 
-> The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
+> The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
 ---
 
