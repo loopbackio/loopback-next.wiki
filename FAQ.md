@@ -26,7 +26,7 @@ See [loopback-next-example](https://github.com/strongloop/loopback-next-example)
 - Completely new tooling w/ Visual Studio Code integration
 - and more at [[Feature proposals]]
 
-Add your feature requests at https://github.com/strongloop/loopback-next/issues/new.
+Add your feature requests at [loopback-next/issues/new](https://github.com/strongloop/loopback-next/issues/new).
 
 # Why TypeScript?
 See [issue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289).
