@@ -17,7 +17,7 @@ _The architecture is completely redesigned when compared to older versions of Lo
 
 Contruct|Definition
 :--|:--
-[[Application]]|A container for `Bindings`, `Controllers`, `Repositories`, and `Models`
+[[Application]]|A container for Bindings, Controllers, Repositories, and Models.
 [[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API
 [[Controller]]|The implementation of API endpoints
 [[Service]]|Operations implemented in an external system
