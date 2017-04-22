@@ -1,19 +1,19 @@
-### 1. What’s the vision behind LoopBack.next?
+# What’s the vision behind LoopBack.next?
  - Make it even easier to build apps that require complex integrations
  - Enabling an ecosystem of extensions
  - Small, fast, flexible, powerful core
  - Suitable for small and large teams
  - Minimally opinionated, enforce your team's opinions instead
 
-### 2. What’s the timeline for LoopBack.next?
+# What’s the timeline for LoopBack.next?
 
 See the [[Upcoming releases]].
 
-### 3. When can we see a demo?
+# When can we see a demo?
 
 Look at the [loopback-next-example](https://github.com/strongloop/loopback-next-example)
 
-### 4. What are the planned features for LoopBack.next?
+# What are the planned features for LoopBack.next?
 
  - 100% promise-based APIs and async and await as first-class keywords.
  - Being able to choose to use JavaScript or TypeScript.
