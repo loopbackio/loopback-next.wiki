@@ -29,19 +29,19 @@ Leave a message at https://github.com/strongloop/loopback-next/issues/110.
 
 See https://github.com/strongloop/loopback-next/issues/110#issuecomment-295336980
 
-# Ideas / Requests
+# Guidelines
 
- - Ideas are great (code is better ;) - see below on how to get started)
- - Try and find an existing loopback issue before opening a new discussion
+- Ideas are great (code is better ;) - see below on how to get started)
+- Try and find an existing loopback issue before opening a new discussion
 
-# Committing
+## Committing
 
- - [Create an issue](https://github.com/strongloop/loopback-next/issues) to discuss your refactor / feature / etc. Mention [@ritch](http://github.com/ritch)
- - Make PRs (make them small, get them reviewed)
- - All code should have tests and documentation! Details TBD
- - All code must conform to automated linting
+- [Create an issue](https://github.com/strongloop/loopback-next/issues) to discuss your refactor / feature / etc. Mention [@ritch](http://github.com/ritch)
+- Make PRs (make them small, get them reviewed)
+- All code should have tests and documentation! Details TBD
+- All code must conform to automated linting
 
-# Package management
+## Package management
 
 Regular NPM install at the package root and use lerna to install submodule dependencies.
 
@@ -52,7 +52,7 @@ lerna bootstrap
 
 *You DO NOT need to install in the submodules as Lerna figures it out for you.*
 
-# Running tests
+## Running tests
 
 ```shell
 git clone https://github.com/strongloop/loopback-next.git
@@ -62,7 +62,7 @@ lerna bootstrap
 npm run test
 ```
 
-## Commands
+### Commands
 
 Run all tests (unit, then integration, then acceptance) for all packages:
 
