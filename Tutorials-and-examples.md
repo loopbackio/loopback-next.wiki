@@ -1,6 +1,6 @@
 # Tutorials
 
-Includes step-by-step guides to build out the example.
+Examples with step-by-step guides to follow.
 
 - [Getting started](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
   - How to use LoopBack-next
@@ -8,7 +8,7 @@ Includes step-by-step guides to build out the example.
 
 # Examples
 
-Do not include step-by-step guide to build out the entire example, usually just enough to demonstrate the topic.
+No step-by-step guides to follow, usually just enough content to demonstrate the topic.
 
 - [loopback-next-example](https://github.com/strongloop/loopback-next-example)
   - How to design your infrastructure using a microservices with LoopBack-next
