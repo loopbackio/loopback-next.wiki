@@ -1,6 +1,6 @@
 # Tutorials
 
-Include step-by-step guides to build out the example.
+Includes step-by-step guides to build out the example.
 
 - [Getting started](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
   - How to use LoopBack-next
