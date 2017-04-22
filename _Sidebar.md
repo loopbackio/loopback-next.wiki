@@ -23,6 +23,7 @@ Other
 - [[Benchmarks]]
 - [[Contributing]]
 - [[FAQ]]
+- [[LoopBack 3 vs LoopBack 4]]
 - [[Migration guide]]
 - [[Terminology]]
 - [[Tools]]
