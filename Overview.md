@@ -15,7 +15,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 Contruct|Definition
 :--|:--
-[[Application]]|A container for [[Bindings]], [[Controllers]], [[Repositories]], and [[Models]].
+[[Application]]|A container for Bindings, [[Controller]]s, [[Repositories]], and [[Models]].
 [[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
 [[Controller]]|The implementation of API endpoints.
 [[Service]]|Operations implemented in an external system.
