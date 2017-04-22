@@ -22,7 +22,7 @@ Contruct|Definition
 [[Repository]]|A type of [[Service]] representing a collection of data within a DataSource.
 [[Model]]|Defines your application data and how it is connected to other data.
 [[DataSource]]|A named configuration for data that exists in an external system.
-[[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc).
+[[Connector]]|An interface that abstracts underlying backend systems (ie. database, web service, etc).
 
 > The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details.
 
