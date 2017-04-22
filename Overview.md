@@ -17,10 +17,10 @@ Contruct|Definition
 [[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API
 [[Controller]]|The implementation of API endpoints
 [[Repository]]|A collection of data within a DataSource
-[[Service]]|Operations implemented in an external system.
-[[Model]]|Defines your application data and how it is connected to other data.
-[[DataSource]]|A named configuration for a connector instance
-[[Connector]]|Outbound connection to other systems
+[[Service]]|Operations implemented in an external system
+[[Model]]|Defines your application data and how it is connected to other data
+[[DataSource]]|A named configuration for data that exists in an external system
+[[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc)
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
