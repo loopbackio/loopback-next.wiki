@@ -11,32 +11,14 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 ![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
 
-```
-+--------------------------
-|Application
-| +------------------------
-| |Server(s)
-| | +----------------------
-| | |API specification(s)
-| | | +--------------------
-| | | |Controller(s)
-| | | | +------------------
-| | | | |Repository(s)
-| | | | | +----------------
-| | | | | |Model(s)
-| | | | | | +--------------
-| | | | | | |DataSource(s)
-| | | | | | | +------------
-| | | | | | | |Connector(s)
-```
-
 Contruct|Definition
 :--|:--
 [[Application]]|A container for `Bindings`, `Controllers`, `Repositories`, and `Models`
 [[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API
-[[Controller]]|A resource for handling HTTP requests/responses
-[[Repository]]|A resource for handling DB access
-[[Model]]|Represents a schema
+[[Controller]]|The implementation of API endpoints
+[[Repository]]|A collection of data within a DataSource
+[[Service]]|Operations implemented in an external system.
+[[Model]]|Defines your application data and how it is connected to other data.
 [[DataSource]]|A named configuration for a connector instance
 [[Connector]]|Outbound connection to other systems
 
