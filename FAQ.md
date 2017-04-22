@@ -27,7 +27,7 @@ See [loopback-next-example](https://github.com/strongloop/loopback-next-example)
 - and more... [create an issue](https://github.com/strongloop/loopback-next/issues)
 
 # Why TypeScript?
-See [isssue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289).
+See [issue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289).
 
 # Does JavaScript still work?
 
