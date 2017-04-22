@@ -39,4 +39,4 @@ Start here: [isssue #6](https://github.com/strongloop/loopback-next/issues/6) an
 
 # LoopBack 3 vs LoopBack 4
 
-See 
+See https://github.com/strongloop/loopback-next/wiki/LoopBack-3-vs-LoopBack-4.
