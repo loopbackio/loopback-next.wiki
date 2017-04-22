@@ -11,6 +11,8 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 ![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
 
+- (TODO) Short explanation of diagram and how some of the constructs link together
+
 Contruct|Definition
 :--|:--
 [[Application]]|A container for `Bindings`, `Controllers`, `Repositories`, and `Models`
@@ -21,8 +23,6 @@ Contruct|Definition
 [[Model]]|Defines your application data and how it is connected to other data
 [[DataSource]]|A named configuration for data that exists in an external system
 [[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc)
-
-- (TODO) Short explanation of diagram and how some of the constructs link together
 
 > The architecture is completely redesigned from the ground up when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
 
