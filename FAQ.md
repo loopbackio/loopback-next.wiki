@@ -24,7 +24,8 @@ See [loopback-next-example](https://github.com/strongloop/loopback-next-example)
 - Advanced declarative caching support
 - New DSL for defining APIs / Models
 - Completely new tooling w/ Visual Studio Code integration
-- and more... [create an issue](https://github.com/strongloop/loopback-next/issues)
+- and more at [[Feature proposals]]
+- Request features you want at https://github.com/strongloop/loopback-next/issues
 
 # Why TypeScript?
 See [issue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289).
