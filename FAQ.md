@@ -25,7 +25,8 @@ See [loopback-next-example](https://github.com/strongloop/loopback-next-example)
 - New DSL for defining APIs / Models
 - Completely new tooling w/ Visual Studio Code integration
 - and more at [[Feature proposals]]
-- Request features you want at https://github.com/strongloop/loopback-next/issues
+
+Add your feature requests at https://github.com/strongloop/loopback-next/issues/new.
 
 # Why TypeScript?
 See [issue #6](https://github.com/strongloop/loopback-next/issues/6) and most notably [this comment](https://github.com/strongloop/loopback-next/issues/6#issuecomment-272205289).
