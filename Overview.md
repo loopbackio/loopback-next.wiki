@@ -15,16 +15,16 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 Contruct|Definition
 :--|:--
-[[Application]]|A container for [[Bindings]], [[Controllers]], [[Repositories]], and [[Models]]
-[[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API
-[[Controller]]|The implementation of API endpoints
-[[Service]]|Operations implemented in an external system
-[[Repository]]|A type of [[Service]] representing a collection of data within a DataSource
-[[Model]]|Defines your application data and how it is connected to other data
-[[DataSource]]|A named configuration for data that exists in an external system
-[[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc)
+[[Application]]|A container for [[Bindings]], [[Controllers]], [[Repositories]], and [[Models]].
+[[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
+[[Controller]]|The implementation of API endpoints.
+[[Service]]|Operations implemented in an external system.
+[[Repository]]|A type of [[Service]] representing a collection of data within a DataSource.
+[[Model]]|Defines your application data and how it is connected to other data.
+[[DataSource]]|A named configuration for data that exists in an external system.
+[[Connector]]|An interface that abstracts underlying backend systems (ie. database, webservice, etc).
 
-> The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details
+> The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details.
 
 ---
 
