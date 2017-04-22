@@ -1,1 +1,1 @@
-A [[Service]] representing a collection of data within a DataSource.
+A [[service]] representing a collection of data within a DataSource.
