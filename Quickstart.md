@@ -4,9 +4,13 @@
 npm install -S @loopback/loopback
 ``` 
 
-# npm start
+# Basic use
 
+```
+npm start
+```
 
+## Project layout
 
 ```
 .
@@ -23,7 +27,7 @@ npm install -S @loopback/loopback
          └── todo.test.ts  # An example component test
 ```
 
-App dev
+## The application entry point
 
 ```
 import {Application} from '@loopback/loopback'
@@ -31,4 +35,6 @@ import {Application} from '@loopback/loopback'
 const app = new Application();
 ```
 
-Next: [Quickstart](https://github.com/strongloop/loopback-next/wiki/Quickstart#Basic-use)
+---
+
+Next: [Overview](https://github.com/strongloop/loopback-next/wiki/Overview)
