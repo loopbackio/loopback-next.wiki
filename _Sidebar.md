@@ -8,7 +8,7 @@ Getting started
 Constructs
 
 - [[Overview]]
-- [[Components]]
+- [[Component]]
 - [[Application]]
 - [[Context]]
 - [[API specification]]
