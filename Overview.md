@@ -30,4 +30,4 @@ Contruct|Definition
 
 ---
 
-Next: [[Installation]]
+Next: [[Component]]
