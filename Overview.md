@@ -13,7 +13,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 Contruct|Definition
 :--|:--
-[[Component]]|A bundling of Bindings, [Controllers](https://github.com/strongloop/loopback-next/wiki/Controller), [[Services]], [Repositories](https://github.com/strongloop/loopback-next/wiki/Repository), and [Models](https://github.com/strongloop/loopback-next/wiki/Model).
+[[Component]]|A resuable bundle of Bindings, [Controllers](https://github.com/strongloop/loopback-next/wiki/Controller), [[Services]], [Repositories](https://github.com/strongloop/loopback-next/wiki/Repository), and [Models](https://github.com/strongloop/loopback-next/wiki/Model).
 [[Application]]|A container of components.
 [[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
 [[Controller]]|The implementation of API endpoints.
