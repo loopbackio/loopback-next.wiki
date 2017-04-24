@@ -2,7 +2,7 @@
 
 Getting started
 
-- [[Installation]]
+- [Installation](https://github.com/strongloop/loopback-next/wiki/Quickstart#installation)
 - [[Quickstart]]
 
 Constructs
