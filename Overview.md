@@ -9,9 +9,24 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 # Framework architecture
 
-## Arrow picture
- 
+```
+.
+├── index.ts               # The application entry point
+├── package.json           # Contains a list of components
+├── datasources.ts         # A list of external systems available to the app
+├── todo                   # An example component
+    ├── TodoController.ts  # A class implementing all todo end points
+    ├── TodoModel.ts       # The properties and validations of a single todo
+    ├── TodoRepository.ts  # A collection of todos in a database table
+    ├── bindings.ts        # A list of bindings for the component
+    ├── index.ts           # The component entry point
+    └── test               # Container for component tests
+         └── todo.test.ts  # An example component test
+```
+
+```
 Component -> Application/Context) -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
+```
 
 Contruct|Definition
 :--|:--
