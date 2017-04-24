@@ -1,3 +1,16 @@
+App dev XP - ritch/superkhau/bajtos
+Extension dev XP - raymond/bajtos/ritch
+
+*Installation
+ Publishing
+   Extension dev XP
+     Decomposed router
+       writing middleware + bindings + flow control
+       how do you contribute an extension
+         + blog
+     acceptance
+     debugging
+
 This is a staging ground for feature files.
 
 ## Applications
