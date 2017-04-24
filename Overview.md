@@ -10,6 +10,10 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 # Framework architecture
 
 ```
+Component -> Application/Context -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
+```
+
+```
 .
 ├── index.ts               # The application entry point
 ├── package.json           # Contains a list of components
@@ -22,10 +26,6 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
     ├── index.ts           # The component entry point
     └── test               # Container for component tests
          └── todo.test.ts  # An example component test
-```
-
-```
-Component -> Application/Context -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
 ```
 
 Contruct|Definition
