@@ -31,4 +31,4 @@ import {Application} from '@loopback/loopback'
 const app = new Application();
 ```
 
-Next: [Quickstart](
+Next: [Quickstart](https://github.com/strongloop/loopback-next/wiki/Quickstart#Basic-use)
