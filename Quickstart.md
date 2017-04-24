@@ -20,3 +20,11 @@
     └── test               # Container for component tests
          └── todo.test.ts  # An example component test
 ```
+
+App dev
+
+```
+import {Application} from '@loopback/loopback'
+
+const app = new Application();
+```
