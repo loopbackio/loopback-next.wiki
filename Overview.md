@@ -11,14 +11,13 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 ## Arrow picture
  
-Component -> Application+Bindings -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
-
-- (TODO) Short explanation of diagram and how some of the constructs link together
+Component -> Application/Context) -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
 
 Contruct|Definition
 :--|:--
 [[Component]]|A resuable bundle of Bindings, [Controllers](https://github.com/strongloop/loopback-next/wiki/Controller), [[Services]], [Repositories](https://github.com/strongloop/loopback-next/wiki/Repository), and [Models](https://github.com/strongloop/loopback-next/wiki/Model).
 [[Application]]|A container of components.
+[[Context]]|An encapsulation of request and response objects provides useful values for writing web applications and APIs.
 [[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
 [[Controller]]|The implementation of API endpoints.
 [[Service]]|Operations implemented in an external system.
