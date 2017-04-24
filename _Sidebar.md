@@ -2,8 +2,8 @@
 
 Getting started
 
+- [[Installation]]
 - [[Quickstart]]
-  - [[Installation]]
 
 Constructs
 
