@@ -1,4 +1,4 @@
-LoopBack.next is a development kit consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
+LoopBack.next is a platform consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
 
 - Fast, small, powerful, extensible core
 - Generate real APIs with a single command
@@ -8,8 +8,6 @@ LoopBack.next is a development kit consisting of a Node.js framework, related to
 Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/strongloop/loopback-next/wiki/FAQ#why-typescript).
 
 # Framework architecture
-
-![](https://github.com/strongloop/loopback-next/blob/master/docs/img/domain.png?raw=true&token=AAcNlHPiOHbo8zybUU4Q3XVZLdNe28Q4ks5YpfN5wA%3D%3D)
 
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
