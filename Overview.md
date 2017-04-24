@@ -25,7 +25,7 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 ```
 
 ```
-Component -> Application/Context) -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
+Component -> Application/Context -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
 ```
 
 Contruct|Definition
