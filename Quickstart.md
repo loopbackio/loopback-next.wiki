@@ -1,5 +1,9 @@
 # Installation
 
+```
+npm install -S @loopback/loopback
+``` 
+
 # npm start
 
 
