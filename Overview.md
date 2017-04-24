@@ -9,6 +9,10 @@ Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/s
 
 # Framework architecture
 
+## Arrow picture
+ 
+Component -> Application -> Services
+
 - (TODO) Short explanation of diagram and how some of the constructs link together
 
 Contruct|Definition
