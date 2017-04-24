@@ -1,4 +1,4 @@
-# What is it?
+A resuable bundle of Bindings, Controllers, Services, Repositories, and Models.
 
 # List of components
 
