@@ -1,6 +1,4 @@
-# git clone
-
-# npm install
+# Installation
 
 # npm start
 
