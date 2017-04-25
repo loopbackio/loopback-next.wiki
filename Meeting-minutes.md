@@ -17,7 +17,7 @@ Minutes
   ctx.getSync()      // throws unless sync
   ctx.get()          // get the promise
   ```
-  - ptimize inject to use getSync for you.
+  - Optimize inject to use getSync for you.
 
 ---
 
