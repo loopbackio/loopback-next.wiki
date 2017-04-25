@@ -43,7 +43,3 @@ paths:
 The params/schemas should be inferred from LB.
 We probably either need to add x-controller-name or expand x-operation-name to support `controller.method`
 -->
-
----
-
-Next: [[Controller]]
