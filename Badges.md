@@ -10,4 +10,4 @@ http://shields.io/ - Shields badge specification, website and default API server
 
 ## Downloads
 
-[![npm](https://img.shields.io/npm/v/npm.svg)](https://github.com/strongloop/loopback-next)
+[![npm](https://img.shields.io/npm/v/npm.svg)](https://www.npmjs.com/package/@loopback/loopback)
