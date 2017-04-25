@@ -1,4 +1,4 @@
-# Sprint 34 - 2017/04/25
+# Sprint 34 2017/04/25
 Agenda
 - [ ] We need agreement on architecture and terminology
 - [ ] We need agreement on the routing resolution/middleware construct
