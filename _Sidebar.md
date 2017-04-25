@@ -7,13 +7,13 @@ Constructs
 - [[Overview]]
 - [[Component]]
 - [[Application]]
-- [[Context]]
-- [[API specification]]
+  - [[Context]]
 - [[Controller]]
+  - [[API specification]]
 - [[Service]]
 - [[Repository]]
   - [[Model]]
-  - [[DataSource]]
+- [[DataSource]]
   - [[Connector]]
 
 Other
