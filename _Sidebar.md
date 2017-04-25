@@ -1,5 +1,6 @@
 ### Official documentation
 
+- [[Installation]]
 - [[Quick start]]
 
 Constructs
