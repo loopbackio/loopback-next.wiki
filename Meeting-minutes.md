@@ -5,10 +5,9 @@ Agenda
 - Optimized @inject
 
 Minutes
-- Classical middleware
-  - Port of the user model to LBn with a composition of a user MW and global MW class
-- Async ctx.get
-  - In the issue itself
+- Classical middleware (Decomposed router epic)
+  - Port of the user model to LBn with a composition of a user MW and global MW class (new Epic @ritch)
+- Async ctx.get (in some issue already)
   - TLDR; Async by default but allowed advanced users to get sync behaviour
   ```
   const binding = ctx.findById('b')
