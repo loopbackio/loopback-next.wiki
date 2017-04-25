@@ -8,7 +8,3 @@ Then add LoopBack.next as a dependency to your Node.js project:
 ```shell
 npm install -S @loopback/loopback
 ```
-
----
-
-Next: [[Quick start]]
