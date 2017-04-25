@@ -27,7 +27,3 @@ Contruct|Definition
 [[Connector]]|An interface that abstracts underlying backend systems (ie. database, web service, etc).
 
 > The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details.
-
----
-
-Next: [[Component]]
