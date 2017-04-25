@@ -1,7 +1,7 @@
 ### Official documentation
 
 - [[Installation]]
-- [[Quick start]]
+- [Quick start tutorial](https://github.com/strongloop/loopback-next-quick-start)
 
 Constructs
 
