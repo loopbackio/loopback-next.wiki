@@ -1,12 +1,35 @@
 # Sprint 34 - 2017/04/25
 Agenda
-- [ ] We need agreement on architecture and terminology
-- [ ] We need agreement on the routing resolution/middleware construct
-- [ ] How compose the chain of action
-  - Event registration
-  - Cascading (Koa MW/Interceptors, go to next, come back)
-  - One way (Express MW, do pass forget)
-- [ ] We need agreement on prioritizing enterprise vs open-source terminology (ie. MW vs Interceptor)
+- Classical middleware
+- Async ctx.get
+- Optimized @inject
 
 Minutes
-- Item 1
+- Classical middleware
+  - Port of the user model to LBn with a composition of a user MW and global MW class
+- Async ctx.get
+  - In the issue itself
+  - TLDR; Async by default but allowed advanced users to get sync behaviour
+  ```
+  const binding = ctx.findById('b')
+  binding.isSync()   // true when bound to a value synchronously
+  binding.getSync()  // returns value direct
+  ctx.getSync()      // throws unless sync
+  ctx.get()          // get the promise
+  ```
+  - ptimize inject to use getSync for you.
+
+---
+
+- How to compose the chain of action
+  - Must be able to define actions at 5 levels (global/app+controller levels)
+  - Must be able to compose or chain together
+  - Must be able to customize (vs current style, which is not as flexible)
+- Figure out answers in subsequent meeting for:
+  - [ ] We need agreement on architecture and terminology
+  - [ ] We need agreement on the routing resolution/middleware construct
+  - [ ] How to compose the chain of action
+    - Event registration
+    - Cascading (Koa MW/Interceptors, go to next, come back)
+    - One way (Express MW, do pass forget)
+  - [ ] We need agreement on prioritizing enterprise vs open-source terminology (ie. MW vs Interceptor)
