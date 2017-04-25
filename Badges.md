@@ -8,6 +8,6 @@ http://shields.io/ - Shields badge specification, website and default API server
 
 # NPM
 
-## Downloads
+## Total downloads
 
-[![npm](https://img.shields.io/npm/v/npm.svg)](https://www.npmjs.com/package/@loopback/loopback)
+[![npm](https://img.shields.io/npm/dt/express.svg)](https://www.npmjs.com/package/@loopback/loopback)
