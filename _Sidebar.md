@@ -1,8 +1,6 @@
 ### Official documentation
 
-Getting started
-
-- [[Quickstart]]
+[[Quickstart]]
 
 Constructs
 
