@@ -16,4 +16,4 @@ const Application = require('@loopback/loopback').Application;
 const app = new Application();
 ```
 
-See our [Quick start tutorial](https://github.com/strongloop/loopback-next-quick-start) for more info.
+See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
