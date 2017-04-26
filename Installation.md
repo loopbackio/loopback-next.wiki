@@ -9,6 +9,11 @@ Then add LoopBack.next as a dependency to your Node.js project:
 npm install -S @loopback/loopback
 ```
 
----
+Then use in in your Node.js project like:
 
-Next: [Quick start tutorial](https://github.com/strongloop/loopback-next-quick-start)
+```
+const Application = require('@loopback/loopback').Application;
+const app = new Application();
+```
+
+See our [Quick start tutorial](https://github.com/strongloop/loopback-next-quick-start) for more info.
