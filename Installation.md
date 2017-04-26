@@ -9,9 +9,10 @@ Then add LoopBack.next as a dependency to your Node.js project:
 npm install -S @loopback/loopback
 ```
 
-Then use in in your Node.js project like:
+Then use in your Node.js project like so:
 
 ```
+// index.js
 const Application = require('@loopback/loopback').Application;
 const app = new Application();
 ```
