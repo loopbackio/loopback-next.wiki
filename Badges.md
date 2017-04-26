@@ -11,3 +11,7 @@ http://shields.io/ - Shields badge specification, website and default API server
 ## Total downloads
 
 [![npm](https://img.shields.io/npm/dt/express.svg)](https://www.npmjs.com/package/@loopback/loopback)
+
+# Travis CI
+
+[![Build Status](https://travis-ci.org/strongloop/loopback-next.svg?branch=master)](https://travis-ci.org/strongloop/loopback-next)
