@@ -1,9 +1,15 @@
 # Sprint 35 - 2017/04/27
 Agenda
-- 
+- Router/Swagger router
+- Authentication package
 
 Minutes
-- 
+- Decompose router in separate concerns (routing decision, parsing of http payload, invokation, marshalling -- map response back into the http tier)
+- Router has no hook point for @authenticate
+- Land per-request context PR (landed already)
+- The ability to control whether a method is called or reject with the current router
+- For binding resolution we should have the possibily to make that optional (hint to not throw when hinted as optional)
+- Need to add @inject support `toDynamicValue`
 
 # Sprint 34 - 2017/04/25
 Agenda
