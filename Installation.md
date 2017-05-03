@@ -21,7 +21,7 @@ const app = new Application();
 
 # TypeScript projects
 
-In your `tsconfig.json`, add `"target": "es6"` into the `compilerOptions` settings.
+In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
 
 ```
 {
