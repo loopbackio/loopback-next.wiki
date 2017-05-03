@@ -54,7 +54,7 @@ app.get('hello').then(value => {
 });
 ```
 
-Run `index.ts`:
+Then run `index.ts`:
 
 ```shell
 ts-node index.ts // world
