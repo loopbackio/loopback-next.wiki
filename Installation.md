@@ -23,7 +23,7 @@ const app = new Application();
 
 In your `tsconfig.json`, add `"target": "es6"` into the `compilerOptions` settings.
 
-```json
+```
 {
   "compilerOptions": {
     ...
