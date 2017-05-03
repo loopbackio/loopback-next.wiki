@@ -18,7 +18,7 @@ In your Node.js project, create `index.js`:
 const Application = require('@loopback/core').Application;
 const app = new Application();
 app.bind('hello').to('world');
-app.get('world').then(value => {
+app.get('hello').then(value => {
   console.log(value);
 });
 ```
