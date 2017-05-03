@@ -28,6 +28,7 @@ In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
   "compilerOptions": {
     ...
     "target": "es6" <-- Add setting here
+  }
 }
 ```
 
