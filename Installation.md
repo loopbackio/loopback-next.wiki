@@ -11,7 +11,7 @@ npm install -S @loopback/core
 
 # JavaScript projects
 
-In your Node.js project, create `index.js`:
+Create `index.js`:
 
 ```
 // index.js
@@ -48,20 +48,17 @@ Create `index.ts`:
 // index.ts
 import {Application} from '@loopback/core';
 
-class MyApplication extends Application {
-  info() {
-    console.log('hello world');
-  }
-}
-
-const app = new MyApplication();
-app.info();
+const app = new Application();
+app.bind('hello').to('world');
+app.get('hello').then(value => {
+  console.log(value);
+});
 ```
 
 Run `index.ts`:
 
 ```
-ts-node index.ts // hello world
+ts-node index.ts // world
 ```
 
 See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
