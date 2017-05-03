@@ -31,6 +31,8 @@ const app = new Application();
 }
 ```
 
+Create `index.ts`:
+
 ```
 // index.ts
 import {Application} from '@loopback/core';
@@ -42,7 +44,13 @@ class MyApplication extends Application {
 }
 
 const app = new MyApplication();
-app.info(); // hello world
+app.info();
+```
+
+Run `index.ts`:
+
+```
+ts-node index.ts
 ```
 
 See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
