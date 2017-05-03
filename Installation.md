@@ -60,4 +60,6 @@ Then run `index.ts`:
 ts-node index.ts // world
 ```
 
+> You will need to `npm install -g ts-node` to run `ts-node`. You can also compile `index.ts` via `tsc index.ts` and run the compiled JavaScript output file via `node index.js` if preferred.
+
 See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
