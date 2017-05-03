@@ -1,7 +1,7 @@
 Make sure you have the following installed:
 
 - [Node.js](https://nodejs.org/en/download/) >= 7.0.0
-- [TypeScript](https://www.typescriptlang.org/index.html#download-links) >= 2.0.0 `npm i -g typescript`
+
 
 Add LoopBack.next as a dependency to your Node.js project:
 
@@ -21,6 +21,7 @@ const app = new Application();
 
 # TypeScript projects
 
+- [TypeScript](https://www.typescriptlang.org/index.html#download-links) >= 2.0.0 `npm i -g typescript`
 In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
 
 ```
@@ -35,9 +36,15 @@ In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
 ```
 // index.ts
 import {Application} from '@loopback/core';
-class MyApplicatoin extends App
-const Application = require('@loopback/core').Application;
-const app = new Application();
+
+class MyApplication extends Application {
+  info() {
+    console.log('hello world');
+  }
+}
+
+const app = new MyApplication();
+app.info(); // hello world
 ```
 
 See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
