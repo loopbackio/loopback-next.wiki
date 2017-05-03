@@ -16,6 +16,7 @@ Create `index.js`:
 ```
 // index.js
 const Application = require('@loopback/core').Application;
+
 const app = new Application();
 app.bind('hello').to('world');
 app.get('hello').then(value => {
