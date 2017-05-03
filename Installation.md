@@ -6,14 +6,36 @@ Make sure you have the following installed:
 Add LoopBack.next as a dependency to your Node.js project:
 
 ```shell
-npm install -S @loopback/loopback
+npm install -S @loopback/core
 ```
+
+# JavaScript projects
 
 In your Node.js project, create `index.js`:
 
 ```
 // index.js
-const Application = require('@loopback/loopback').Application;
+const Application = require('@loopback/core').Application;
+const app = new Application();
+```
+
+# TypeScript projects
+
+In your `tsconfig.json`, add `"target": "es6"` into the `compilerOptions` settings.
+
+```json
+{
+  "compilerOptions": {
+    ...
+    "target": "es6" <-- Add setting here
+}
+```
+
+```
+// index.ts
+import {Application} from '@loopback/core';
+class MyApplicatoin extends App
+const Application = require('@loopback/core').Application;
 const app = new Application();
 ```
 
