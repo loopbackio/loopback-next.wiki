@@ -13,7 +13,7 @@ npm install -S @loopback/core
 
 Create `index.js`:
 
-```
+```js
 // index.js
 const Application = require('@loopback/core').Application;
 
@@ -26,7 +26,7 @@ app.get('hello').then(value => {
 
 Then run `index.js`:
 
-```
+```shell
 node index.js // world
 ```
 
@@ -34,18 +34,18 @@ node index.js // world
 
 In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
 
-```
+```json
 {
   "compilerOptions": {
     ...
-    "target": "es6" <-- Add setting here
+    "target": "es6" <-- Add this
   }
 }
 ```
 
 Create `index.ts`:
 
-```
+```ts
 // index.ts
 import {Application} from '@loopback/core';
 
@@ -58,7 +58,7 @@ app.get('hello').then(value => {
 
 Run `index.ts`:
 
-```
+```shell
 ts-node index.ts // world
 ```
 
