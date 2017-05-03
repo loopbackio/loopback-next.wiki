@@ -50,7 +50,7 @@ app.info();
 Run `index.ts`:
 
 ```
-ts-node index.ts
+ts-node index.ts // hello world
 ```
 
 See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
