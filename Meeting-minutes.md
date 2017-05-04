@@ -1,3 +1,13 @@
+# Sprint 36 - 2017/05/04
+Blog 1
+- Go through all comments and address in another commit @ritch @superkhau
+- Do another review (last chance) @everyone
+- Build AT for 3 stories @superkhau (@ritch will review)
+- Mon, we break down those epics (given AT) into half sprint for next week @superkhau
+- A/B test the component contract (start with AppConnect team) @raymond @ritch @rob
+- Middleware vs your component proposal blog (interim blog post -- here is auth in LBn tut, later about this) @deepak/@rashmi
+- Start design work on ACL @ritch @raymond @superkhau @miroslav
+
 # Sprint 35 - 2017/04/27
 Agenda
 - Router/Swagger router
