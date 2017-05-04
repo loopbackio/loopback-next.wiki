@@ -1,3 +1,11 @@
+# Sprint 36 | May 11, 2017
+Discussed
+- TBD
+
+# Sprint 36 | May 09, 2017
+Discussed
+- TBD
+
 # Sprint 36 | May 04, 2017
 Discussed
 - Go through all comments and address in another commit @ritch @superkhau
