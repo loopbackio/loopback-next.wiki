@@ -1,4 +1,4 @@
-# Sprint 36 - May 04, 2017
+# Sprint 36 | May 04, 2017
 Discussed
 - Go through all comments and address in another commit @ritch @superkhau
 - Do another review (last chance) @everyone
@@ -8,7 +8,7 @@ Discussed
 - Middleware vs your component proposal blog (interim blog post -- here is auth in LBn tut, later about this) @deepak/@rashmi
 - Start design work on ACL @ritch @raymond @superkhau @miroslav @eric (from community)
 
-# Sprint 35 - 2017/04/27
+# Sprint 35 | April 27, 2017
 Discussed
 - Router/Swagger router
 - Authentication package
@@ -19,7 +19,7 @@ Discussed
 - For binding resolution we should have the possibily to make that optional (hint to not throw when hinted as optional)
 - Need to add @inject support `toDynamicValue`
 
-# Sprint 34 - 2017/04/25
+# Sprint 34 | April 25, 2017
 Discussed
 - Classical middleware
 - Async ctx.get
