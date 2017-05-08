@@ -6,7 +6,7 @@ Discussed
 Discussed
 - TBD
 
-# Sprint 36 | May 04, 2017
+# Sprint 35 | May 04, 2017
 Discussed
 - Go through all comments and address in another commit @ritch @superkhau
 - Do another review (last chance) @everyone
