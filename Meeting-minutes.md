@@ -1,8 +1,8 @@
-# Sprint 36 | May 11, 2017
+# Sprint 35 | May 11, 2017
 Discussed
 - TBD
 
-# Sprint 36 | May 09, 2017
+# Sprint 35 | May 09, 2017
 Discussed
 - TBD
 
