@@ -21,6 +21,7 @@ Other
 
 - [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
 - [[Benchmarks]]
+- [[Coding style guide]]
 - [[Contributing]]
 - [[FAQ]]
 - [[LoopBack 3 vs LoopBack 4]]
