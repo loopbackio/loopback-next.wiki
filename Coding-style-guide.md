@@ -9,4 +9,4 @@ Why?
 
 References
 
-- https://github.com/strongloop/loopback-next/pull/290#issuecomment-304314743
+- https://github.com/strongloop/loopback-next/pull/290
