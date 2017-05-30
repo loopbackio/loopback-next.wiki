@@ -3,6 +3,6 @@
 - `kebab-case` (lowercase-letters only, ie. no `Kebab-case`)
 - Dots to separate the filename from the filetype  (ie. index.d.ts)
 
-Why
+## Why?
 
 - To prevent case sensitivity issues between different operating systems
