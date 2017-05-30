@@ -1,6 +1,6 @@
 # File names
 
-- `kebab-case` (lowercase-letters only, ie. no `Kebab-case`)
+`kebab-case` (lowercase-letters only, ie. no `Kebab-case`)
 
 Why?
 
