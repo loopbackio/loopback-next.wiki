@@ -10,11 +10,10 @@ lerna publish
 
 # With New packages
 
-New packages need to have access set to public for the initial publish before Lerna understands what to do:
-
 ```
 cd packages/new-package
 npm publish --access=public
 ```
 
-For subsequent releases, you can simply `lerna publish` as usual.
+- New packages need to have access set to public for the initial publish
+- For subsequent releases, you can simply `lerna publish` as usual.
