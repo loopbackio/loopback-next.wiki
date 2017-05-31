@@ -26,6 +26,7 @@ Other
 - [[FAQ]]
 - [[LoopBack 3 vs LoopBack 4]]
 - [[Migration guide]]
+- [[Publishing]]
 - [[Terminology]]
 - [[Tools]]
 - [[Tutorials and Examples]]
