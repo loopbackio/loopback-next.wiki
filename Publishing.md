@@ -4,10 +4,9 @@
 lerna publish
 ```
 
-- For packages that don't need publishing, add `"private": true` in `package.json`
+- For packages you don't want to publish, add `"private": true` in `package.json`
 - Use any version number for private packages when prompted by Lerna
-  - Nothing actually happens for packages marked as private (the output is confusing/wrong)
-  - See https://github.com/lerna/lerna/issues/810
+  - Nothing actually happens for packages marked as private (the output is wrong and a [known issue](https://github.com/lerna/lerna/issues/810))
 
 # With New packages
 
