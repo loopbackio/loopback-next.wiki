@@ -16,4 +16,4 @@ npm publish --access=public
 ```
 
 - New packages need to have access set to public for the initial publish
-- For subsequent releases, you can simply `lerna publish` as usual.
+- For subsequent releases, you can simply `lerna publish` as usual
