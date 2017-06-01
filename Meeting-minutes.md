@@ -1,4 +1,4 @@
-# Sprint 37 | May 11, 2017
+# Sprint 37 | June 01, 2017
 - Went over @bajtos's sequence design, LGTM
 - Raymond went over the possibility of autogenerating sequence based on contextual info + metadata provided by user in the controller by using a graph/table to determine the dependencies required to build up the sequence
 - Discussed some issues with code coverage reporting results, @bajtos is on it
