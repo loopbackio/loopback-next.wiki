@@ -1,5 +1,8 @@
 # Sprint 37 | May 11, 2017
-- 
+- Went over @bajtos's sequence design, LGTM
+- Raymond went over the possibility of autogenerating sequence based on contextual info + metadata provided by user in the controller using a graph/table
+- Discussed some issues with code coverage reporting results, @bajtos is on it
+- Try to land @bajtos's PR to move forward
 
 # Sprint 36 | May 09, 2017
 - Independent versioning instead of 4.0.0-alpha.X (ie. @loopback testlab 0.1.0 for example)
@@ -11,7 +14,7 @@
 - Mon, we break down those epics (given AT) into half sprint for next week @superkhau
 - A/B test the component contract (start with AppConnect team) @raymond @ritch @rob
 - Middleware vs your component proposal blog (interim blog post -- here is auth in LBn tut, later about this) @deepak/@rashmi
-- Start design work on ACL @ritch @raymond @superkhau @miroslav @eric (from community)
+- Start design work on ACL @ritch @raymondfeng @superkhau @miroslav @eric (from community)
 
 # Sprint 35 | April 27, 2017
 - Router/Swagger router
