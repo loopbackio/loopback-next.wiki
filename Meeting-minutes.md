@@ -1,13 +1,10 @@
 # Sprint 37 | May 11, 2017
-Discussed
-- TBD
+- 
 
 # Sprint 36 | May 09, 2017
-Discussed
 - Independent versioning instead of 4.0.0-alpha.X (ie. @loopback testlab 0.1.0 for example)
 
 # Sprint 35 | May 04, 2017
-Discussed
 - Go through all comments and address in another commit @ritch @superkhau
 - Do another review (last chance) @everyone
 - Build acceptance tests (AT) for 3 stories @superkhau (@ritch will review)
@@ -17,7 +14,6 @@ Discussed
 - Start design work on ACL @ritch @raymond @superkhau @miroslav @eric (from community)
 
 # Sprint 35 | April 27, 2017
-Discussed
 - Router/Swagger router
 - Authentication package
 - Decompose router in separate concerns (routing decision, parsing of http payload, invokation, marshalling -- map response back into the http tier)
@@ -28,7 +24,6 @@ Discussed
 - Need to add @inject support `toDynamicValue`
 
 # Sprint 34 | April 25, 2017
-Discussed
 - Classical middleware
 - Async ctx.get
 - Optimized @inject
