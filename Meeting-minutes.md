@@ -1,8 +1,8 @@
-# Sprint 35 | May 11, 2017
+# Sprint 37 | May 11, 2017
 Discussed
 - TBD
 
-# Sprint 35 | May 09, 2017
+# Sprint 36 | May 09, 2017
 Discussed
 - Independent versioning instead of 4.0.0-alpha.X (ie. @loopback testlab 0.1.0 for example)
 
