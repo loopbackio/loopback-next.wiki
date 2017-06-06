@@ -2,6 +2,7 @@
 
 - [[Installation]]
 - [Quick start](https://github.com/strongloop/loopback-next-quick-start)
+- [[Customization]]
 
 Constructs
 
