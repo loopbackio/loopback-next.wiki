@@ -1,4 +1,4 @@
-- LoopBack.next + JavaScript TODO
 - [LoopBack.next + TypeScript](https://github.com/strongloop/loopback-next-ts-starter)
+- LoopBack.next + JavaScript TODO
 - Migration Guide TODO
-- Community Sample TODO
+- Other Guides TODO
