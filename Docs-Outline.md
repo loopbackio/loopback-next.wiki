@@ -1,16 +1,16 @@
 ### Outline
 - Hello World @superkhau
-- Sequences @rashmi @ritch
-- Decorators @deepak @siddhi
-- Using Components @superkhau
+- Sequences @ritch @rashmi
+- Decorators @ritch @deepak/@siddhi
+- Using Components @superkhau / @rashmi
 - Controllers @bajtos
 - Routes @bajtos
 - Schemas @bajtos
 - Model @raymondfeng @ritch
 - DataSources @raymondfeng @ritch
 - Databases @raymondfeng @ritch
-- Calling other APIs and Web Services @rashmi
-- Writing Components @deepak
+- Calling other APIs and Web Services @ritch @raymondfeng @rashmi
+- Writing Components @superkhau @deepak
 - Testing Your Application @superkhau @bajtos
 
 ### Homepage
