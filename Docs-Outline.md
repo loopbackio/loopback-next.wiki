@@ -191,113 +191,113 @@ rstand JavaScript - see mozilla for more info
  - Next section 
 
 Sequences
- - What is a `Sequence`?
+- What is a `Sequence`?
   - Allows you to do exactly what you want during the request / response lifecycle
   - Simplest possible example of a sequence with just `this.sendResponse()`
   - No decorators
- - An application has one sequence
- - How to create a basic `Sequence`
-   - Finding controller methods based on routes / api specs
-   - Parsing and validating arguments from the request url, headers, and body
-   - Invoking controller method
-   - Serialize the result (typically to JSON) and write HTTP response data
-   - Sending errors
+- An application has one sequence
+- How to create a basic `Sequence`
+  - Finding controller methods based on routes / api specs
+  - Parsing and validating arguments from the request url, headers, and body
+  - Invoking controller method
+  - Serialize the result (typically to JSON) and write HTTP response data
+  - Sending errors
 
 Decorators
- - What is a decorator
+- What is a decorator
   - A decorator allows you annonate your classes with metadata.
   - simple example `@authenticate`
- - How to use decorators (what are the features)
+- How to use decorators (what are the features)
   - Define routes (@api)
   - Define access controls
   - Compose and customize decorators
- - Note: you have to use babel or typescript for decorator support
+- Note: you have to use babel or typescript for decorator support
 
 Using Components
- - What is a component?
+- What is a component?
   - Its a library of LoopBack classes, functions, and decorators
- - How do I use components?
+- How do I use components?
   - Simple example using a component and `@inject`
- - Using npm to install packages
- - List of @loopback packages
+- Using npm to install packages
+- List of @loopback packages
   - `@loopback/core`
   - `@loopback/authentication`
- - Example of defining an `Application` that uses [x,y,z] components
+- Example of defining an `Application` that uses [x,y,z] components
 
 Controllers
- - What is a `Controller`?
+- What is a `Controller`?
   - Simplest possible example of a Controller
-   - app.controller()
-   - a few methods
-   - no usage of @api
+    - app.controller()
+    - a few methods
+    - no usage of @api
   - What does the controller help you do
-   - Grouping / organizing of related business logic
+    - Grouping / organizing of related business logic
   - How to create a basic `Controller` (beyond the hello world)
-   - Using DI (@inject)
-   - Using annotations (eg. @authenticate)
-   - Defining routes via sugar annoations (@get, @post, @all)
-   - Errors
-   - Using `async` / `await` and `Promise`s
+    - Using DI (@inject)
+    - Using annotations (eg. @authenticate)
+    - Defining routes via sugar annoations (@get, @post, @all)
+    - Errors
+    - Using `async` / `await` and `Promise`s
 
 Routes
- - What is an API Specification?
+- What is an API Specification?
   - Defines the routes your application can handle
   - How to:
-   - Defining routes via API Specification (@api)
-   - Defining arguments via API Specification (@api)
-   - Defining responses via API Specification (@api)
-   - Defining schemas/definitions (aka Models) via API Specification (@api)
+    - Defining routes via API Specification (@api)
+    - Defining arguments via API Specification (@api)
+    - Defining responses via API Specification (@api)
+    - Defining schemas/definitions (aka Models) via API Specification (@api)
  controller
 
 Schemas
- - What is a Schema?
- - How to:
+- What is a Schema?
+- How to:
   - Define a schema for a route response
   - Define a model with a schema
 
 Model
- - What is a model?
+- What is a model?
   - Simple example of a model
- - How to:
+- How to:
   - Define validation rules
   - Use JSON Schema to define
   - Share schemas between models and controller api specifications
 
 DataSources
- - What is a DataSource?
- - What is a Connector?
- - Two basic use cases:
+- What is a DataSource?
+- What is a Connector?
+- Two basic use cases:
   - databases
   - integrating with other APIs and Services
 
 Databases
- - What is a Repository?
- - How to:
+- What is a Repository?
+- How to:
   - Setting up a Repository
   - Using repositories with controllers
   - reusing models between services and controllers
 
 Calling other APIs and Web Services
- - What is a Service?
- - What is a DataSource?
- - What is a Connector?
- - How to:
+- What is a Service?
+- What is a DataSource?
+- What is a Connector?
+- How to:
   - Setting up a Service
   - Using services with controllers
   - reusing models between services and controllers
 
 Writing Components
-  - What is a Provider?
-    - Simple example of a Provider
-  - How to write components
-   - Providers
-   - Decorators
-   - Advance Context Usage
+- What is a Provider?
+  - Simple example of a Provider
+- How to write components
+  - Providers
+  - Decorators
+  - Advance Context Usage
 
 Testing Your Application
- - What is testlab?
+- What is testlab?
   - Simple example testing a controller
- - How to:
+- How to:
   - test your api
   - test your sequence
   - test your controllers
