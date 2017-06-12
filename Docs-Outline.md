@@ -1,3 +1,16 @@
+- Hello World @superkhau
+- Sequences @rashmi @ritch
+- Decorators @deepak @siddhi
+- Using Components @superkhau
+- Controllers @bajtos
+- Routes @bajtos
+- Schemas @bajtos
+- Model @raymondfeng @ritch
+- DataSources @raymondfeng @ritch
+- Databases @raymondfeng @ritch
+- Calling other APIs and Web Services @rashmi
+- Writing Components @deepak
+- Testing Your Application @superkhau @bajtos
 
 Homepage
 - Tagline
@@ -15,28 +28,13 @@ Homepage
     - 1 paragraph on why it makes it easy
 
 Hello World
- - The smallest possible to use LoopBack.next
+- The smallest possible to use LoopBack.next
   - A simple hello world sequence (no controllers or decorators)
   - Here is how you try it out
- - What is an application?
+- What is an application?
   - A container of a single sequence, and zero or more components
- - An Application has one sequence (more on this later)
- - A note on typescript
-  - We assume you unde - Homepage @ritch @superkhua
- - Hello World @superkhau
- - Sequences @rashmi @ritch
- - Decorators @deepak @siddhi
- - Using Components @superkhau
- - Controllers @bajtos
- - Routes @bajtos
- - Schemas @bajtos
- - Model @raymondfeng @ritch
- - DataSources @raymondfeng @ritch
- - Databases @raymondfeng @ritch
- - Calling other APIs and Web Services @rashmi
- - Writing Components @deepak
- - Testing Your Application @superkhau @bajtos
-
+- An Application has one sequence (more on this later)
+- A note on typescript
 
 Homepage
 - Tagline
