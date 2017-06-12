@@ -1,16 +1,16 @@
 
- Homepage
-  - Tagline
-  - Get started guide link
-  - Take the tutorial link
- - The simple pitch for LoopBack.next
-   - How does LoopBack.next make it easy to build APIs?
+Homepage
+- Tagline
+- Get started guide link
+- Take the tutorial link
+- The simple pitch for LoopBack.next
+  - How does LoopBack.next make it easy to build APIs?
     - 1 paragraph on what it does
     - 1 paragraph on why it makes it easy
-   - How does LoopBack.next help you follow best pracitces?
+  - How does LoopBack.next help you follow best pracitces?
     - 1 paragraph on what it does
     - 1 paragraph on how it helps you follow best practices
-   - Why is it worth learning LoopBack.next?
+  - Why is it worth learning LoopBack.next?
     - 1 paragraph on what it does
     - 1 paragraph on why it makes it easy
 
