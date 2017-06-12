@@ -1,4 +1,5 @@
 ### Outline
+- Homepage @ritch @superkhua
 - Hello World @superkhau
 - Sequences @ritch @rashmi
 - Decorators @ritch @deepak/@siddhi
