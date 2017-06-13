@@ -99,6 +99,14 @@ class MySequence extends Sequence {
 }
 ```
 
+## Using Sequence Actions
+
+How to use non-core Sequence Actions (authenticate, authorize, log, debug, etc).
+
+## Query String Params (TBD)
+
+How to get query string param values.
+
 ## Parsing Requests (WIP)
 
 Parsing and validating arguments from the request url, headers, and body.
