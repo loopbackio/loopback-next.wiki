@@ -71,7 +71,7 @@ class MySequence extends Sequence {
       // by throwing an Error (returning a rejected promise)
       // The Sequence must decide how to handle that error.
       await this.sendError(err);
-      console.timeEnd(REQ_TIME); // => 10ms
+      console.timeEnd(REQ_TIME); // => request-time: 0.155ms
     }
   }
 }
