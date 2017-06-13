@@ -60,14 +60,6 @@ This example shows a basic `Sequence` implementation:
 
 ```ts
 class MySequence extends Sequence {
-  constructor(
-    public @injectFindRoute() findRoute,
-    public @injectParseArgs() parseArgs,
-    public @injectInvoke() invoke,
-    public @injectSendResponse() sendResponse,
-    public @injectSendError() sendError
-  ) {}
-
   async run(request, response) {
     try {
       // Find the endpoint/route
