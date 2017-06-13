@@ -21,7 +21,7 @@ Getting started
 - [[Testing Your Application]]
 
 Advanced guide
-- [[Sequence (Advanced)]]
+- [[Sequence]]
 
 References
 - [[Contributing]]
