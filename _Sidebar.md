@@ -4,7 +4,7 @@
 - [[Quick start]]
 - [[Customization]]
 
-Constructs
+Getting started
 - [[Homepage]]
 - [[Hello World]]
 - [[Sequences]]
@@ -20,8 +20,10 @@ Constructs
 - [[Writing Components]]
 - [[Testing Your Application]]
 
-Other
+Advanced guide
+- TBD
 
+References
 - [[Contributing]]
 - [[FAQ]]
 - [[Tutorials and Examples]]
