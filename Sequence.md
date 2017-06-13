@@ -64,17 +64,9 @@ This example shows a basic `Sequence` implementation:
 ```ts
 class MySequence extends Sequence {
   async run(request : ParsedRequest, response : ServerResponse) {
-    const REQ_TIME = 'request-time'
-    console.time(REQ_TIME);
-    try {
-      const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
-      const args = this.parseArgs(spec, request, pathParams);
-      const result = await this.invoke(controllerName, methodName, args);
-      await this.sendResponse(result);
-    } catch(err) {
-      await this.sendError(err);
-    }
-    console.timeEnd(REQ_TIME); // => request-time: 0.155ms
+    console.time('request time');
+    await super.run(); // see run() from DefaultSequence above
+    console.timeEnd('request time'); // => request time: 0.155ms
   }
 }
 ```
