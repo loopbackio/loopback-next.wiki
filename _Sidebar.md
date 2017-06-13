@@ -24,7 +24,9 @@ In-depth guide
 - [[Sequence (Advanced)]]
 
 References
-- [[Contributing]]
 - [[FAQ]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
+
+Contributing
+- [[Contributing]]
