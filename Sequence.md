@@ -30,7 +30,22 @@ class MySequence extends Sequence {
 
 ## Using a Sequence
 
-The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements. For trivial use cases you can use the default `Sequence`.
+The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements. For trivial use cases you can use the default `Sequence`, the implementation is below.
+
+```ts
+class DefaultSequence extends Sequence {
+  async run(request : ParsedRequest, response : ServerResponse) {
+    try {
+      const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
+      const args = this.parseArgs(spec, request, pathParams);
+      const result = await this.invoke(controllerName, methodName, args);
+      await this.sendResponse(result);
+    } catch(err) {
+      await this.sendError(err);
+    }
+  }
+}
+```
 
 ## Custom Sequences
 
@@ -52,27 +67,14 @@ class MySequence extends Sequence {
     const REQ_TIME = 'request-time'
     console.time(REQ_TIME);
     try {
-      // Find the endpoint/route
-      // Throws HttpErrors.NotFound when there is no route matching the request method and path
       const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
-      
-      // Parse and validate the arguments (path, body, headers, etc)
-      // Throws HttpErrors.UnprocessableEntity when some of 
-      // the parameters are not valid.
       const args = this.parseArgs(spec, request, pathParams);
-      
-      // Invoke the controller method
       const result = await this.invoke(controllerName, methodName, args);
-      
-      // Serialize the result (typically to JSON) and write HTTP response data
       await this.sendResponse(result);
     } catch(err) {
-      // Any of the steps above can fail the request
-      // by throwing an Error (returning a rejected promise)
-      // The Sequence must decide how to handle that error.
       await this.sendError(err);
-      console.timeEnd(REQ_TIME); // => request-time: 0.155ms
     }
+    console.timeEnd(REQ_TIME); // => request-time: 0.155ms
   }
 }
 ```
