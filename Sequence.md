@@ -70,3 +70,7 @@ class MySequence extends Sequence {
   }
 }
 ```
+
+## More Info
+
+See the [advanced guide] for more information.
