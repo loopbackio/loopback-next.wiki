@@ -60,7 +60,7 @@ This example shows a basic `Sequence` implementation:
 
 ```ts
 class MySequence extends Sequence {
-  async run(request, response) {
+  async run(request : ParsedRequest, response : ServerResponse) {
     try {
       // Find the endpoint/route
       // Throws HttpErrors.NotFound when there is no route matching the request method and path
