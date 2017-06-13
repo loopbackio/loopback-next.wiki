@@ -1,7 +1,5 @@
 # Sequence
 
-## What is a Sequence?
-
 A `Sequence` allows you to control exactly how your `Application` produces responses for requests by composing "actions" provided by `@loopback/core` and other `Component`s. The simplest possible example `Sequence` responds to every request with `hello world` using the `sendResponse` action.
 
 ```ts
