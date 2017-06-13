@@ -2,7 +2,6 @@
 
 - [[Installation]]
 - [[Quick start]]
-- [[Customization]]
 
 Getting started
 - [[Homepage]]
