@@ -20,8 +20,8 @@ Getting started
 - [[Writing Components]]
 - [[Testing Your Application]]
 
-Advanced guide
-- [[Sequence]]
+In-depth guide
+- [[Sequence (Advanced)]]
 
 References
 - [[Contributing]]
