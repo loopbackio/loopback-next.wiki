@@ -19,7 +19,7 @@ Sequence Actions are JavaScript functions that operate on a standard set of obje
 
 ```ts
 class MySequence extends Sequence {
-  async run(request : ParsedRequest, response : ServerResponse) {
+  async run(request, response) {
     const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
     const args = this.parseArgs(spec, request, pathParams);
     const result = await this.invoke(controllerName, methodName, args);
@@ -34,7 +34,7 @@ The contract of a `Sequence` is simple. You must produce a response. How you pro
 
 ```ts
 class DefaultSequence extends Sequence {
-  async run(request : ParsedRequest, response : ServerResponse) {
+  async run(request, response) {
     try {
       const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
       const args = this.parseArgs(spec, request, pathParams);
@@ -63,7 +63,7 @@ This example shows a basic `Sequence` implementation:
 
 ```ts
 class MySequence extends Sequence {
-  async run(request : ParsedRequest, response : ServerResponse) {
+  async run(request, response) {
     console.time('request time');
     await super.run(); // see run() from DefaultSequence above
     console.timeEnd('request time'); // => request time: 0.155ms
