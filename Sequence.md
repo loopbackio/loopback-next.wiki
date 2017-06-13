@@ -7,7 +7,7 @@ A `Sequence` allows you to control exactly how your `Application` produces respo
 ```ts
 class MySequence extends Sequence {
   run() {
-    this.writeResponse(200, 'hello world');
+    this.sendResponse(200, 'hello world');
   }
 }
 ``` 
