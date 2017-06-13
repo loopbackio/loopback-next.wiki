@@ -2,6 +2,7 @@
 
 - [[Installation]]
 - [[Quick start]]
+- [[Take the tutorial]]
 
 Getting started
 - [[Homepage]]
