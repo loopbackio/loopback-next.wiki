@@ -73,4 +73,4 @@ class MySequence extends Sequence {
 
 ## More Info
 
-See the [advanced guide] for more information.
+See the [advanced guide](https://github.com/strongloop/loopback-next/wiki/Sequence-(Advanced)) for more information.
