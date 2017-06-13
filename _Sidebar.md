@@ -5,6 +5,22 @@
 - [[Customization]]
 
 Constructs
+- [[Homepage]]
+- [[Hello World]]
+- [[Sequences]]
+- [[Decorators]]
+- [[Using Components]]
+- [[Controllers]]
+- [[Routes]]
+- [[Schemas]]
+- [[Model]]
+- [[DataSources]]
+- [[Databases]]
+- [[Calling other APIs and Web Services]]
+- [[Writing Components]]
+- [[Testing Your Application]]
+
+Constructs
 
 - [[Overview]]
 - [[API specification]]
@@ -33,19 +49,3 @@ Other
 - [[Tools]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
-
----
-
-### Project
-
-Design
-
-- [[Sketchpad]]
-- [[Feature proposals]]
-- [[Meeting minutes]]
-- [[Principles]]
-
-Resources
-
-- [[Badges]]
-- [[Images]]
