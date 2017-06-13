@@ -18,8 +18,6 @@ Sequence Actions are JavaScript functions that operate on a standard set of obje
  - `sendResponse()`
 
 ```ts
-import {Sequence, injectInvoke, injectSendResponse, injectParseArgs, injectFindRoute} from '@loopback/core';
-
 class MySequence extends Sequence {
   async run(request : ParsedRequest, response : ServerResponse) {
     const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
@@ -32,6 +30,10 @@ class MySequence extends Sequence {
 
 ## Using a Sequence
 
+The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements. For trivial use cases you can use the default `Sequence`.
+
+## Custom Sequences
+
 By default, the `Application` provides a default sequence that can be used for simple use cases. Below is an example of how to use a custom `Sequence`.
 
 ```js
@@ -42,17 +44,7 @@ const app = new Application({
 });
 ```
 
-## Creating a Basic Sequence
-
-The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements.
-
 This example shows a basic `Sequence` implementation:
-
- - Determine the route / endpoint for the request
- - Parse the request into usable method arguments
- - Produce a result by invoking the controller method based on the route
- - Serialize the result to the response
- - Catch any errors along the way and serialize those errors to the response
 
 ```ts
 class MySequence extends Sequence {
