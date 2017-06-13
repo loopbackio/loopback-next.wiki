@@ -49,6 +49,8 @@ This example shows a basic `Sequence` implementation:
 ```ts
 class MySequence extends Sequence {
   async run(request : ParsedRequest, response : ServerResponse) {
+    const REQ_TIME = 'request-time'
+    console.time(REQ_TIME);
     try {
       // Find the endpoint/route
       // Throws HttpErrors.NotFound when there is no route matching the request method and path
@@ -69,6 +71,7 @@ class MySequence extends Sequence {
       // by throwing an Error (returning a rejected promise)
       // The Sequence must decide how to handle that error.
       await this.sendError(err);
+      console.timeEnd(REQ_TIME); // => 10ms
     }
   }
 }
