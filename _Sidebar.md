@@ -1,11 +1,11 @@
 ### Official documentation
 
-- [[Installation]]
-- [[Quick start]]
+- [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
 - [[Take the tutorial]]
 
 Getting started
-- [[Homepage]]
+- [[Overview]]
+- [[Installation]]
 - [[Hello World]]
 - [[Sequences]]
 - [[Decorators]]
