@@ -22,14 +22,7 @@ Constructs
 
 Other
 
-- [API documentation](https://github.com/strongloop/loopback-next/wiki/API-documentation)
-- [[Benchmarks]]
 - [[Contributing]]
 - [[FAQ]]
-- [[LoopBack 3 vs LoopBack 4]]
-- [[Migration guide]]
-- [[Publishing]]
-- [[Terminology]]
-- [[Tools]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
