@@ -48,7 +48,7 @@ const app = new Application({
 
 ## Creating a Basic Sequence
 
-The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose LoopBack core methods along with other `Component`s however makes sense for your application.
+The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose built-in Sequence Actions along with other `Component`s however makes sense for your application.
 
 This example shows a basic `Sequence` implementation:
 
