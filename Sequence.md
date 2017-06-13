@@ -71,7 +71,7 @@ class MySequence extends Sequence {
 }
 ```
 
-## Routing **Advanced**
+## Custom Routing
 
 Custom `Sequence`s allow you to control exactly how requests are routed to endpoints such as `Controller` methods, plain JavaScript functions, express applications, etc. 
 
@@ -92,10 +92,6 @@ const API_SPEC = {
 };
 
 class MySequence extends Sequence {
-  constructor(
-    public @injectFindRoute() findRoute,
-    public @injectSendResponse() sendResponse
-  ) {}
   async run(request) {
     const {methodName} = this.findRoute(request, API_SPEC);
     await this.sendResponse(methodName); // => greet
