@@ -25,7 +25,7 @@ Sequence Actions are JavaScript functions that operate on a standard set of obje
 import {Sequence, injectInvoke, injectSendResponse, injectParseArgs, injectFindRoute} from '@loopback/core';
 
 class MySequence extends Sequence {
-  async run(request : ParsedRequest, response : ServerRequest) {
+  async run(request : ParsedRequest, response : ServerResponse) {
     const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
     const args = this.parseArgs(spec, request, pathParams);
     const result = await this.invoke(controllerName, methodName, args);
