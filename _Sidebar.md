@@ -7,7 +7,7 @@ Getting started
 - [[Overview]]
 - [[Installation]]
 - [[Hello World]]
-- [[Sequences]]
+- [[Sequence]]
 - [[Decorators]]
 - [[Using Components]]
 - [[Controllers]]
