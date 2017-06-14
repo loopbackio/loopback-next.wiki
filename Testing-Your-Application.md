@@ -5,6 +5,28 @@ Before we being, we encourage writing tests from a few perspectives, mainly [bla
 
 >Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
 
+# Acceptance testing
+
+- Black-box
+- Can be though of as an "outside-in" approach (you do not know about the internals of the system, just simply do what you intend to do in a production app and verify the results returned by the system under test)
+
+Let's start with a simple example:
+
+```
+const Application = require('@loopback/core').Application;
+app = new Application();
+expect(app.handleHttp).to.be.a('function');
+```
+
+In this case, we expect the `app.handleHttp` to return a function. We don't really care about how that happens, but as long as an executable function is returned, we're happy.
+
+# Unit testing
+
+- White-box
+- 
+
+# Integration testing
+
 # Setting up the env and running a basic smoke test
 
 - Create a new project
@@ -117,18 +139,4 @@ Give yourself a pat on the back, you've now set up your first test environment a
 
 
 
-# Acceptance testing
 
-- Black-box
-- Can be though of as an "outside-in" approach (you do not know about the internals of the system, just simply do what you intend to do in a production app and verify the results returned by the system under test)
-
-Let's start with a simple example of creating a LoopBack-next app:
-
-```
-
-
-```
-
-# Unit testing
-
-# Integration testing
