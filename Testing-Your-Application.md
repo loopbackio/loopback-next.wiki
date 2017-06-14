@@ -5,7 +5,7 @@ Before we being, we encourage writing tests from a few perspectives, mainly [bla
 
 >Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
 
-# Setting up the testing environment and running your first test
+# Setting up the env and running a basic smoke test
 
 - Create a new project
 - Install a test runner (mocha)
