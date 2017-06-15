@@ -109,5 +109,6 @@ The more tests you have, the more confident you can be with your solution. We ty
 
 See [[Testing your application (Advanced)]].
 
+---
 
 >Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
