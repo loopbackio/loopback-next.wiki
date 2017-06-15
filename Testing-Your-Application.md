@@ -19,11 +19,10 @@ Your package.json should look something like:
   ...
   "devDependencies": {
     "@loopback/testlab": "<current-version>",
-    "mocha": "<current-version>",
-    "ts-node": "<current-version>"
+    "mocha": "<current-version>"
   },
   "scripts": {
-    "test": "mocha" // add typescript configs here register/ts-node
+    "test": "mocha"
   }
   ...
 ```
@@ -35,9 +34,10 @@ And you're good to go.
 Let's write an acceptance test that ensures the application we're creating returns "hello world". Create the `test` directory and a file inside that looks like:
 
 ```
-// test/acceptance.ts
-import {app} from './application';
-import {Client, expect} from '@loopback/testlab';
+// test/acceptance.js
+const app = require('./application');
+const Client = require('@loopback/testlab').Client;
+const expect = require('@loopback/testlab').expect;
 
 describe('basic acceptance test', () => {
   let client;
@@ -69,7 +69,7 @@ Error: Cannot find module '../application'
 Let's create this file at the project root:
 
 ```
-// application.ts
+// application.js
 import {Application} from '@loopback/core';
 
 export function createApp(): Application {
