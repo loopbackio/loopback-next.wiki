@@ -6,7 +6,7 @@ If you are just getting started with LoopBack, we recommend using `loopback-cli`
 
 ## Setup without `loopback-cli`
 
-If you have an existing application you'll need to install a few packages to make everything work well together. Minimally, you will need `@loopback/testlab`, ts-node and mocha.
+If you have an existing application you'll need to install a few packages to make everything work well together. Minimally, you will need `@loopback/testlab`, `ts-node` and `mocha`.
 
 ```
 npm i -D @loopback/testlab mocha
