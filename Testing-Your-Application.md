@@ -128,6 +128,7 @@ Error: Cannot find module 'route-handler'
 
 Great, we've seen the code fail. Let's fix this by implementing our `route-handler` library:
 
+```
 // route-handler.js
 exports.greet = () => {
   return 'hello world';
