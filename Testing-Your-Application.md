@@ -5,27 +5,102 @@ Before we being, we encourage writing tests from a few perspectives, mainly [bla
 
 >Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
 
+Tests are typically organized into a few "phases" such as act/arrange/assert or given/when/then. The following examples will show a this in action.
+
 # Acceptance testing
 
 - Black-box
-- Can be though of as an "outside-in" approach (you do not know about the internals of the system, just simply do what you intend to do in a production app and verify the results returned by the system under test)
-
-Let's start with a simple example:
+- Can be thought of as an "outside-in" approach (you do not know about the internals of the system, just simply do what you intend to do in a production app and verify the results returned by the system under test)
 
 ```
+// arrange
 const Application = require('@loopback/core').Application;
-app = new Application();
-expect(app.handleHttp).to.be.a('function');
+const http = require('http');
+const request = require('request');
+const app = new Application();
+http.createServer(app.handleHttp).listen(3000);
+// act
+request.get('/hello-world').on('response', (response) => {
+  // assert
+  expect(response.statusCode).to.equal(200);
+});
 ```
 
-In this case, we expect the `app.handleHttp` to return a function. We don't really care about how that happens, but as long as an executable function is returned, we're happy.
+In this case, we set up all things need to get a server up an running, then make a request to the server, and ensure the response is equal to what we expect. We do not care about how the application returns the response, as long as the response is what we expect (ie. HTTP 200).
 
 # Unit testing
 
 - White-box
-- 
+- Can be thought of as an "inside-out" approach (you know all about the internals and control all the variables of the system under test)
+- Used to test independent parts of an application in isolation
+- [Test doubles](https://en.wikipedia.org/wiki/Test_double) are typically used to help ensure the isolation
+
+```
+// my-controller.js - an independent "unit" we want to test in insolation
+class MyController {
+  helloWorld() {
+    return 'Hello world!';
+  }
+}
+// arrange
+const myController = require('my-controller');
+// act
+const myController = new Controller();
+// assert
+expect(myController.helloWorld()).to.equal('Hello world!');
+```
+
+When unit testing, we usually want to test the smalltest piece of code possible in isolation. This is to ensure other variables and state changes are not polluting our results. In this case, we are simply ensuring that a controller we created returns `Hello world!` when the controller's `helloWorld()` method is called. In this case, we know all about the internals of the controller and should modify the internal code to match our expectations to get the test to pass.
 
 # Integration testing
+
+- White-box
+- Can be thought of an "inside-out" approach that tests compatibility between multiple units.
+- Test double are also typically used to isolate the units under test from external variables/state
+
+```
+// two "units" we want to make sure work together with each other properly
+class Home {
+  registerOwner(firstName, lastName) {
+    this.owner = new Person(firstName, lastName);
+  }
+}
+class Person {
+  constructor(firstName, lastName) {
+    this.firstName = firstName;
+    this.lastName = lastName
+  }
+  get fullName() {
+    return `${this.firstName} ${this.lastName}`;
+  }
+}
+// arrange
+const Home = require('home');
+const home = new Home();
+//act
+const home.registerOwner('John', 'Doe');
+expect(home.owner).to.be.type(Person);
+expect(home.owner.fullName()).to.equal('John Doe');
+```
+
+As you can see here, we're testing two separate units to make sure that Home and Person classes work together. When a home owner is registered, a new Person should be instantiated and we should be able to get relevant information about the home owner (ie. `home.owner.fullName`). 
+
+# What to use what?
+
+The entire process consists of:
+
+1. Write a failing acceptance test(s)
+2. Write a failing unit test(s)
+3. Write just enough code to make the failing unit test(s) pass
+4. Run the unit test(s)
+// possibly write some integration tests if you have multiple units to test together
+5. Run the acceptance test(s)
+
+The unit tests ensure each individual piece of code in the system works correctly in isolation. The acceptance tests ensure the system works together as a whole to return the correct result. Integration tests can be added on anytime to ensure compatiblity between units.
+
+# How many tests to write?
+
+The more tests you have, the more confident you can be with your solution. We typically recommend "enough" to ensure the app works the way you expect. A good guideline to follow is the "[Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html)", where you have a lot of unit tests, less integration and even less acceptance (ie. %50 unit, %30 integration, 20% acceptance, etc). You decide the split that works for your situation.
 
 # Setting up the env and running a basic smoke test
 
