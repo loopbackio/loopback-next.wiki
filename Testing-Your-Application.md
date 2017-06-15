@@ -88,4 +88,4 @@ When you run `npm test`, you should see:
   1 passing (8ms)
 ```
 
-The code for this example is available at [[examples/acceptance-testing']].
+The code for this example is available at [[examples/acceptance-testing]].
