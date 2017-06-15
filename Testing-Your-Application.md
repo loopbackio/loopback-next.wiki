@@ -32,7 +32,7 @@ And you're good to go.
 
 # Acceptance testing
 
-Let's create a basic app that returns 'hello world'.
+Let's create a basic app that returns "hello world".
 
 ```
 // application.ts
@@ -64,4 +64,14 @@ describe('basic acceptance test', () => {
     client = new Client(app);
   }
 });
+```
+
+When you run `npm test`, you should see:
+
+```
+  basic acceptance test
+    ✓ returns "hello world"
+
+
+  1 passing (8ms)
 ```
