@@ -107,8 +107,8 @@ The more tests you have, the more confident you can be with your solution. We ty
 
 # How to write tests for a LoopBack.next Application
 
-See [[Testing your application (Advanced)]].
+Now that you have a good feel for writing tests, we have another guide to go into the details of how to write tests for you LoopBack-next application. See [[Testing your application (Advanced)]].
 
 ---
 
->Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
+>Software testing is very broad and we show you just enough to keep things simple and easy to learn. We highly recommend you to look into other aspects of testing beyond what is shown here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
