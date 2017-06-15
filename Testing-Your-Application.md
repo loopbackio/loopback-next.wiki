@@ -50,7 +50,7 @@ const myController = new Controller();
 expect(myController.helloWorld()).to.equal('Hello world!');
 ```
 
-When unit testing, we usually want to test the smalltest piece of code possible in isolation. This is to ensure other variables and state changes are not polluting our results. In this case, we are simply ensuring that a controller we created returns `Hello world!` when the controller's `helloWorld()` method is called. In this case, we know all about the internals of the controller and should modify the internal code to match our expectations to get the test to pass.
+When unit testing, we usually want to test the smallest piece of code possible in isolation. This is to ensure other variables and state changes are not polluting our results. In this case, we are simply ensuring that a controller we created returns `Hello world!` when the controller's `helloWorld()` method is called. In this case, we know all about the internals of the controller and should modify the internal code to match our expectations to get the test to pass.
 
 # Integration testing
 
