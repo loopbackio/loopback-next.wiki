@@ -100,7 +100,7 @@ Some interesting things to note above is how the business logic of the applicati
 2. It is hard to test the business logic for the route in isolation
 3. It is hard to add new routes without modifying the sequence
 
-Let's decouple the business logic from the sequence through some refactoring by moving the hardcoded 'hello world' to it's own route handling library. Let's start by writing a unit test:
+Let's decouple the business logic from the sequence through some refactoring by moving the hardcoded "hello world" to it's own route handling library. Let's start by writing a unit test:
 
 ```
 // test/unit.js
@@ -145,30 +145,48 @@ Run the tests again:
   1 passing (7ms)
 ```
 
-Nice. Now we can guarantee our `route-handler` library returns the correct results as long as we call the `greet()` function. The power of unit testing is that we can test this in isolation, independent from the other moving parts of the application such as sequence. Now that we extracted the business logic into a separate library, let's register this route handler into our existing application.
+Nice. Now we can guarantee our `route-handler` library returns the correct results as long as we call the `greet()` function. The power of unit testing is that we can test this in isolation, independent from the other moving parts of the application such as sequence. Now that we extracted the business logic into a separate library, let's register this route handler into the existing application.
 
 ```
+// application.js
 ...
 const routeHandler = require('./route-handler');
 
-
-After the acceptance tests from earlier fails. Refactor application like so:
-
-```
 exports.createApp = () => {
   const app = new Application();
-  app.get('/', routeHandler); // missing
+  app.get('/', routeHandler.greet); // missing
   app.sequence((sequence, ctx) => { // missing
     const route = sequence.findRoute(ctx);
-    const result = sequence.invoke(route);
+    const result = sequence.invoke(route); // missing
     sequence.send(200, result);
   });
 };
 ```
 
-Important points to note:
+Notes:
 
-1. We watched the acceptance test fail before refactoring
-2. We modified just enough code to make the acceptance test pass again
-3. sequence provides many helpers to let us get at request information (ie. sequence.findRoute), call a controller method (ie. sequence.invoke), etc
-4. The results are identical to what we had in the initial acceptance test example, but we "safely" updated the code with our tests to ensure nothing broke on the way 
+1. We created a mapping between the `app` instance and the `routeHandler` via `app.get`
+2. We let the application know when to invoke the `greet` by getting some extra information from the context (ctx) and routing information (route)
+
+Run the tests again via `npm test` again to make sure we didn't break anything!
+
+```
+  application
+    ✓ returns "hello world" for GET requests to /
+  routeHandler.greet()
+    ✓ returns "hello world"
+
+
+  2 passing (15ms)
+```
+
+As you can see from the example, we could "safely" refactor our code (ie. extract out the hardcoded "hello world" into a separate library) by ensure the application behaves in the exact same way (thanks to the acceptance test we had in place to confirm this). The unit test we wrote ensured that particular library returned results in an expected way, indepedent of the application or sequence.
+
+Notes:
+
+1. Unit tests are good enough to ensure isolated code works standalone
+2. Acceptance tests help us ensure everything continues to work together (and to ensure we don't accidentally break/change existing functionality)
+
+# Integration testing
+
+WIP
