@@ -37,11 +37,11 @@ class HelloWorld {
     return `Hello ${name}`;
   }
 }
-```
 
 // persistence (model + repo)
 class Todo {
 }
+```
 Repository concept
 Service integration concept
 
