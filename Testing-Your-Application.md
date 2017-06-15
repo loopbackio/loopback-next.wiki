@@ -109,6 +109,4 @@ The more tests you have, the more confident you can be with your solution. We ty
 
 Now that you have solid foundation on the basics of software testing, feel free to dive into our comprehensive guide on testing production-grade LoopBack-next applications in [[Testing your application (Advanced)]].
 
----
-
 >Software testing is very broad and we show you just enough to keep things simple and easy to learn. We highly recommend you to look into other aspects of testing beyond what is shown here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
