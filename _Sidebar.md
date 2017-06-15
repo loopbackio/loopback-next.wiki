@@ -22,6 +22,7 @@ Getting started
 
 In-depth guide
 - [[Sequence (Advanced)]]
+- [[Testing Your Application (Advanced)]]
 
 References
 - [[FAQ]]
