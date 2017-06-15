@@ -4,7 +4,7 @@
 - Speed up development over the long run (the code writes itself!)
 - And much more, see [benefits of software testing](http://lmgtfy.com/?q=benefits+of+software+testing)
 
-We encourage writing tests from a few perspectives, mainly [black-box testing](https://en.wikipedia.org/wiki/Black-box_testing) (acceptance) and [white-box](https://en.wikipedia.org/wiki/White-box_testing) (integration and unit).
+We encourage writing tests from a few perspectives, mainly [black-box testing](https://en.wikipedia.org/wiki/Black-box_testing) (acceptance) and [white-box testing](https://en.wikipedia.org/wiki/White-box_testing) (integration and unit).
 
 >Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
 
