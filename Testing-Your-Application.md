@@ -39,7 +39,7 @@ const app = require('./application');
 const Client = require('@loopback/testlab').Client;
 const expect = require('@loopback/testlab').expect;
 
-describe('basic acceptance test', () => {
+describe('acceptance test', () => {
   let client;
   before(createClient);
 
@@ -81,7 +81,7 @@ exports.createApp = () => {
 When you run `npm test`, you should see:
 
 ```
-  basic acceptance test
+  acceptance test
     ✓ returns "hello world"
 
 
