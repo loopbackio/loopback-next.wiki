@@ -106,7 +106,6 @@ The unit tests ensure each individual piece of code in the system works correctl
 
 The more tests you have, the more confident you can be with your solution. We typically recommend "enough" to ensure the app works the way you expect. A good guideline to follow is the "[Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html)", where you have a lot of unit tests, less integration and even less acceptance (ie. %50 unit, %30 integration, 20% acceptance, etc). You decide the split that works for your situation.
 
+# How to write tests for a LoopBack.next Application
 
-
-
-
+See [[Testing your application (Advanced)]].
