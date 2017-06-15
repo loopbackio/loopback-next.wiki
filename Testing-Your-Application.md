@@ -32,12 +32,25 @@ And you're good to go.
 
 # Acceptance testing
 
-Let's create an acceptance test for a basic LoopBack application with a simple endpoint.
+Let's create a basic app to test.
 
 ```
-// index.ts
+// application.ts
 import {Application} from '@loopback/core';
+
+const app = new Application();
+app.sequence(sequence => sequence.sendResponse('hello world'));
+
+export app;
+```
+
+Let's test the app we just created.
+
+```
+// test/acceptance/index.ts
+import {app} from './application';
 import {Client, expect} from '@loopback/testlab';
+
 
 describe('basic acceptance test', () => {
   let app;
@@ -54,16 +67,7 @@ describe('basic acceptance test', () => {
   });
 
   function createApp() {
-    app = new Application();
-    // THIS
-    class MySequence extends Sequence {
-      run() {
-        this.sendResponse(200, 'hello world');
-      }
-    }
-    app.sequence(MySequence);
-    // OR THIS
-    app.sequence(sequence => sequence.sendResponse('hello world'));
+
   }
   function createClient() {
     client = new Client(app);
