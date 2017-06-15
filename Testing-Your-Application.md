@@ -43,7 +43,7 @@ describe('basic acceptance test', () => {
   let client;
   before(createClient);
 
-  it('returns "hello world", async () => {
+  it('returns "hello world"', async () => {
     const res = await client.get('/');
     expect(res.statusCode).to.equal({statusCode: 200, body: 'hello world'});
   });
@@ -57,11 +57,16 @@ describe('basic acceptance test', () => {
 A few things to note here:
 
 1. `@loopback/testlab` provides some utilities to help us with writing tests (`Client`, `expect`).
-2. We don't have a `./application` file to import yet.
+2. We don't have a `../application` file to import yet.
 
-Either way, let's try running it first to see what happens. In your console, run `npm test`.
+Either way, let's try running it first to see what happens. In your console, run `npm test` and you should see:
 
-Let's create a basic app that returns "hello world".
+```
+...
+Error: Cannot find module '../application'
+```
+
+Let's create this file at the project root:
 
 ```
 // application.ts
