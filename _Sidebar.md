@@ -12,7 +12,7 @@ Getting started
 - [[Using Components]]
 - [[Controllers]]
 - [[Routes]]
-- [[Schemas]]
+- [[Repository]]
 - [[Model]]
 - [[DataSources]]
 - [[Databases]]
