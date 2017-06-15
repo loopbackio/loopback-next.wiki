@@ -39,11 +39,11 @@ const app = require('./application');
 const Client = require('@loopback/testlab').Client;
 const expect = require('@loopback/testlab').expect;
 
-describe('acceptance test', () => {
+describe('application', () => {
   let client;
   before(createClient);
 
-  it('returns "hello world"', async () => {
+  it('returns "hello world" for GET requests to /', async () => {
     const res = await client.get('/');
     expect(res.statusCode).to.equal({statusCode: 200, body: 'hello world'});
   });
@@ -74,15 +74,15 @@ const Application = require('@loopback/core'); // npm install -S @loopback/core
 
 exports.createApp = () => {
   const app = new Application();
-  app.sequence(sequence => sequence.sendResponse('hello world')); // missing
-}
+  app.sequence(sequence => sequence.send(200, 'hello world')); // missing
+};
 ```
 
 When you run `npm test`, you should see:
 
 ```
-  acceptance test
-    ✓ returns "hello world"
+  application
+    ✓ returns "hello world" for GET requests to /
 
 
   1 passing (8ms)
@@ -91,3 +91,84 @@ When you run `npm test`, you should see:
 We created test, watched the test fail, created the minimal code (the application) to make the test pass, reran the tests to verify the application we created returns the expected outcome from the original test (without modifying the original acceptance criteria/test). These are the basic necessities of an acceptance test.
 
 The code for this example is available at [[examples/acceptance-testing]].
+
+# Unit testing
+
+Some interesting things to note above is how the business logic of the application is coupled to the sequence.
+
+1. The sequence has to send the same hardcoded "hello world" response for every request made to the application
+2. It is hard to test the business logic for the route in isolation
+3. It is hard to add new routes without modifying the sequence
+
+Let's decouple the business logic from the sequence through some refactoring by moving the hardcoded 'hello world' to it's own route handling library. Let's start by writing a unit test:
+
+```
+// test/unit.js
+const routeHandler = require('../route-handler');
+const expect = require('@loopback/testlab').expect;
+
+describe('routeHandler.greet()', () => {
+  it('returns "hello world"', () => {
+    expect(routeHandler.greet()).to.equal('hello world');
+  });
+});
+```
+
+Notes:
+
+1. There is no mention of application or sequence anywhere
+2. The code to test this new library is very minimal (just ensure the "hello world" is returned)
+
+Let's run this code and see what happens:
+
+```
+...
+Error: Cannot find module 'route-handler'
+```
+
+Great, we've seen the code fail. Let's fix this by implementing our `route-handler` library:
+
+// route-handler.js
+exports.greet = () => {
+  return 'hello world';
+};
+```
+
+Run the tests again:
+
+```
+...
+  routeHandler.greet()
+    ✓ returns "hello world"
+
+
+  1 passing (7ms)
+```
+
+Nice. Now we can guarantee our `route-handler` library returns the correct results as long as we call the `greet()` function. The power of unit testing is that we can test this in isolation, independent from the other moving parts of the application such as sequence. Now that we extracted the business logic into a separate library, let's register this route handler into our existing application.
+
+```
+...
+const routeHandler = require('./route-handler');
+
+
+After the acceptance tests from earlier fails. Refactor application like so:
+
+```
+exports.createApp = () => {
+  const app = new Application();
+  app.get('/', routeHandler); // missing
+  app.sequence((sequence, ctx) => { // missing
+    const route = sequence.findRoute(ctx);
+    const result = sequence.invoke(route);
+    sequence.send(200, result);
+  });
+};
+```
+
+Important points to note:
+
+1. We watched the acceptance test fail before refactoring
+2. We modified just enough code to make the acceptance test pass again
+3. sequence provides many helpers to let us get at request information (ie. sequence.findRoute), call a controller method (ie. sequence.invoke), etc
+4. The results are identical to what we had in the initial acceptance test example, but we "safely" updated the code with our tests to ensure nothing broke on the way 
