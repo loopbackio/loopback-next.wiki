@@ -30,7 +30,7 @@ class MySequence extends Sequence {
 
 ## Using a Sequence
 
-The contract of a `Sequence` is simple. You must produce a response. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements. For trivial use cases you can use the default `Sequence`, the implementation is below.
+The contract of a `Sequence` is simple. You must produce a response to a request. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements. For trivial use cases you can use the default `Sequence`, the implementation is below.
 
 ```ts
 class DefaultSequence extends Sequence {
