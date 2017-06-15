@@ -1,4 +1,10 @@
-Before we being, we encourage writing tests from a few perspectives, mainly [black-box testing](https://en.wikipedia.org/wiki/Black-box_testing) (acceptance) and [white-box](https://en.wikipedia.org/wiki/White-box_testing) (integration and unit).
+- Testing is important to ensure your apps work as expected (before deployment)
+- Prevent regressions for new features/bug fixes (code introductions and refactorings) (after deployment)
+- Help new and existing users understand different parts of the codebase (knowledge sharing)
+- Speed up development over the long run (the code writes itself!)
+- And much more, see [benefits of software testing](http://lmgtfy.com/?q=benefits+of+software+testing)
+
+We encourage writing tests from a few perspectives, mainly [black-box testing](https://en.wikipedia.org/wiki/Black-box_testing) (acceptance) and [white-box](https://en.wikipedia.org/wiki/White-box_testing) (integration and unit).
 
 >Software testing is much more broad than this and we show just enough to keep everything simple and easy to learn. We highly recommend you to look into other aspects of software testing beyond what we show you here. See https://en.wikipedia.org/wiki/Software_testing#Testing_types for some inspiration.
 
