@@ -89,7 +89,7 @@ When you run `npm test`, you should see:
   1 passing (8ms)
 ```
 
-We created test, watched the test fail, created the minimal code (the application) to make the test pass, reran the tests to verify the application we created returns the expected outcome from the original test (without modifying the original acceptance criteria/test). These are the basic necessities of an acceptance test.
+We created test, watched the test fail, created the minimal code (the application) to make the test pass, reran the tests to verify the application we created returns the expected outcome from the original test (without modifying the original acceptance criteria/test). The side effect of all this is we created a minimal application that meets our requirements (an app that responds with "hello world"), and a way to verify/ensure it keeps working this way in the future.
 
 The code for this example is available at [[examples/acceptance-testing]].
 
