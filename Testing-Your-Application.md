@@ -187,6 +187,8 @@ Notes:
 1. Unit tests are good enough to ensure isolated code works standalone
 2. Acceptance tests help us ensure everything continues to work together (and to ensure we don't accidentally break/change existing functionality)
 
+The code for this example is available at [[examples/unit-testing]].
+
 # Integration testing
 
 WIP
