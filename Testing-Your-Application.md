@@ -32,43 +32,34 @@ And you're good to go.
 
 # Acceptance testing
 
-Let's create a basic app to test.
+Let's create a basic app that returns 'hello world'.
 
 ```
 // application.ts
 import {Application} from '@loopback/core';
 
-const app = new Application();
-app.sequence(sequence => sequence.sendResponse('hello world'));
-
-export app;
+export function createApp(): Application {
+  const app = new Application();
+  app.sequence(sequence => sequence.sendResponse('hello world'));
+}
 ```
 
-Let's test the app we just created.
+Let's write an acceptance test that ensures the app returns 'hello world'.
 
 ```
 // test/acceptance/index.ts
 import {app} from './application';
 import {Client, expect} from '@loopback/testlab';
 
-
 describe('basic acceptance test', () => {
-  let app;
   let client;
-  before(createApp);
   before(createClient);
 
   it('returns "hello world", async () => {
     const res = await client.get('/');
-    expect(res).to.equal({
-      statusCode: 200,
-      body: 'hello world'
-    });
+    expect(res.statusCode).to.equal({statusCode: 200, body: 'hello world'});
   });
 
-  function createApp() {
-
-  }
   function createClient() {
     client = new Client(app);
   }
