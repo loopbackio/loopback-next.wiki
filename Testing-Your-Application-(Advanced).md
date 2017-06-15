@@ -2,6 +2,12 @@
 - Setting up the tests to recognize TypeScript
 - Your first LoopBack.next app test
 
+---
+
+- We use [TDD](https://en.wikipedia.org/wiki/Test-driven_development) and [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development).
+- We opinionate our practices and standards through @loopback/testlab (a library that make testing LBN apps easy)
+
+
 # Setting up the project and running a basic smoke test
 
 - Create a new project
