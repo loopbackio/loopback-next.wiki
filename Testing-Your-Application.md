@@ -32,22 +32,10 @@ And you're good to go.
 
 # Acceptance testing
 
-Let's create a basic app that returns "hello world".
+Let's write an acceptance test that ensures the application we're creating returns "hello world". Create the `test` directory and a file inside that looks like:
 
 ```
-// application.ts
-import {Application} from '@loopback/core';
-
-export function createApp(): Application {
-  const app = new Application();
-  app.sequence(sequence => sequence.sendResponse('hello world'));
-}
-```
-
-Let's write an acceptance test that ensures the app returns 'hello world'.
-
-```
-// test/acceptance/index.ts
+// test/acceptance.ts
 import {app} from './application';
 import {Client, expect} from '@loopback/testlab';
 
@@ -65,6 +53,26 @@ describe('basic acceptance test', () => {
   }
 });
 ```
+
+A few things to note here:
+
+1. `@loopback/testlab` provides some utilities to help us with writing tests (`Client`, `expect`).
+2. We don't have a `./application` file to import yet.
+
+Either way, let's try running it first to see what happens. In your console, run `npm test`.
+
+Let's create a basic app that returns "hello world".
+
+```
+// application.ts
+import {Application} from '@loopback/core';
+
+export function createApp(): Application {
+  const app = new Application();
+  app.sequence(sequence => sequence.sendResponse('hello world'));
+}
+```
+
 
 When you run `npm test`, you should see:
 
