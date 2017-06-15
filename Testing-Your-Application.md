@@ -31,3 +31,42 @@ Your package.json should look something like:
 And you're good to go.
 
 # Acceptance testing
+
+Let's create an acceptance test for a basic LoopBack application with a simple endpoint.
+
+```
+// index.ts
+import {Application} from '@loopback/core';
+import {Client, expect} from '@loopback/testlab';
+
+describe('basic acceptance test', () => {
+  let app;
+  let client;
+  before(createApp);
+  before(createClient);
+
+  it('returns "hello world", async () => {
+    const res = await client.get('/');
+    expect(res).to.equal({
+      statusCode: 200,
+      body: 'hello world'
+    });
+  });
+
+  function createApp() {
+    app = new Application();
+    // THIS
+    class MySequence extends Sequence {
+      run() {
+        this.sendResponse(200, 'hello world');
+      }
+    }
+    app.sequence(MySequence);
+    // OR THIS
+    app.sequence(sequence => sequence.sendResponse('hello world'));
+  }
+  function createClient() {
+    client = new Client(app);
+  }
+});
+```
