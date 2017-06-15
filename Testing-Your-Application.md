@@ -2,7 +2,7 @@
 
 ## Setup with `loopback-cli`
 
-If you are just getting started with LoopBack, we recommend using `loopback-cli`. It's ready to use and installs simply by `npm install -g loopback-cli`. You don't need to do any extra steps for setup, and can head straight to the next section (# Acceptance testing).
+If you are just getting started with LoopBack, we recommend using `loopback-cli`. It's ready to use and installs simply by `npm install -g loopback-cli`. You don't need to do any extra steps for setup, and can head straight to the [next section](https://github.com/strongloop/loopback-next/wiki/Testing-Your-Application#acceptance-testing).
 
 ## Setup without `loopback-cli`
 
