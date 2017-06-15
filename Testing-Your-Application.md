@@ -70,7 +70,7 @@ Let's create this file at the project root:
 
 ```
 // application.js
-const Application = require('@loopback/core'); // remember to npm install -S @loopback/core
+const Application = require('@loopback/core'); // npm install -S @loopback/core
 
 export function createApp() {
   const app = new Application();
