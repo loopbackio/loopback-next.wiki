@@ -49,7 +49,7 @@ describe('basic acceptance test', () => {
   });
 
   function createClient() {
-    client = new Client(app);
+    client = new Client(app); // missing
   }
 });
 ```
@@ -74,7 +74,7 @@ const Application = require('@loopback/core'); // npm install -S @loopback/core
 
 exports.createApp = () => {
   const app = new Application();
-  app.sequence(sequence => sequence.sendResponse('hello world'));
+  app.sequence(sequence => sequence.sendResponse('hello world')); // missing
 }
 ```
 
