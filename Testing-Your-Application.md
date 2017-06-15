@@ -70,14 +70,13 @@ Let's create this file at the project root:
 
 ```
 // application.js
-import {Application} from '@loopback/core';
+const Application = require('@loopback/core');
 
-export function createApp(): Application {
+export function createApp() {
   const app = new Application();
   app.sequence(sequence => sequence.sendResponse('hello world'));
 }
 ```
-
 
 When you run `npm test`, you should see:
 
