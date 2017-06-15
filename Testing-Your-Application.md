@@ -72,7 +72,7 @@ Let's create this file at the project root:
 // application.js
 const Application = require('@loopback/core'); // npm install -S @loopback/core
 
-exports.createApp = function createApp() {
+exports.createApp = () => {
   const app = new Application();
   app.sequence(sequence => sequence.sendResponse('hello world'));
 }
