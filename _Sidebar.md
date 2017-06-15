@@ -3,24 +3,23 @@
 - [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
 - [[Take the tutorial]]
 
-Getting started
+**Basic Concepts**
 - [[Overview]]
 - [[Installation]]
-- [[Hello World]]
+- [[Hello world]]
+- [[Context]]
 - [[Sequence]]
-- [[Decorators]]
-- [[Using Components]]
-- [[Controllers]]
 - [[Routes]]
-- [[Repository]]
-- [[Model]]
-- [[DataSources]]
-- [[Databases]]
-- [[Calling other APIs and Web Services]]
-- [[Writing Components]]
-- [[Testing Your Application]]
+- [[Controllers]]
 
-In-depth guide
+**Guides**
+- [[Using Components]]
+- [[Writing Components]]
+- [[Services]]
+- [[Persisting Data with Repositories]]
+- [[Testing]]
+- [[Calling other APIs and Web Services]]
+- [[Testing Your Application]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
 
