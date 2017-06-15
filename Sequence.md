@@ -1,4 +1,4 @@
-A `Sequence` allows you to control exactly how your `Application` produces responses for requests by composing "actions" provided by `@loopback/core` and other `Component`s. The simplest possible example `Sequence` responds to every request with `hello world` using the `sendResponse` action.
+A `Sequence` controls how an `Application` produces responses for requests by composing "actions" provided by `@loopback/core` and other `Component`s. The simplest possible example `Sequence` responds to every request with `hello world` using the `sendResponse` action.
 
 ```ts
 class MySequence extends Sequence {
@@ -30,7 +30,8 @@ class MySequence extends Sequence {
 
 ## Using a Sequence
 
-The contract of a `Sequence` is simple. You must produce a response to a request. How you produce that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your applications requirements. For trivial use cases you can use the default `Sequence`, the implementation is below.
+The contract of a `Sequence` is simple: it must produce a response to a request. How it produces that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your
+ requirements. For trivial use cases you can use the default `Sequence`, shown below.
 
 ```ts
 class DefaultSequence extends Sequence {
@@ -49,7 +50,7 @@ class DefaultSequence extends Sequence {
 
 ## Custom Sequences
 
-By default, the `Application` provides a default sequence that can be used for simple use cases. Below is an example of how to use a custom `Sequence`.
+By default, the `Application` provides a default sequence for simple use cases. Below is an example of how to use a custom `Sequence`.
 
 ```js
 import {Application} from '@loopback/core';
