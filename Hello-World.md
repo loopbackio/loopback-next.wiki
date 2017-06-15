@@ -28,6 +28,7 @@ Getting started
      - sequences
        - customize the req/res lifecycle
 
+```
 // controller
 //@path('/hello')
 class HelloWorld {
@@ -36,6 +37,7 @@ class HelloWorld {
     return `Hello ${name}`;
   }
 }
+```
 
 // persistence (model + repo)
 class Todo {
