@@ -31,7 +31,9 @@ And you're good to go.
 
 # Acceptance testing
 
-Let's create an application that returns "hello world" when a request is made to GET /. Start by writing an acceptance test that ensures the application we're creating returns "hello world". Create the `test` directory and a file inside that looks like:
+Let's create an application that returns "hello world" when a request is made to GET /.
+
+Start by writing an acceptance test that ensures the application we're creating returns "hello world". Create the `test` directory and a file inside that looks like:
 
 ```
 // test/acceptance.js
