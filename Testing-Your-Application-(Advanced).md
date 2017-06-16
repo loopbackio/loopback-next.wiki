@@ -4,7 +4,7 @@
 
 - What is it? Basic explanation
 - Introduce TypeScript as it is needed here to get the benefits of DI via decorators
-- Build on from the last step of the hello world application
+- Build on top of the last step of the hello world application
 - Inject the routeHandler in the constructor
 - Introduce about test doubles (spies, stubs)
 - Swap the routeHandler with a stub (also mention stub is also a spy)
