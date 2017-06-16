@@ -1,4 +1,4 @@
-WIP
+> WORK IN PROGRESS
 
 # What are we building?
 
