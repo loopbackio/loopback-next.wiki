@@ -214,9 +214,31 @@ To show an example of this, say we want to organize our routes into a [[Controll
 Let's begin by refactoring the application to use a [[Controller]] together with the route handler. As usual, start by writing a test:
 
 ```
+
+// prod.comproot.json
+{
+  capitalize: '/path/to/capitalize.js#capitalize',
+  controller: {
+    GreetController: '/path/to/greet-controller.js',
+    InvitationController: '/path/to/invitation,
+  },
+  controllers: 'controllers.*'
+}
+// test.comproot.json
+{
+  capitalize: '/path/to/mock-capitalize.js'
+}
+
+(greetController) => {
+
+ctx.get('GreetController');
 // test/integration.js
-import {GreetController} from '../greet-controller';
-import {capitalize} from '../capitalize';
+describe('title', ['capitalize', 'controller', (formatter, {GreetController}) { // missing
+  it('returns "Hello BOB", () => {
+     const greetController = new GreetController(formatter);
+     expect(greetController.greet()).to.equal('hello BOB');
+  });
+});
 
 describe('GreetController.greet()', () => {
   it('returns "Hello BOB", () => {
@@ -225,6 +247,18 @@ describe('GreetController.greet()', () => {
   });
 });
 ```
+
+export default class Test {
+  const capitalize = this.capitalize;
+
+  constructor(capitalize) {
+    this.capitalize = capitalize;
+  }
+
+  run() {
+    this.capitalize();
+  }
+}
 
 Notes:
 
