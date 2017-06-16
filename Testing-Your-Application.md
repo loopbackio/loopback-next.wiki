@@ -306,9 +306,10 @@ Run tests to make sure everything works as expected:
 
 Takeaways:
 
+1. We write the test first!
 1. Add integration tests to ensure compatibility between multiple units in your application
-2. Integration tests do not guarantee your application still works as a whole (only the units under test), you still need acceptance tests!
-3. Easier to set up and get going than acceptance tests
+1. Integration tests do not guarantee your application still works as a whole (only the units under test), you still need acceptance tests!
+1. Easier to set up and get going than acceptance tests
 
 # Conclusion
 
