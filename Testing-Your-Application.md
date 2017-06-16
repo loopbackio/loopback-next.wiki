@@ -183,9 +183,9 @@ Run the tests again via `npm test` again to make sure we didn't break anything!
   2 passing (15ms)
 ```
 
-As you can see from the example, we could "safely" refactor our code (ie. extract out the hardcoded "hello world" into a separate library) by ensure the application behaves in the exact same way (thanks to the acceptance test we had in place to confirm this). The unit test we wrote ensured that particular library returned results in an expected way, indepedent of the application or sequence.
+As you can see from the example, we could "safely" refactor our code (ie. extract out the hardcoded "hello world" into a separate library) by ensure the application behaves in the exact same way (thanks to the acceptance test we had in place to confirm this). The unit test we wrote ensured the `route-handler` library returned results in an expected way, indepedent of the application or sequence.
 
-Notes:
+Takeaways:
 
 1. Unit tests are good enough to ensure isolated code works standalone
 1. Acceptance tests help us ensure everything continues to work together (and to ensure we don't accidentally break/change existing functionality)
