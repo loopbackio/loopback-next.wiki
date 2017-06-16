@@ -127,7 +127,7 @@ Notes:
 
 1. We write the test first!
 1. There is no mention of application or sequence anywhere
-1. The code to test this new library is very minimal (just ensure the "hello world" is returned)
+1. The code to test this new library is very minimal (just ensure "hello world" is returned)
 
 Let's run this code and see what happens:
 
