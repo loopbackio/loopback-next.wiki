@@ -95,7 +95,7 @@ The side effect of all writing the test first is we created a minimal applicatio
 
 Takeaways:
 
-- We created test first!
+- We created test first and watched it fail!
 - Watched the test fail (to prevent false positives)
 - Created the minimal code (the application) to make the test pass
 - Reran the tests to verify the application returns the expected outcome
@@ -125,18 +125,18 @@ describe('routeHandler.greet()', () => {
 });
 ```
 
-Notes:
-
-1. We write the test first!
-1. There is no mention of application or sequence anywhere
-1. The code to test this new library is very minimal (just ensure "hello world" is returned)
-
 Let's run this code and see what happens:
 
 ```
 ...
 Error: Cannot find module 'route-handler'
 ```
+
+Notes:
+
+1. We write the test first and watched it fail!
+1. There is no mention of application or sequence anywhere
+1. The code to test this new library is very minimal (just ensure "hello world" is returned)
 
 Great, we've seen the code fail. Let's fix this by implementing our `route-handler` library:
 
@@ -306,7 +306,7 @@ Run tests to make sure everything works as expected:
 
 Takeaways:
 
-1. We write the test first!
+1. We write the test first and watch it fail!
 1. Add integration tests to ensure compatibility between multiple units in your application
 1. Integration tests do not guarantee your application still works as a whole (only the units under test), you still need acceptance tests!
 1. Easier to set up and get going than acceptance tests
