@@ -202,30 +202,112 @@ The code for this example is available at [[examples/unit-testing]].
 
 # Integration testing - WIP
 
-While acceptance tests and unit tests get us most of the way there, sometimes we only want to test a few units together in isolation. This is due to the fact that setting up all the requirements for acceptance testing is cumbersome and needs more attention to detail. If we only care how a few modules interact with each other, we can tone down the testing to integration testing.
+While acceptance tests and unit tests get us most of the way there, sometimes we only want to test a few units together in isolation. As long as those units together, we can be fairly sure the entire application will continue to work as expected.
 
-Let's start by refactoring the application by organizing our routes into a [[Controller]]. As usual, let's begin by writing a test:
+To show an example of this, say we want to organize our routes into a [[Controller]]. In this case, we only care about how a few units working together (ie. a controller that works together with the route handler above to return "hello world"). As long as the controller method being called returns the expected values and the sequence calls the correct method, we can be fairly sure the entire app will still work as expected (the acceptance tests will ensure this).
 
-```
-
-```
-
-Let's fix the failing test by creating the missing controller that uses a `route-handler`:
+Let's begin by refactoring the application to use a [[Controller]] together with the route handler. As usual, start by writing a test:
 
 ```
-class GreetController {
-  constructor(routeHandler) {
-    this.routeHandler = routeHandler;
-  }
+// test/integration.js
+const GreetController = require('../greet-controller');
 
-  greet() {
-    return this.routeHandler.greet();
-  }
-}
+describe('GreetController.greet()', () => {
+  it('returns "Hello world", () => {
+     const greetController = new GreetController();
+     expect(greetController.greet()).to.equal('hello world');
+  });
+});
 ```
 
 Notes:
 
-1. We create a controller that uses "routeHandler" without actually importing (ie. requiring) `route-handler.js`
-2. The controller uses the route handler assuming it will be available at run time
+1. We only import the unit(s) (in this case only the `GreetController` and not the `routeHandler`) that are needed to make the test pass
 
+Run the tests:
+
+```
+...
+Error: Cannot find module 'greet-controller'
+```
+
+As expected. Let's fix the failing test by creating the missing controller that uses the `route-handler`:
+
+```
+// controller.js
+//const get = require('@loopback/context').get; // <- proposal
+const routeHandler = require('../route-handler');
+
+class GreetController {
+  //constructor() { // <- proposal
+  //  get('/', this.greet);
+  //}
+
+  @get('/') // missing -- need js equivalent, possibly proposal(s) above
+  greet() {
+
+    return routeHandler.greet();
+  }
+}
+```
+
+Fairly straightfoward. Run the tests again:
+
+```
+  application
+    ✓ returns "hello world" for GET requests to /
+  routeHandler.greet()
+    ✓ returns "hello world"
+  GreetController.greet()
+    ✓ returns "hello world"
+
+
+  3 passing (24ms)
+```
+
+Notes:
+
+1. @get is a "decorator", we'll get into more details into the later sections, for now, just think of it as an easy way to provide routing metadata to any method you want to add to a class
+1. We assume all the other units do their work properly to get to our result
+1. The test is an integration test because `GreetController.greet` called `routeHandler.greet` underneath the hood to get the "hello world" string (hence testing both units "working together")
+
+The important point to note here is that we are testing **two** units together (ie. without any reference or dependency on the application or sequence). This allows us to make specific parts of our system more robust by picking a few units and providing additional tests to address our concerns.
+
+That said, just because the two units above work together, it doesn't mean the application still works as a whole. You still need the acceptance test to make sure regressions weren't introduced as part of our refactoring. Let's use the controller instead of the routing handler in the existing application:
+
+```
+// application.js
+...
+const GreetController = require('./greet-controller');
+
+exports.createApp = () => {
+  const app = new Application();
+  app.controller(GreetController);
+};
+```
+
+Notice how the code is much simpler. By providing a [[Controller]] directly, LoopBack can figure out how to respond to requests based on the routing metadata you provided via `@get` in the Controller implementation (ie. `@get('/'` for HTTP GET / requests, call the corresponding controller method).
+
+Run tests to make sure everything works as expected:
+
+```
+  application
+    ✓ returns "hello world" for GET requests to /
+  routeHandler.greet()
+    ✓ returns "hello world"
+  GreetController.greet()
+    ✓ returns "hello world"
+
+
+  3 passing (20ms)
+```
+
+Takeaways:
+
+1. Add integration tests to ensure compatibility between multiple units in your application
+2. Integration tests do not guarantee your application still works as a whole (only the units under test), you still need acceptance tests!
+3. Easier to set up and get going than acceptance tests
+
+# Conclusion
+
+That's all there is to it. You've now completed the basics of testing your LoopBack-next application! For more in-depth guides and recommendations for testing your LoopBack-next applications, see [[Testing Your Application (Advanced)]].
