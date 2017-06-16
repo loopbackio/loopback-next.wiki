@@ -1,3 +1,15 @@
+> WORK IN PROGRESS
+
+# Dependency injection
+
+- Build on from the last step of the hello world application
+- Inject the routeHandler in the constructor
+- Introduce about test doubles (spies, stubs)
+- Swap the routeHandler with a stub (also mention stub is also a spy)
+- Go into mocking, swap the routeHandler with mockHandler
+
+---
+
 - Testing is important to ensure your apps work as expected (before deployment)
 - Prevent regressions for new features/bug fixes (code introductions and refactorings) (after deployment)
 - Help new and existing users understand different parts of the codebase (knowledge sharing)
