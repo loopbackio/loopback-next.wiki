@@ -17,7 +17,6 @@
 - [[Writing Components]]
 - [[Services]]
 - [[Persisting Data with Repositories]]
-- [[Testing]]
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
 
