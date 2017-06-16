@@ -12,13 +12,15 @@
 - [[Routes]]
 - [[Controllers]]
 
-**Guides**
+**Beginner Guides**
 - [[Using Components]]
 - [[Writing Components]]
 - [[Services]]
 - [[Persisting Data with Repositories]]
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
+
+**Advanced Guides**
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
 
