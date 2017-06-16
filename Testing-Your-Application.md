@@ -323,4 +323,4 @@ That's all there is to it. We can summarize the entire process to:
 1. Run the acceptance test to ensure everything continues to work together as a whole
 1. Rinse and repeat all the above
 
-You've now completed the basics of testing your LoopBack-next application! For more in-depth guides and recommendations for testing your LoopBack-next applications, see [[Testing Your Application (Advanced)]].
+The combination of all the testing above will ensure your application is robust and production ready! You've now completed the basics of testing your LoopBack-next application. For more in-depth guides, recommendations, and advanced testing topics, see [[Testing Your Application (Advanced)]].
