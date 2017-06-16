@@ -200,6 +200,26 @@ Takeaways:
 
 The code for this example is available at [[examples/unit-testing]].
 
-# Integration testing
+# Integration testing - WIP
 
-WIP
+While acceptance tests and unit tests get us most of the way there, sometimes we only want to test a few units together in isolation. This is due to the fact that setting up all the requirements for acceptance testing is cumbersome and needs more attention to detail. If we only care how a few modules interact with each other, we can tone down the testing to integration testing.
+
+Let's start by refactoring the application by organizing our routes into a [[Controller]]. Start by creating a controller that uses a `route-handler`:
+
+```
+class GreetController {
+  constructor(routeHandler) {
+    this.routeHandler = routeHandler;
+  }
+
+  greet() {
+    return this.routeHandler.greet();
+  }
+}
+```
+
+Notes:
+
+1. We create a controller that uses "routeHandler" without actually importing (ie. requiring) `route-handler.js`
+2. The controller uses the route handler assuming it will be available at run time
+
