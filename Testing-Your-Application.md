@@ -204,7 +204,13 @@ The code for this example is available at [[examples/unit-testing]].
 
 While acceptance tests and unit tests get us most of the way there, sometimes we only want to test a few units together in isolation. This is due to the fact that setting up all the requirements for acceptance testing is cumbersome and needs more attention to detail. If we only care how a few modules interact with each other, we can tone down the testing to integration testing.
 
-Let's start by refactoring the application by organizing our routes into a [[Controller]]. Start by creating a controller that uses a `route-handler`:
+Let's start by refactoring the application by organizing our routes into a [[Controller]]. As usual, let's begin by writing a test:
+
+```
+
+```
+
+Let's fix the failing test by creating the missing controller that uses a `route-handler`:
 
 ```
 class GreetController {
