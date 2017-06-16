@@ -310,4 +310,20 @@ Takeaways:
 
 # Conclusion
 
-That's all there is to it. You've now completed the basics of testing your LoopBack-next application! For more in-depth guides and recommendations for testing your LoopBack-next applications, see [[Testing Your Application (Advanced)]].
+That's all there is to it. We can summarize the entire process as:
+
+The entire process consists of:
+
+1. Write a failing acceptance test
+2. Write just enough code to make it pass
+1. Write a failing unit test(s)
+1. Write just enough code to make the failing unit test pass
+1. Run the unit test
+1. Rinse and repeat writing unit tests until satisfied
+1. Write write some integration tests to ensure capatibility between units
+1. Write just enough code to it pass
+1. Rinse and repeat writing integration tests until satisfied
+1. Run the acceptance test to ensure everything works together as a whole
+1. Rinse and repeat all the above
+
+You've now completed the basics of testing your LoopBack-next application! For more in-depth guides and recommendations for testing your LoopBack-next applications, see [[Testing Your Application (Advanced)]].
