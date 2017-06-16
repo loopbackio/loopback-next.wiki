@@ -89,7 +89,7 @@ When you run `npm test`, you should see:
   1 passing (8ms)
 ```
 
-The side effect of all writing the test first is is we created a minimal application that meets our requirements (an app that responds with "hello world") as part of making the test pass. This gives us a way to verify what the application does now and ensure it keeps working this way in the future.
+The side effect of all writing the test first is we created a minimal application that meets our requirements (an app that responds with "hello world") as part of making the test pass. This gives us a way to verify what the application does now and ensure it keeps working this way in the future.
 
 Takeaways:
 
