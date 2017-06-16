@@ -37,9 +37,8 @@ Start by writing an acceptance test that ensures the application we're creating 
 
 ```
 // test/acceptance.js
-const app = require('./application');
-const Client = require('@loopback/testlab').Client;
-const expect = require('@loopback/testlab').expect;
+import {app} from './application';
+import {Client, expect} from '@loopback/testlab');
 
 describe('application', () => {
   let client;
@@ -116,12 +115,13 @@ Let's decouple the business logic from the sequence through some refactoring by 
 
 ```
 // test/unit.js
-const routeHandler = require('../route-handler');
-const expect = require('@loopback/testlab').expect;
+import {routeHandler} from '../route-handler';
+import {expect} from '@loopback/testlab';
 
 describe('routeHandler.greet()', () => {
-  it('returns "hello world"', () => {
-    expect(routeHandler.greet()).to.equal('hello world');
+  it('returns "hello bob"', () => {
+    const result = routeHandler.greet('bob');
+    expect(result).to.equal('hello bob');
   });
 });
 ```
@@ -142,8 +142,8 @@ Great, we've seen the code fail. Let's fix this by implementing our `route-handl
 
 ```
 // route-handler.js
-exports.greet = () => {
-  return 'hello world';
+exports.greet = (params) => {
+  return `hello ${params.name}`;
 };
 ```
 
@@ -151,8 +151,8 @@ Run the tests again:
 
 ```
 ...
-  routeHandler.greet()
-    ✓ returns "hello world"
+  routeHandler.greet(name)
+    ✓ returns "hello bob"
 
 
   1 passing (7ms)
@@ -162,15 +162,16 @@ Nice. Now we can guarantee our `route-handler` library returns the correct resul
 
 ```
 // application.js
+import {routeHandler} from './route-handler';
 ...
-const routeHandler = require('./route-handler');
 
 exports.createApp = () => {
   const app = new Application();
-  app.get('/', routeHandler.greet); // missing
-  app.sequence((sequence, ctx) => { // missing
-    const route = sequence.findRoute(ctx);
-    const result = sequence.invoke(route); // missing
+  app.get('/greet', {params: {name: {source: 'query'}}}, routeHandler.greet); // missing
+  app.sequence((sequence, ctx, req) => { // missing
+    const {handler, spec, pathParams} = sequence.findRoute(request); // missing
+    const params = sequence.parseParams(spec, request, pathParams); // was parseArgs, change to parseParams
+    const result = sequence.invoke(handler, params); // missing
     sequence.send(200, result);
   });
 };
@@ -214,12 +215,13 @@ Let's begin by refactoring the application to use a [[Controller]] together with
 
 ```
 // test/integration.js
-const GreetController = require('../greet-controller');
+import {GreetController} from '../greet-controller';
+import {capitalize} from '../capitalize';
 
 describe('GreetController.greet()', () => {
-  it('returns "Hello world", () => {
-     const greetController = new GreetController();
-     expect(greetController.greet()).to.equal('hello world');
+  it('returns "Hello BOB", () => {
+     const greetController = new GreetController(capitalize);
+     expect(greetController.greet()).to.equal('hello BOB');
   });
 });
 ```
@@ -238,22 +240,24 @@ Error: Cannot find module 'greet-controller'
 As expected. Let's fix the failing test by creating the missing controller that uses the `route-handler`:
 
 ```
+// capitalize.js
+module.exports = str => str.toUppercase();
+
 // controller.js
-//const get = require('@loopback/context').get; // <- proposal
-const routeHandler = require('../route-handler');
-
 class GreetController {
-  //constructor() { // <- proposal
-  //  get('/', this.greet);
-  //}
+  constructor(capitalize) {
+    this.capitalize = capitalize;
+  }
 
-  @get('/') // missing -- need js equivalent, possibly proposal(s) above
-  greet() {
-
-    return routeHandler.greet();
+  @get('/greet', {params: {name: {source: 'query'}}}) // missing
+  greet(params) {
+    return capitalize(params.name);
   }
 }
 ```
+
+a - route handlerisolation unit
+b - greet isolation unit
 
 Fairly straightfoward. Run the tests again:
 
