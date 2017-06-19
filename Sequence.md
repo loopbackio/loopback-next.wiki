@@ -57,11 +57,11 @@ class DefaultSequence extends Sequence {
   async run(request, response) {
     try {
       const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
-      const args = this.parseArgs(spec, request, pathParams);
-      const result = await this.invoke(controllerName, methodName, args);
-      await this.sendResponse(result);
+      const params = this.parseParams(spec, request, pathParams);
+      const result = await this.invoke(controllerName, methodName, params);
+      await this.send(result);
     } catch(err) {
-      await this.sendError(err);
+      await this.reject(err);
     }
   }
 }
