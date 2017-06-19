@@ -25,6 +25,7 @@
 - [[Testing Your Application (Advanced)]]
 
 References
+- [[Glossary]]
 - [[FAQ]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
