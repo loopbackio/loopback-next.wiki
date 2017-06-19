@@ -28,4 +28,6 @@ Not sure if we should go into this yet
 
 - Binding allows us to do fancy things like DI via the provided metadata
 
+---
+
 [Prev](https://github.com/strongloop/loopback-next/wiki/Hello-World) | [Next](https://github.com/strongloop/loopback-next/wiki/Sequences)
