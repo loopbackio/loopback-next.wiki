@@ -45,7 +45,7 @@ class MySequence extends Sequence {
     const route = this.findRoute();
     // parseParams() uses the route element and produces the params element
     const params = this.parseParams(route);
-    // invoke() uses both the route and params elements to produces the result (OperationRetVal) element
+    // invoke() uses both the route and params elements to produce the result (OperationRetVal) element
     const result = await this.invoke(route, params);
     // send() uses the result element
     await this.send(result);
