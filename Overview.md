@@ -16,7 +16,7 @@ LoopBack.next is a platform consisting of a Node.js framework, related tooling a
 
  - Use LoopBack as a starting point for your own framework or platform
  - Build libraries of reusable components in a standardized way
- - Training and support available from IBM
+ - Integrate your platform with databases, web services, and other platforms using LoopBack's connectors
 
 ## Note about JavaScript
 
