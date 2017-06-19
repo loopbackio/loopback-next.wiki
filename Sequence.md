@@ -1,4 +1,4 @@
-A `Sequence` controls how an `Application` produces responses for requests by composing "actions". Below is an example `Sequence` that responds to every HTTP request with `hello $name` (where `$name` is the value of the name query string parameter).
+A `Sequence` controls how an `Application` produces responses for requests by composing "actions". 
 
 ```js
 app.sequence((sequence) => {
@@ -7,6 +7,8 @@ app.sequence((sequence) => {
   sequence.send(`hello ${params.name}`);
 });
 ```
+
+This is an example `Sequence` that responds to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
 
 You can also write it as a class.
 
