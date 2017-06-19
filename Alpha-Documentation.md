@@ -11,6 +11,17 @@ We are documenting the project this way because we need a concrete specification
 The exception is the in-source API documentation, which should always reflect the code no matter if it matches the other documentation.
 
 
+### JavaScript Flavour
+
+Like other modern JavaScript frameworks (eg. `Angular 2` and `React`) LoopBack.next has an opinion about what flavour of JavaScript you should be using in your application. Here is the basic recipe.
+
+The starting point of this flavour of JavaSript is `es6`. It includes a couple non standard add-ons:
+
+ - decorators
+ - `async` / `await`
+ - es2015-modules
+
+**All documentation should be written in this flavor of JavaScript.**
 
 
 
