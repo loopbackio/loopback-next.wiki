@@ -3,7 +3,7 @@ A `Sequence` controls how an `Application` produces responses for requests by co
 ```js
 app.sequence((sequence) => {
   const spec = {params: {name: 'string', source: 'query'}};
-  const params = sequence.parseArgs(spec);
+  const params = sequence.parseParams(spec);
   sequence.send(`hello ${params.name}`);
 });
 ```
@@ -16,7 +16,7 @@ This is an example `Sequence` that responds to every HTTP request with `hello $n
 class MySequence extends Sequence {
   run() {
     const spec = {params: {name: 'string', source: 'query'}};
-    const params = this.parseArgs(spec);
+    const params = this.parseParams(spec);
     this.send(`hello ${params.name}`);
   }
 }
@@ -54,11 +54,11 @@ The contract of a `Sequence` is simple: it must produce a response to a request.
 
 ```js
 class DefaultSequence extends Sequence {
-  async run(request, response) {
+  async run() {
     try {
-      const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
-      const params = this.parseParams(spec, request, pathParams);
-      const result = await this.invoke(controllerName, methodName, params);
+      const route = this.findRoute();
+      const params = this.parseParams(route);
+      const result = await this.invoke(route, params);
       await this.send(result);
     } catch(err) {
       await this.reject(err);
