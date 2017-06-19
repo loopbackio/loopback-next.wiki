@@ -1,6 +1,6 @@
 # Try it Out (WIP)
 
-The playground allows you to try out LoopBack.next without installing anything. If you want to try it out locally follow the instructions on the [[Installation]] guide.
+The [playground]() (missing) allows you to try out LoopBack.next without installing anything. If you want to try it out locally follow the instructions on the [[Installation]] guide.
 
 Below is the most basic LoopBack.next application.
 
