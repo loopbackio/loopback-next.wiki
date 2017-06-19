@@ -35,9 +35,9 @@ In the example above, `spec` conforms to the `APISpecification` interface. When 
 
 ## Sequence Actions
 
-Sequence Actions are JavaScript functions that operate on a standard set of objects that conform to LoopBack's Action Interfaces. This means you can compose simple Sequence Actions into complex `Sequence`s. Below is an example that uses several built in Sequence Actions:
+Sequence Actions are JavaScript functions that only accept or return values in the list above (Action Interfaces). Conforming to the Action Interface standard allows you to easily compose Sequence Actions into complex `Sequences`. Below is an example that uses several built in Sequence Actions:
 
-```ts
+```
 class MySequence extends Sequence {
   async run() {
     const route = this.findRoute();
