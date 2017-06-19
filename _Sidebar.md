@@ -25,14 +25,14 @@ Advanced Guides
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
 
-References
+### Community
+- [[Contributing]]
+
+### References
 - [[Glossary]]
 - [[FAQ]]
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
-
-### Community
-- [[Contributing]]
 
 ---
 
