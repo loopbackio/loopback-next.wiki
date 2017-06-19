@@ -1,9 +1,15 @@
 A `Sequence` controls how an `Application` produces responses for requests by composing "actions". Below is an example `Sequence` that responds to every HTTP request with `hello world`.
 
-```ts
-// define a sequence using a function
-app.sequence(sequence => sequence.send('hello world'));
+```js
+app.sequence((sequence) => {
+  const {spec, pathParams} = sequence.findRoute();
+  const params = sequence.parseArgs(spec, pathParams);
+  sequence.send(`hello ${params.name}`);
+});
+```
+You can also write it as a class.
 
+```ts
 // define a sequence by extending the base class
 class MySequence extends Sequence {
   run() {
