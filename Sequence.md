@@ -22,6 +22,17 @@ class MySequence extends Sequence {
 }
 ``` 
 
+## Sequence Variables
+
+In the example above, `spec` is an example of a **Sequence Variable**. Sequence Variables are a standard set of types you can use to build `Sequences`.
+
+ - `Route` - `controllerName`, `mehotdName`, `spec`, `pathParam`
+ - `Request`
+ - `Response`
+ - `OperationRetVal`
+ - `Params` (args)
+ - `APISepcification` (spec) 
+
 ## Sequence Actions
 
 Sequence Actions are JavaScript functions that operate on a standard set of objects called Sequence Variables, allowing you to compose them together into `Sequence`s. Below is an example that uses several built in Sequence Actions:
@@ -30,6 +41,8 @@ Sequence Actions are JavaScript functions that operate on a standard set of obje
  - `parseArgs()`
  - `invoke()`
  - `sendResponse()`
+
+Sequence Actions must accept or return one or more of these value types. This ensures that Sequence Actions can easily compose into complex `Sequences`.
 
 ```ts
 class MySequence extends Sequence {
@@ -41,17 +54,6 @@ class MySequence extends Sequence {
   }
 }
 ```
-
-## Sequence Variables
-
-Sequence Actions must accept or return one or more of these value types. This ensures that Sequence Actions can easily compose into complex `Sequences`.
-
- - `Route` - `controllerName`, `mehotdName`, `spec`, `pathParam`
- - `Request`
- - `Response`
- - `OperationRetVal`
- - `Params` (args)
- - `APISepcification` (spec) 
 
 ## Using a Sequence
 
