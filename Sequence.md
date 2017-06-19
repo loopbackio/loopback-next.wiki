@@ -22,7 +22,7 @@ class MySequence extends Sequence {
 }
 ``` 
 
-## Action Interfaces
+## Action Interfaces >> Elements
 
 In the example above, `spec` conforms to the `APISpecification` interface. When building sequences, you should only be using values that conform to the Action Interfaces defined by LoopBack:
 
