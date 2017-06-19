@@ -3,7 +3,7 @@
 - [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
 - [[Take the tutorial]]
 
-**Basic Concepts**
+Basic Concepts
 - [[Installation]]
 - [[Hello world]]
 - [[Context]]
@@ -11,7 +11,7 @@
 - [[Routes]]
 - [[Controllers]]
 
-**Beginner Guides**
+Beginner Guides
 - [[Using Components]]
 - [[Writing Components]]
 - [[Services]]
