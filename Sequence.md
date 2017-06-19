@@ -39,31 +39,6 @@ class DefaultSequence extends Sequence {
 }
 ```
 
-Most use cases can be accomplished with the default `Sequence` or by slightly customizing it:
-
-```js
-class MySequence extends Sequence {
-  log(msg) {
-    console.log(msg);
-  }
-  async run() {
-    this.log('before request');
-    await this.super.run();
-    this.log('after request');
-  }
-}
-```
-
-In order for LoopBack to use your custom sequence, you must register it when constructing your `Application`:
-
-```js
-import {Application} from '@loopback/core';
-
-const app = new Application({
-  sequence: MySequence
-});
-```
-
 ## Elements
 
 In the example above, `spec` is an `Element`. When building sequences, you should only be using LoopBack `Elements`:
@@ -93,6 +68,33 @@ class MySequence extends Sequence {
     await this.send(result);
   }
 }
+```
+
+## Custom Sequences
+
+Most use cases can be accomplished with the default `Sequence` or by slightly customizing it:
+
+```js
+class MySequence extends Sequence {
+  log(msg) {
+    console.log(msg);
+  }
+  async run() {
+    this.log('before request');
+    await this.super.run();
+    this.log('after request');
+  }
+}
+```
+
+In order for LoopBack to use your custom sequence, you must register it when constructing your `Application`:
+
+```js
+import {Application} from '@loopback/core';
+
+const app = new Application({
+  sequence: MySequence
+});
 ```
 
 
