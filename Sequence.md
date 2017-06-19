@@ -12,7 +12,7 @@ This is an example `Sequence` that responds to every HTTP request with `hello $n
 
 `Sequences` can also be implemented as classes that extend the default `Sequence` class.
 
-```ts
+```js
 class MySequence extends Sequence {
   run() {
     const spec = {params: {name: 'string', source: 'query'}};
@@ -37,7 +37,7 @@ In the example above, `spec` conforms to the `APISpecification` interface. When 
 
 Sequence Actions are JavaScript functions that only accept or return values in the list above (Action Interfaces). Conforming to the Action Interface standard allows you to easily compose Sequence Actions into complex `Sequences`. Below is an example that uses several built-in Sequence Actions:
 
-```
+```js
 class MySequence extends Sequence {
   async run() {
     const route = this.findRoute();
@@ -52,7 +52,7 @@ class MySequence extends Sequence {
 
 The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The default `Sequence` looks like this:
 
-```
+```js
 class DefaultSequence extends Sequence {
   async run(request, response) {
     try {
@@ -69,7 +69,7 @@ class DefaultSequence extends Sequence {
 
 Most use cases can be accomplished with the default `Sequence` or by slightly customizing it.
 
-```
+```js
 class MySequence extends Sequence {
   log(msg) {
     console.log(msg);
@@ -96,7 +96,7 @@ const app = new Application({
 
 This example shows a basic `Sequence` implementation:
 
-```ts
+```js
 class MySequence extends Sequence {
   async run(request, response) {
     console.time('request time');
