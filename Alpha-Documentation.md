@@ -15,7 +15,7 @@ The exception is the in-source API documentation, which should always reflect th
 
 Like other modern JavaScript frameworks (eg. [`Angular 2`](https://angular.io/) and [`React`](https://facebook.github.io/react/)) LoopBack.next has an opinion about what flavour of JavaScript you should be using in your application. Here is the basic recipe.
 
-The starting point of this flavour of JavaSript is `es6`. It includes a couple non standard add-ons:
+The starting point of this flavour of JavaSript is [`es6`](http://www.ecma-international.org/ecma-262/6.0/). It includes a couple non standard add-ons:
 
  - decorators
  - `async` / `await`
