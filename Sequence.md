@@ -41,9 +41,13 @@ Actions are JavaScript functions that only accept or return `Elements`. Since th
 ```js
 class MySequence extends Sequence {
   async run() {
+    // findRoute() produces an element
     const route = this.findRoute();
+    // parseParams() uses the route element and produces the params element
     const params = this.parseParams(route);
+    // invoke() uses both the route and params elements and produces the result (OperationRetVal) element
     const result = await this.invoke(route, params);
+    // send() uses the result element
     await this.send(result);
   }
 }
