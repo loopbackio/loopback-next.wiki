@@ -33,8 +33,6 @@ See [#6](https://github.com/strongloop/loopback-next/issues/6) and most notably 
 
 # Does JavaScript still work?
 
-## Note about JavaScript
-
 LoopBack.next itself is written in [TypeScript](https://www.typescriptlang.org) (that compiles to JavaScript), but it supports applications written in both TypeScript and JavaScript. The documentation assumes you have a basic understanding of the JavaScript language; and when it says "JavaScript" it is understood to mean ES6.
 
 Some of the examples use EcmaScript version 6 (ES6) syntax. We encourage you to get familiar with ES6 constructs such as arrow functions, classes, template literals, let, and const statements. 
