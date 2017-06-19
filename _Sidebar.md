@@ -31,8 +31,9 @@ References
 - [[Tutorials and Examples]]
 - [[Upcoming releases]]
 
-Contributing
+### Community
 - [[Contributing]]
 
-Todo
+---
+
 - [[Todo]]
