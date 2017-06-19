@@ -1,4 +1,4 @@
-A `Sequence` controls how an `Application` produces responses for requests by composing "actions". 
+A `Sequence` controls how an `Application` produces responses for requests by composing Actions and Elements. 
 
 ```js
 app.sequence((sequence) => {
@@ -22,9 +22,9 @@ class MySequence extends Sequence {
 }
 ``` 
 
-## Action Interfaces >> Elements
+## Elements
 
-In the example above, `spec` conforms to the `APISpecification` interface. When building sequences, you should only be using values that conform to the Action Interfaces defined by LoopBack:
+In the example above, `spec` is an `Element`. When building sequences, you should only be using LoopBack `Elements`:
 
 - [`Route`](http://apidocs.strongloop.com/loopback-next/Routes) // missing API docs link
 - [`Request`](http://apidocs.strongloop.com/loopback-next/Request) // missing API docs link
@@ -33,9 +33,9 @@ In the example above, `spec` conforms to the `APISpecification` interface. When 
 - [`Params`](http://apidocs.strongloop.com/loopback-next/Params) // missing API docs link
 - [`OpenAPISpec`](http://apidocs.strongloop.com/loopback-next/OpenAPISpec) // missing API docs link
 
-## Sequence Actions
+## Actions
 
-Sequence Actions are JavaScript functions that only accept or return values in the list above (Action Interfaces). Conforming to the Action Interface standard allows you to easily compose Sequence Actions into complex `Sequences`. Below is an example that uses several built-in Sequence Actions:
+Actions are JavaScript functions that only accept or return `Elements`. Since the input of one action (an Element) is the output of another action (Element) you can easily compose them. Below is an example that uses several built-in Actions:
 
 ```js
 class MySequence extends Sequence {
