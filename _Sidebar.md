@@ -1,10 +1,10 @@
 ### Official documentation
 
+- [[Homepage]]
 - [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
 - [[Take the tutorial]]
 
 **Basic Concepts**
-- [[Overview]]
 - [[Installation]]
 - [[Hello world]]
 - [[Context]]
