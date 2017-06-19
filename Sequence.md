@@ -87,6 +87,11 @@ class MySequence extends Sequence {
 }
 ```
 
+When using TypeScript you can shorthand custom sequence actions like so:
+
+```ts
+```
+
 In order for LoopBack to use your custom sequence, you must register it when constructing your `Application`:
 
 ```js
