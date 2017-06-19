@@ -100,6 +100,9 @@ import {Application} from '@loopback/core';
 const app = new Application({
   sequence: MySequence
 });
+
+// or
+app.sequence(MySequence);
 ```
 
 
