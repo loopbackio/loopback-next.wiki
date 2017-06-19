@@ -34,9 +34,9 @@ Sequence Actions are JavaScript functions that operate on a standard set of obje
 
 ```ts
 class MySequence extends Sequence {
-  async run(request, response) {
-    const {controllerName, methodName, spec, pathParams} = this.findRoute(request);
-    const args = this.parseArgs(spec, request, pathParams);
+  async run() {
+    const {controllerName, methodName, spec, pathParams} = this.findRoute();
+    const args = this.parseArgs(spec, pathParams);
     const result = await this.invoke(controllerName, methodName, args);
     await this.sendResponse(result);
   }
