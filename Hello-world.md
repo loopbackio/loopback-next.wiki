@@ -22,4 +22,4 @@ In the following guides we will slowly introduce the basic building blocks of Lo
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Installation) | [Next](https://github.com/strongloop/loopback-next/wiki/Context)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Installation) | [Next](https://github.com/strongloop/loopback-next/wiki/Sequence)
