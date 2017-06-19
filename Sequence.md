@@ -14,7 +14,7 @@ class MySequence extends Sequence {
 
 ## Sequence Actions
 
-Sequence Actions are JavaScript functions that operate on a standard set of objects, allowing you to compose them together into `Sequence`s. Below is an example that uses several built in Sequence Actions:
+Sequence Actions are JavaScript functions that operate on a standard set of objects called Sequence Variables, allowing you to compose them together into `Sequence`s. Below is an example that uses several built in Sequence Actions:
 
  - `findRoute()`
  - `parseArgs()`
@@ -31,6 +31,14 @@ class MySequence extends Sequence {
   }
 }
 ```
+
+## Sequence Variables
+
+ - `Route` - `controllerName`, `mehotdName`, `spec`, `pathParam`
+ - `Request`
+ - `Response`
+ - `OperationRetVal`
+ - `Params` (args)
 
 ## Using a Sequence
 
