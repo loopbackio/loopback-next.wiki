@@ -50,10 +50,9 @@ class MySequence extends Sequence {
 
 ## Using a Sequence
 
-The contract of a `Sequence` is simple: it must produce a response to a request. How it produces that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your
- requirements. For trivial use cases you can use the default `Sequence`, shown below.
+The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The default `Sequence` looks like this:
 
-```ts
+```
 class DefaultSequence extends Sequence {
   async run(request, response) {
     try {
@@ -64,6 +63,21 @@ class DefaultSequence extends Sequence {
     } catch(err) {
       await this.sendError(err);
     }
+  }
+}
+```
+
+Most use cases can be accomplished with the default `Sequence` or by slightly customizing it.
+
+```
+class MySequence extends Sequence {
+  log(msg) {
+    console.log(msg);
+  }
+  async run() {
+    this.log('before request');
+    await this.super.run();
+    this.log('after request');
   }
 }
 ```
