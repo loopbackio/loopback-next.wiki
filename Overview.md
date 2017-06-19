@@ -7,14 +7,6 @@ LoopBack.next is a platform consisting of a Node.js framework, related tooling a
 
 Built on [Node.js](https://nodejs.org/en/) and [TypeScript](https://github.com/strongloop/loopback-next/wiki/FAQ#why-typescript).
 
-## Framework architecture
-
-```
-Component -> Application/Context -> Controller+API specification -> Services or Repository+Model -> DataSource+Connector
-```
-
-> The architecture is completely redesigned when compared to older versions of LoopBack, see [[LoopBack 3 vs LoopBack 4]] and [[Migration guide]] for details.
-
 ## Note about JavaScript
 
 LoopBack.next itself is written in [TypeScript](https://www.typescriptlang.org) (that compiles to JavaScript), but it supports applications written in both TypeScript and JavaScript. The documentation assumes you have a basic understanding of the JavaScript language; and when it says "JavaScript" it is understood to mean ES6.
