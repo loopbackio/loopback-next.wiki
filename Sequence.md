@@ -48,14 +48,6 @@ class MySequence extends Sequence {
 }
 ```
 
- - `findRoute()`
- - `parseArgs()`
- - `invoke()`
- - `sendResponse()`
-
-Sequence Actions must accept or return one or more of these value types. This ensures that Sequence Actions can easily compose into complex `Sequences`.
-
-
 ## Using a Sequence
 
 The contract of a `Sequence` is simple: it must produce a response to a request. How it produces that response is up to your implementation. This allows you to compose Sequence Actions to produce responses specific to your
