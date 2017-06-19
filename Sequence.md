@@ -31,18 +31,11 @@ In the example above, `spec` conforms to the `APISpecification` interface. When 
  - `Response`
  - `OperationRetVal`
  - `Params`
- - `APISepcification` (spec) 
+ - `OpenAPISpec` (spec) 
 
 ## Sequence Actions
 
-Sequence Actions are JavaScript functions that operate on a standard set of objects called Sequence Variables, allowing you to compose them together into `Sequence`s. Below is an example that uses several built in Sequence Actions:
-
- - `findRoute()`
- - `parseArgs()`
- - `invoke()`
- - `sendResponse()`
-
-Sequence Actions must accept or return one or more of these value types. This ensures that Sequence Actions can easily compose into complex `Sequences`.
+Sequence Actions are JavaScript functions that operate on a standard set of objects that conform to LoopBack's Action Interfaces. This means you can compose simple Sequence Actions into complex `Sequence`s. Below is an example that uses several built in Sequence Actions:
 
 ```ts
 class MySequence extends Sequence {
@@ -54,6 +47,14 @@ class MySequence extends Sequence {
   }
 }
 ```
+
+ - `findRoute()`
+ - `parseArgs()`
+ - `invoke()`
+ - `sendResponse()`
+
+Sequence Actions must accept or return one or more of these value types. This ensures that Sequence Actions can easily compose into complex `Sequences`.
+
 
 ## Using a Sequence
 
