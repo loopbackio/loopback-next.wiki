@@ -69,7 +69,7 @@ class DefaultSequence extends Sequence {
 
 ## Custom Sequences
 
-Most use cases can be accomplished with the default `Sequence` or by slightly customizing it. Below is a slightly customized `Sequence`.
+Most use cases can be accomplished with the default `Sequence` or by slightly customizing it:
 
 ```js
 class MySequence extends Sequence {
