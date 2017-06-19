@@ -26,12 +26,12 @@ class MySequence extends Sequence {
 
 In the example above, `spec` conforms to the `APISpecification` interface. When building sequences, you should only be using values that conform to the Action Interfaces defined by LoopBack:
 
- - [`Route`](http://apidocs.strongloop.com/loopback-next/Routes) // missing API docs link
- - [`Request`](http://apidocs.strongloop.com/loopback-next/Request) // missing API docs link
- - [`Response`](http://apidocs.strongloop.com/loopback-next/Response) // missing API docs link
- - [`OperationRetVal`](http://apidocs.strongloop.com/loopback-next/OperationRetVal) // missing API docs link
- - [`Params`](http://apidocs.strongloop.com/loopback-next/Params) // missing API docs link
- - [`OpenAPISpec`](http://apidocs.strongloop.com/loopback-next/OpenAPISpec) // missing API docs link
+- [`Route`](http://apidocs.strongloop.com/loopback-next/Routes) // missing API docs link
+- [`Request`](http://apidocs.strongloop.com/loopback-next/Request) // missing API docs link
+- [`Response`](http://apidocs.strongloop.com/loopback-next/Response) // missing API docs link
+- [`OperationRetVal`](http://apidocs.strongloop.com/loopback-next/OperationRetVal) // missing API docs link
+- [`Params`](http://apidocs.strongloop.com/loopback-next/Params) // missing API docs link
+- [`OpenAPISpec`](http://apidocs.strongloop.com/loopback-next/OpenAPISpec) // missing API docs link
 
 ## Sequence Actions
 
