@@ -12,7 +12,7 @@ LoopBack.next is a platform for building APIs.
 
  - Review changes to API endpoints without digging through JavaScript
  - Maintain consistency by automating the validation of your endpoints and schemas  
- - First class support for [TypeScript](https://www.typescriptlang.org) (JavaScript with types)
+ - First class support for [TypeScript](https://www.typescriptlang.org) (strongly typed JavaScript)
 
 ## Build your Platform
 
