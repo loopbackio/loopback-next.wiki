@@ -1,4 +1,4 @@
-A `Sequence` controls how an `Application` produces responses for requests by composing "actions" provided by `@loopback/core` and other `Component`s. The simplest possible example `Sequence` responds to every request with `hello world` using the `sendResponse` action.
+A `Sequence` controls how an `Application` produces responses for requests by composing "actions". Below is an example `Sequence` that responds to every request with `hello world` using the `sendResponse` action.
 
 ```ts
 // define a sequence using a function
