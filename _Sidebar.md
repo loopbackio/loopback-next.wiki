@@ -5,7 +5,7 @@
 - [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
 - [[Take the tutorial]]
 
-**Basic Concepts**
+Basic Concepts
 - [[Installation]]
 - [[Hello world]]
 - [[Context]]
@@ -13,7 +13,7 @@
 - [[Routes]]
 - [[Controllers]]
 
-**Beginner Guides**
+Beginner Guides
 - [[Using Components]]
 - [[Writing Components]]
 - [[Services]]
@@ -21,7 +21,7 @@
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
 
-**Advanced Guides**
+Advanced Guides
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
 
