@@ -9,10 +9,10 @@ Basic Concepts
 - [[Installation]]
 - [[Hello world]]
 - [[Sequence]]
-- [[Context]]
 - [[Routes]]
 - [[Controllers]]
 - [[Repositories]]
+- [[Context]]
 - [[Thinking in LoopBack]]
 
 Beginner Guides
