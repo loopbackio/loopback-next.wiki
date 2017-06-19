@@ -83,7 +83,8 @@ class MySequence extends Sequence {
   }
 }
 ```
-Override the default `Sequence` when constructing your `Application`:
+
+In order for LoopBack to use your custom sequence, you must register it when constructing your `Application`:
 
 ```js
 import {Application} from '@loopback/core';
