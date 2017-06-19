@@ -20,4 +20,4 @@ start();
 
 The example above creates an `Application` that responds to all HTTP requests with the text "Hello World".
 
-In the following guides we will slowly introduce the basic building blocks of LoopBack.next. By reading the entire guide you will get a good understand of how to use the building blocks together to build scalable, maintable, and consistent APIs.
+In the following guides we will slowly introduce the basic building blocks of LoopBack.next. By reading the entire guide you will get a good understand of how to use the building blocks together to fundamental concepts, maintable, and consistent APIs.
