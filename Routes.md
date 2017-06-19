@@ -1,5 +1,5 @@
-
+WIP
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Sequences) | [Next](https://github.com/strongloop/loopback-next/wiki/Controllers)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Sequence) | [Next](https://github.com/strongloop/loopback-next/wiki/Controllers)
