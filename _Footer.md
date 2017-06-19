@@ -1,1 +1,1 @@
-**All wiki content is considered "work in progress" and subject to change without notice.**
+**All wiki content is considered "work in progress" and subject to change without notice.** [See here for more info.](https://github.com/strongloop/loopback-next/wiki/Alpha-Documentation)
