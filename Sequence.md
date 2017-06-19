@@ -2,11 +2,12 @@ A `Sequence` controls how an `Application` produces responses for requests by co
 
 ```js
 app.sequence((sequence) => {
-  const {spec, pathParams} = sequence.findRoute();
-  const params = sequence.parseArgs(spec, pathParams);
+  const spec = {params: {name: 'string', source: 'query'}};
+  const params = sequence.parseArgs(spec);
   sequence.send(`hello ${params.name}`);
 });
 ```
+
 You can also write it as a class.
 
 ```ts
@@ -47,6 +48,7 @@ Sequence Actions must accept or return one or more of these value types. This en
  - `Response`
  - `OperationRetVal`
  - `Params` (args)
+ - `APISepcification` (spec) 
 
 ## Using a Sequence
 
