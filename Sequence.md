@@ -7,7 +7,7 @@ app.sequence(sequence => sequence.send('hello world'));
 // define a sequence by extending the base class
 class MySequence extends Sequence {
   run() {
-    this.sendResponse(200, 'hello world');
+    this.send('hello world');
   }
 }
 ``` 
