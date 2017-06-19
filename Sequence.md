@@ -47,10 +47,10 @@ Sequence Actions must accept or return one or more of these value types. This en
 ```ts
 class MySequence extends Sequence {
   async run() {
-    const {controllerName, methodName, spec, pathParams} = this.findRoute();
-    const args = this.parseArgs(spec, pathParams);
-    const result = await this.invoke(controllerName, methodName, args);
-    await this.sendResponse(result);
+    const route = this.findRoute();
+    const params = this.parseParams(route);
+    const result = await this.invoke(route, params);
+    await this.send(result);
   }
 }
 ```
