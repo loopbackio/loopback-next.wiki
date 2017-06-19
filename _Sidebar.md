@@ -1,6 +1,7 @@
+### LoopBack
 - [[Home]]
 
-### Documentation
+### Docs
 - [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
 - [[Take the tutorial]]
 
