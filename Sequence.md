@@ -35,7 +35,7 @@ In the example above, `spec` conforms to the `APISpecification` interface. When 
 
 ## Sequence Actions
 
-Sequence Actions are JavaScript functions that only accept or return values in the list above (Action Interfaces). Conforming to the Action Interface standard allows you to easily compose Sequence Actions into complex `Sequences`. Below is an example that uses several built in Sequence Actions:
+Sequence Actions are JavaScript functions that only accept or return values in the list above (Action Interfaces). Conforming to the Action Interface standard allows you to easily compose Sequence Actions into complex `Sequences`. Below is an example that uses several built-in Sequence Actions:
 
 ```
 class MySequence extends Sequence {
