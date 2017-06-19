@@ -8,8 +8,8 @@
 Basic Concepts
 - [[Installation]]
 - [[Hello world]]
-- [[Context]]
 - [[Sequence]]
+- [[Context]]
 - [[Routes]]
 - [[Controllers]]
 
