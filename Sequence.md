@@ -90,7 +90,7 @@ In order for LoopBack to use your custom sequence, you must register it when con
 import {Application} from '@loopback/core';
 
 const app = new Application({
-  sequence: MySequence // see example above
+  sequence: MySequence
 });
 ```
 
