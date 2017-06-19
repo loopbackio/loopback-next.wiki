@@ -12,6 +12,8 @@ Basic Concepts
 - [[Context]]
 - [[Routes]]
 - [[Controllers]]
+- [[Repositories]]
+- [[Thinking in LoopBack]]
 
 Beginner Guides
 - [[Using Components]]
