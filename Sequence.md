@@ -72,6 +72,6 @@ class MySequence extends Sequence {
 }
 ```
 
-## More Info
+---
 
-See the [advanced guide](https://github.com/strongloop/loopback-next/wiki/Sequence-(Advanced)) for more information.
+[Prev](https://github.com/strongloop/loopback-next/wiki/Sequences) | [Next](https://github.com/strongloop/loopback-next/wiki/Routes)
