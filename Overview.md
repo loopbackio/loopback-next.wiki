@@ -1,5 +1,7 @@
 LoopBack.next is a platform consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
 
+[[Get Started]] or [[Take the Tutorial]]
+
 ## Easily build APIs
 
  - Define your API endpoints using an open standard (comptibilty with 3rd party tools)
