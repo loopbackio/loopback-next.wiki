@@ -22,36 +22,6 @@ class MySequence extends Sequence {
 }
 ``` 
 
-## Elements
-
-In the example above, `spec` is an `Element`. When building sequences, you should only be using LoopBack `Elements`:
-
-- [`Route`](http://apidocs.strongloop.com/loopback-next/Routes) // missing API docs link
-- [`Request`](http://apidocs.strongloop.com/loopback-next/Request) // missing API docs link
-- [`Response`](http://apidocs.strongloop.com/loopback-next/Response) // missing API docs link
-- [`OperationRetVal`](http://apidocs.strongloop.com/loopback-next/OperationRetVal) // missing API docs link
-- [`Params`](http://apidocs.strongloop.com/loopback-next/Params) // missing API docs link
-- [`OpenAPISpec`](http://apidocs.strongloop.com/loopback-next/OpenAPISpec) // missing API docs link
-- [`OperationError`](http://apidocs.strongloop.com/loopback-next/OperationError) // (TBD) missing API docs link
-
-## Actions
-
-Actions are JavaScript functions that only accept or return `Elements`. Since the input of one action (an Element) is the output of another action (Element) you can easily compose them. Below is an example that uses several built-in Actions:
-
-```js
-class MySequence extends Sequence {
-  async run() {
-    // findRoute() produces an element
-    const route = this.findRoute();
-    // parseParams() uses the route element and produces the params element
-    const params = this.parseParams(route);
-    // invoke() uses both the route and params elements to produce the result (OperationRetVal) element
-    const result = await this.invoke(route, params);
-    // send() uses the result element
-    await this.send(result);
-  }
-}
-```
 
 ## Sequences
 
@@ -96,6 +66,38 @@ const app = new Application({
   sequence: MySequence
 });
 ```
+
+## Elements
+
+In the example above, `spec` is an `Element`. When building sequences, you should only be using LoopBack `Elements`:
+
+- [`Route`](http://apidocs.strongloop.com/loopback-next/Routes) // missing API docs link
+- [`Request`](http://apidocs.strongloop.com/loopback-next/Request) // missing API docs link
+- [`Response`](http://apidocs.strongloop.com/loopback-next/Response) // missing API docs link
+- [`OperationRetVal`](http://apidocs.strongloop.com/loopback-next/OperationRetVal) // missing API docs link
+- [`Params`](http://apidocs.strongloop.com/loopback-next/Params) // missing API docs link
+- [`OpenAPISpec`](http://apidocs.strongloop.com/loopback-next/OpenAPISpec) // missing API docs link
+- [`OperationError`](http://apidocs.strongloop.com/loopback-next/OperationError) // (TBD) missing API docs link
+
+## Actions
+
+Actions are JavaScript functions that only accept or return `Elements`. Since the input of one action (an Element) is the output of another action (Element) you can easily compose them. Below is an example that uses several built-in Actions:
+
+```js
+class MySequence extends Sequence {
+  async run() {
+    // findRoute() produces an element
+    const route = this.findRoute();
+    // parseParams() uses the route element and produces the params element
+    const params = this.parseParams(route);
+    // invoke() uses both the route and params elements to produce the result (OperationRetVal) element
+    const result = await this.invoke(route, params);
+    // send() uses the result element
+    await this.send(result);
+  }
+}
+```
+
 
 ---
 
