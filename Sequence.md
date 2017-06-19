@@ -13,7 +13,6 @@ This is an example `Sequence` that responds to every HTTP request with `hello $n
 `Sequences` can also be implemented as classes that extend the default `Sequence` class.
 
 ```ts
-// define a sequence by extending the base class
 class MySequence extends Sequence {
   run() {
     const spec = {params: {name: 'string', source: 'query'}};
