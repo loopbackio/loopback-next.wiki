@@ -24,13 +24,13 @@ class MySequence extends Sequence {
 
 ## Sequence Variables
 
-In the example above, `spec` is an example of a **Sequence Variable**. Sequence Variables are a standard set of types you can use to build `Sequences`.
+In the example above, `spec` is an example of a **Sequence Variable**. Sequence Variables are a set of objects you can use to build `Sequences`. Below is the standard list provided by LoopBack.
 
- - `Route` - `controllerName`, `mehotdName`, `spec`, `pathParam`
+ - `Route`
  - `Request`
  - `Response`
  - `OperationRetVal`
- - `Params` (args)
+ - `Params`
  - `APISepcification` (spec) 
 
 ## Sequence Actions
