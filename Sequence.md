@@ -22,9 +22,6 @@ class MySequence extends Sequence {
 }
 ``` 
 
-
-## Sequences
-
 The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The default `Sequence` looks like this:
 
 ```js
