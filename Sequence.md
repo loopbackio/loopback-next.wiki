@@ -34,6 +34,8 @@ class MySequence extends Sequence {
 
 ## Sequence Variables
 
+Sequence Actions must accept or return one or more of these value types.
+
  - `Route` - `controllerName`, `mehotdName`, `spec`, `pathParam`
  - `Request`
  - `Response`
