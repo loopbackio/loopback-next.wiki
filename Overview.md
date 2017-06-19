@@ -1,6 +1,6 @@
 LoopBack.next is a platform consisting of a Node.js framework, related tooling and best practices that make it easy to build modern applications that require complex integrations.
 
-[Get Started](https://github.com/strongloop/loopback-next/wiki/Hello-World) or [[Take the Tutorial]]
+[Get Started](https://github.com/strongloop/loopback-next/wiki/Hello-world) or [[Take the Tutorial]]
 
 ## Easily build APIs
 
