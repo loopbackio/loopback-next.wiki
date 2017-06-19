@@ -10,13 +10,15 @@ app.sequence((sequence) => {
 
 This is an example `Sequence` that responds to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
 
-You can also write it as a class.
+`Sequences` can also be implemented as classes that extend the default `Sequence` class.
 
 ```ts
 // define a sequence by extending the base class
 class MySequence extends Sequence {
   run() {
-    this.send('hello world');
+    const spec = {params: {name: 'string', source: 'query'}};
+    const params = this.parseArgs(spec);
+    this.send(`hello ${params.name}`);
   }
 }
 ``` 
