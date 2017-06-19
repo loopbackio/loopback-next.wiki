@@ -67,7 +67,9 @@ class DefaultSequence extends Sequence {
 }
 ```
 
-Most use cases can be accomplished with the default `Sequence` or by slightly customizing it.
+## Custom Sequences
+
+Most use cases can be accomplished with the default `Sequence` or by slightly customizing it. Below is a slightly customized `Sequence`.
 
 ```js
 class MySequence extends Sequence {
@@ -81,10 +83,7 @@ class MySequence extends Sequence {
   }
 }
 ```
-
-## Custom Sequences
-
-By default, the `Application` provides a default sequence for simple use cases. Below is an example of how to use a custom `Sequence`.
+Override the default `Sequence` when constructing your `Application`:
 
 ```js
 import {Application} from '@loopback/core';
@@ -92,18 +91,6 @@ import {Application} from '@loopback/core';
 const app = new Application({
   sequence: MySequence // see example above
 });
-```
-
-This example shows a basic `Sequence` implementation:
-
-```js
-class MySequence extends Sequence {
-  async run(request, response) {
-    console.time('request time');
-    await super.run(); // see run() from DefaultSequence above
-    console.timeEnd('request time'); // => request time: 0.155ms
-  }
-}
 ```
 
 ---
