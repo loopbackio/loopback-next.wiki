@@ -23,12 +23,25 @@ You should use Controllers to group related functionality into a single class.
 
 # Routing to Controllers
 
-There are two ways to define `Routes` to controllers. Using decorators `@get()` or `@api()` or by calling route helpers directly `app.route()` or `app.api()`.
+There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
 
 ```js
 app.route('/greet', {params: {name: 'string', source: 'query'}}, MyController, 'greet');
 ```
 
+Decorators allow you to annotate your Controller methods with routing metadata, so LoopBack can call the `app.route()` function for you.
+
+```js
+class MyController {
+  @get('/greet', {params: {name: 'string', source: 'query'}})
+  greet(name) {
+  }
+}
+```
+
+# Specifying Controller APIs
+
+For larger LoopBack applications, you can organize your routes into API Specifications using the OpenAPI specification.
 
 ```js
 app.api({
@@ -46,13 +59,7 @@ app.api({
 app.controller(MyController);
 ```
 
-```js
-class MyController {
-  @get('/greet', {params: {name: 'string', source: 'query'}})
-  greet(name) {
-  }
-}
-```
+The `@api` decorator allows you to annotate your Controller with a specification, so LoopBack can call the `app.api()` function for you.
 
 ```js
 @api({
