@@ -60,7 +60,7 @@ An example of `Provider` in LoopBack can be AuthenticationProvider. (TODO: below
     myAuthProvider = new AuthenticationProvider(strategy);
 ``` 
 
-Tying it all together by using above Controller and Provider to create a `Component' for the `Application`
+Tying it all together by using above Controller and Provider to create a `Component` and use it for the `Application`
 
 ```js
       const myComponent: Component = {
