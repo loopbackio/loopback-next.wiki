@@ -91,31 +91,17 @@ class HelloController {
   constructor() {
     this.messages = new Collection('messages');
   }
-  @post('/message')
-  @param.body.string('message')
-  add(message) {
-    validate(message); // your logic
-    return this.messages.create({message});
-  }
   @get('/messages')
-  @param.query.number('skip')
   @param.query.number('limit')
-  list(skip = 0, limit = 10) {
+  list(limit = 10) {
     if (limit > 100) limit = 100; // your logic
     return this.messages.find({skip, limit});
-  }
-}
-
-function validate(message) {
-  if(!message || message.length > 100) {
-    throw new Error('invalid message');
   }
 }
 ```
 
 - A `Collection` is LoopBack's database abstraction. See here for more.
 - `@post('/messages')` - creates the `Route` for the Operation using `app.route()`.
-- @param.body.string - builds the `params` section of the `Route` API Specification. This adds a `string` param with a source of `body`.
 - @param.query.number - This adds a `number` param with a source of `query`.
 
 ---
