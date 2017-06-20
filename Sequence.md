@@ -1,10 +1,10 @@
 A `Sequence` controls how an `Application` produces responses for requests by composing Actions and Elements. 
 
 ```js
-app.sequence((sequence) => {
+app.sequence((sequence, request, response) => {
   const spec = {params: {name: 'string', source: 'query'}};
   const params = sequence.parseParams(spec);
-  sequence.send(`hello ${params.name}`);
+  sequence.send(response, `hello ${params.name}`);
 });
 ```
 
@@ -14,10 +14,10 @@ This is an example `Sequence` that responds to every HTTP request with `hello $n
 
 ```js
 class MySequence extends Sequence {
-  run() {
+  run(request, response) {
     const spec = {params: {name: 'string', source: 'query'}};
-    const params = this.parseParams(spec);
-    this.send(`hello ${params.name}`);
+    const params = this.parseParams(request, spec);
+    this.send(response, `hello ${params.name}`);
   }
 }
 ``` 
@@ -26,14 +26,14 @@ The contract of a `Sequence` is simple: it must produce a response to a request.
 
 ```js
 class DefaultSequence extends Sequence {
-  async run() {
+  async run(request, response) {
     try {
       const route = this.findRoute();
       const params = this.parseParams(route);
       const result = await this.invoke(route, params);
-      await this.send(result);
+      await this.send(response, result);
     } catch(err) {
-      await this.reject(err);
+      await this.reject(response, err);
     }
   }
 }
@@ -58,15 +58,15 @@ Actions are JavaScript functions that only accept or return `Elements`. Since th
 
 ```js
 class MySequence extends Sequence {
-  async run() {
+  async run(request, response) {
     // findRoute() produces an element
-    const route = this.findRoute();
+    const route = this.findRoute(request);
     // parseParams() uses the route element and produces the params element
-    const params = this.parseParams(route);
+    const params = this.parseParams(request, route);
     // invoke() uses both the route and params elements to produce the result (OperationRetVal) element
     const result = await this.invoke(route, params);
     // send() uses the result element
-    await this.send(result);
+    await this.send(response, result);
   }
 }
 ```
