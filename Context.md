@@ -1,4 +1,4 @@
-A `Context` is a ... representation of state, a place to store references to dependencies? etc. In the case of LoopBack, the first level of context/scope is at the app level. For example:
+A `Context` is a representation of state, a place to store references to dependencies, etc. In the case of LoopBack, the first level of context/scope is at the app level. For example:
 
 ```
 const app = new Application(); // Application itself a "Context"
@@ -6,7 +6,7 @@ app.bind('hello').to('world');
 console.log(app.get('hello')); // => world
 ```
 
-As you can see from the example above, LoopBack's context provides an easy to store and fetch data and references to your application's dependencies. 
+As you can see from the example above, LoopBack's context makes it easy to store and fetch data and references to your application's dependencies. 
 
 ## Bindings
 
