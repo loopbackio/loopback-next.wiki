@@ -41,7 +41,7 @@ class DefaultSequence extends Sequence {
 
 ## Elements
 
-In the example above, `spec` is an `Element`. When building sequences, you should only be using LoopBack `Elements`:
+In the example above, `route`, `params`, and `result` are all Elements. When building sequences, you use LoopBack `Elements` to build a response to a request:
 
 - [`Route`](http://apidocs.strongloop.com/loopback-next/Routes) // missing API docs link
 - [`Request`](http://apidocs.strongloop.com/loopback-next/Request) // missing API docs link
