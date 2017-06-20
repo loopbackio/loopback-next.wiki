@@ -108,4 +108,4 @@ app.sequence(MySequence);
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Context) | [Next](https://github.com/strongloop/loopback-next/wiki/Context)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Hell-world) | [Next](https://github.com/strongloop/loopback-next/wiki/Operations)
