@@ -42,6 +42,27 @@ const spec = {
 app.api(spec);
 ```
 
+## Routing with Sequences
+
+This example breaks down how `Sequences` determine and execute the right operation for the request.
+
+```js
+class MySequence extends Sequence {
+  async run() {
+    // this route is determined by searching all operations
+    const route = this.findRoute();
+
+    // `params` is created by parsing the request using the route (and spec)
+    const params = this.parseParams(route);
+
+    // invoke() uses both route and params to execute the function specified by the operation
+    const result = await this.invoke(route, params);
+    
+    await this.send(result);
+  }
+}
+```
+
 ---
 
 [Prev](https://github.com/strongloop/loopback-next/wiki/Sequence) | [Next](https://github.com/strongloop/loopback-next/wiki/Controllers)
