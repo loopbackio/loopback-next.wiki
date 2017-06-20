@@ -5,7 +5,8 @@ An Operation is the mapping between your API endpoints and your JavaScript imple
 ```js
 // a basic operation implementation
 function greet(sequence) {
-  const {name} = sequence.parseParams();
+  const route = sequence.parseRoute(request);
+  const {name} = sequence.parseParams(request, route);
   sequence.send(`hello ${name}`);
 }
 ```
@@ -48,17 +49,17 @@ This example breaks down how `Sequences` determine and execute the right operati
 
 ```js
 class MySequence extends Sequence {
-  async run() {
+  async run(request, response) {
     // this route is determined by searching all operations
-    const route = this.findRoute();
+    const route = this.findRoute(request);
 
     // params is created by parsing the request using the route (and spec)
-    const params = this.parseParams(route);
+    const params = this.parseParams(request, route);
 
     // invoke() uses both route and params to execute the function specified by the operation
     const result = await this.invoke(route, params);
     
-    await this.send(result);
+    await this.send(response, result);
   }
 }
 ```
