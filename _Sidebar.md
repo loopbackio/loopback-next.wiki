@@ -10,6 +10,7 @@ Basic Concepts
 - [[Hello world]]
 - [[Sequence]]
 - [[Routing]]
+- [[Parameters]]
 - [[Controllers]]
 - [[Repositories]]
 - [[Context]]
