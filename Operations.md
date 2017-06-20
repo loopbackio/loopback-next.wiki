@@ -23,20 +23,21 @@ app.start();
 const spec = {
   baseURL: '/',
   paths: {
-    '/foo': {
+    '/': {
       get: {
         params: {name: 'string', source: 'query'},
-        'x-operation': methodToInvoke
+        'x-operation': greet
       }
     }
   }
 }
 
-function methodToInvoke(sequence) {
-  
+function greet(sequence) {
+  const {name} = sequence.parseParams();
+  sequence.send(`hello ${name}`);
 }
 
-app.api(spec)
+app.api(spec);
 ```
 
 ---
