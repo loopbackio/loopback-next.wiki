@@ -21,6 +21,19 @@ class MyController {
 
 You should use Controllers to group related functionality into a single class.
 
+# Routing to Controllers
+
+There are two ways to define `Routes` to controllers.
+
+1. Using decorators `@get()` or `@api()` or by calling route helpers directly `app.route()` or `app.api()`.
+
+```
+class MyController {
+  @get('/greet', {params: {name: 'string', source: 'query'}})
+  greet(name) {
+  }
+}
+```
 
 # Decorators
 - A way to give LBN hints to your intent when executing a delegate fn/controller method
