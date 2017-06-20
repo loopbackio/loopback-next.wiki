@@ -52,13 +52,13 @@ This example breaks down how `Sequences` determine and call the matching operati
 ```js
 class MySequence extends Sequence {
   async run(request, response) {
-    // this route is determined by searching all operations
+    // find the route that matches this request
     const route = this.findRoute(request);
 
-    // params is created by parsing the request using the route (and spec)
+    // params is created by parsing the request using the route
     const params = this.parseParams(request, route);
 
-    // invoke() uses both route and params to execute the function specified by the operation
+    // invoke() uses both route and params to execute the operation specified by the route
     const result = await this.invoke(route, params);
     
     await this.send(response, result);
