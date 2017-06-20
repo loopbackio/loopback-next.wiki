@@ -2,7 +2,7 @@ An Operation is the mapping between your API endpoints and your JavaScript imple
 
 ## Defining Operations
 
-The example below defines an operation that will be invoked when `GET` requests are made to the `/` url.
+The example below defines an operation that will be invoked for `GET /`.
 
 ```js
 const app = new Application();
