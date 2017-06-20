@@ -50,6 +50,7 @@ In the example above, `route`, `params`, and `result` are all Elements. When bui
 - [`Params`](http://apidocs.strongloop.com/loopback-next/Params) // missing API docs link
 - [`OpenAPISpec`](http://apidocs.strongloop.com/loopback-next/OpenAPISpec) // missing API docs link
 - [`OperationError`](http://apidocs.strongloop.com/loopback-next/OperationError) // (TBD) missing API docs link
+- [`OperationMeta`](http://apidocs.strongloop.com/loopback-next/OperationMeta) // (TBD) missing API docs link
 
 ## Actions
 
