@@ -39,3 +39,11 @@ class MyController {
   }
 }
 ```
+
+`Provider` in LoopBack can be AuthenticationProvider. 
+
+```js
+    strategy = new MockStrategy();
+    strategy.setMockUser(mockUser);
+    provider = new AuthenticationProvider(strategy);
+``` 
