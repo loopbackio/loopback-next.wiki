@@ -1,6 +1,6 @@
 An Operation is the mapping between your API endpoints and your JavaScript implementation. It tells LoopBack which function to `invoke()` given an HTTP request.
 
-## Defining Operations
+## Creating Operations
 
 ```js
 // a basic operation implementation
@@ -22,7 +22,7 @@ app.operation(operation);
 app.start();
 ```
 
-## Defining Operations with API Specifications
+## Declaring Operations with API Specifications
 
 ```js
 const spec = {
