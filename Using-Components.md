@@ -11,10 +11,18 @@ export interface Component {
 }
 ```
 
-User can pass in set of components to an `Application` through Application constructor.
+User can pass in set of components to an `Application` through Application constructor as AppConfig.
 
 ```js
-const app = new Application({components: [component]})
+const app = new Application({components: [myComponent]})
+```
+
+User can also set a single component using `Application.component()` API .
+(TODO this approach is not supported in the PR yet)
+
+```js
+const app = new Application();
+app.component(myComponent);
 ```
 
 Application `Controller` is a class which defines end-user's API/s.  
