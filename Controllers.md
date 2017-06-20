@@ -80,6 +80,9 @@ class MyController {
 }
 ```
 
+# Writing Controller Methods
+
+
 # Decorators
 - A way to give LBN hints to your intent when executing a delegate fn/controller method
 
@@ -113,7 +116,7 @@ The exhaustive list of decorators can be found in the [[decorators glossary]].
 # Controller methods
 - When writing up your business logic, you may need information only available from the req context (eg. routes, params, etc). LBN provides these to do you dynamically when invoke() is called in the Sequence so you can use the data from the elements in your business logic.
 
-```
+```js
 class HelloController {
   greet(name) {
     return `hello ${name}`; // name (data from the params element) is provided by loopback
@@ -122,23 +125,6 @@ class HelloController {
 ```
 
 Notice there is only business logic in the controller methods. We recommend keeping controller methods decoupled from pre/postprocessing code (which should be in the sequence instead) to make things easy to test.
-
-# `async/await`
-
-- optional/situational, you can use it if you want or not (eg. await invoke() vs invoke()) depending on what your controller method does
-- 
-
-## Decorators
-- typescript or babel
-- @get
-- @api
-- @authenticate
-
-## Other Stuff
-- writing controller methods
-  - params, route
-  - when to use async
-- using the sequence that invoked your controller
 
 ---
 
