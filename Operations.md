@@ -35,7 +35,7 @@ const spec = {
       }
     }
   }
-}
+};
 
 app.api(spec);
 ```
