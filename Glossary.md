@@ -1,12 +1,19 @@
-Contruct|Definition
-:--|:--
-[[Component]]|A resuable bundle of Bindings, [Controllers](https://github.com/strongloop/loopback-next/wiki/Controller), [Services](https://github.com/strongloop/loopback-next/wiki/Service), [Repositories](https://github.com/strongloop/loopback-next/wiki/Repository), and [Models](https://github.com/strongloop/loopback-next/wiki/Model).
-[[Application]]|A container of components.
-[[Context]]|An encapsulation of request and response objects provides useful values for writing web applications and APIs.
-[[Controller]]|The implementation of API endpoints.
-[[API specification]]|An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API.
-[[Service]]|Operations implemented in an external system.
-[[Repository]]|A type of [[Service]] representing a collection of data within a DataSource.
-[[Model]]|Defines your application data and how it is connected to other data.
-[[DataSource]]|A named configuration for data that exists in an external system.
-[[Connector]]|An interface that abstracts underlying backend systems (ie. database, web service, etc).
+**API specification**: An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API. For more information, see [[API specification]].
+
+**Application**: A container of components. For more information, see [[Application]].
+
+**Component**: A reusable bundle of Bindings, [Controllers](Controller), [Services](Service), [Repositories](Repository), and [Models](Model).  For more information, see [[Component]].
+
+**Connector**: An interface that abstracts underlying backend systems (ie. database, web service, etc). For more information, see [[Connector]].
+
+**Context**: An encapsulation of request and response objects provides useful values for writing web applications and APIs. For more information, see [[Context]].
+
+**Controller**: The implementation of API endpoints. For more information, see [[Controller]].
+
+**DataSource**: A named configuration for data that exists in an external system. For more information, see [[DataSource]].
+
+**Model**: Defines application data and how it is connected to other data. For more information, see [[Model]].
+
+**Service**: Operations implemented in an external system. For more information, see [[Service]].
+
+**Repository**: A type of [[Service]] representing a collection of data within a DataSource. For more information, see [[Repository]]
