@@ -10,12 +10,10 @@ app.sequence((sequence, request, response) => {
   sequence.send(response, 'hello world'));
 });
 
-async function start() {
+(async function start() {
   await app.start();
   console.log(`The app is running on port ${app.getSync('http.port')}`);
-}
-
-start();
+})();
 ```
 
 The example above creates an `Application` that responds to all HTTP requests with the text "Hello World".
