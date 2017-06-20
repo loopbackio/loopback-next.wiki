@@ -1,6 +1,3 @@
-# maybe prev section
-- dig into what invoke does
-  - ie. what invoke does -- delegates control to a fn or controller method
 
 # start here
 - control is pass off in 2 ways, if fn just run the thing and return control
