@@ -17,6 +17,28 @@ app.operation(operation);
 app.start();
 ```
 
+## Defining Operations with API Specifications
+
+```js
+const spec = {
+  baseURL: '/',
+  paths: {
+    '/foo': {
+      get: {
+        params: {name: 'string', source: 'query'},
+        'x-operation': methodToInvoke
+      }
+    }
+  }
+}
+
+function methodToInvoke(sequence) {
+  
+}
+
+app.api(spec)
+```
+
 ---
 
 [Prev](https://github.com/strongloop/loopback-next/wiki/Sequence) | [Next](https://github.com/strongloop/loopback-next/wiki/Controllers)
