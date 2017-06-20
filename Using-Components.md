@@ -1,3 +1,5 @@
+(This page is WIP since component PR and Auth PR are WIP)
+
 A `component` provides LoopBack `Application` a set of `Controllers` and `Providers`.
 
 ```js
