@@ -6,7 +6,7 @@ Below is the most basic LoopBack.next application.
 import {Application} from '@loopback/core';
 
 const app = new Application();
-app.sequence(sequence => sequence.send('hello world'));
+app.sequence((sequence, request, response) => sequence.send(response, 'hello world'));
 
 async function start() {
   await app.start();
