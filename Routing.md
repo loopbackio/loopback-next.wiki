@@ -45,9 +45,9 @@ const spec = {
 app.api(spec);
 ```
 
-## Routing with Sequences
+## Invoking Operations using Routes
 
-This example breaks down how `Sequences` determine and execute the right operation for the request.
+This example breaks down how `Sequences` determine and call the matching operation for any given request.
 
 ```js
 class MySequence extends Sequence {
