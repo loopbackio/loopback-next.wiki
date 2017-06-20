@@ -1,6 +1,8 @@
 An Operation is the mapping between your API endpoints and your JavaScript implementation. It tells LoopBack which function to `invoke()` given an HTTP request.
 
-## Defining Operations without Controllers
+## Defining Operations
+
+The example below defines an operation that will be invoked when `GET` requests are made to the `/` url.
 
 ```js
 const app = new Application();
