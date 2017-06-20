@@ -52,7 +52,7 @@ class MySequence extends Sequence {
     // this route is determined by searching all operations
     const route = this.findRoute();
 
-    // `params` is created by parsing the request using the route (and spec)
+    // params is created by parsing the request using the route (and spec)
     const params = this.parseParams(route);
 
     // invoke() uses both route and params to execute the function specified by the operation
