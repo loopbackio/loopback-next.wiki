@@ -28,7 +28,7 @@ The contract of a `Sequence` is simple: it must produce a response to a request.
 class DefaultSequence extends Sequence {
   async run(request, response) {
     try {
-      const route = this.findRoute();
+      const route = this.findRoute(request);
       const params = this.parseParams(route);
       const result = await this.invoke(route, params);
       await this.send(response, result);
