@@ -9,7 +9,7 @@ Then add LoopBack.next as a dependency to your Node.js project:
 npm install -S @loopback/core
 ```
 
-# JavaScript projects
+## JavaScript project
 
 Create `index.js`:
 
@@ -29,7 +29,7 @@ Then run `index.js`:
 node index.js // world
 ```
 
-# TypeScript projects
+## TypeScript project
 
 In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
 
@@ -54,12 +54,25 @@ app.get('hello').then(value => {
 });
 ```
 
-Then run `index.ts`:
+Then run `index.ts`.  Do one of the following:
 
-```shell
-ts-node index.ts // world
-```
+1. Install ts-node:
+    ```
+    npm install -g ts-node
+    ```
+1. Run the app:
+    ```
+    ts-node index.ts // world
+    ```
 
-> You will need to `npm install -g ts-node` to run `ts-node`. You can also compile `index.ts` via `tsc index.ts` and run the compiled JavaScript output file via `node index.js` if preferred.
+OR:
+1. Compile `index.ts` by entering this command:
+    ```
+    tsc index.ts
+    ``` 
+1. Run the compiled JavaScript output file by enerting this command:
+   ```
+   node index.js
+   ```
 
-See our [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
+See [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
