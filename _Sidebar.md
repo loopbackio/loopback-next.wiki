@@ -9,7 +9,7 @@ Basic Concepts
 - [[Installation]]
 - [[Hello world]]
 - [[Sequence]]
-- [[Operations]]
+- [[Routing]]
 - [[Controllers]]
 - [[Repositories]]
 - [[Context]]
