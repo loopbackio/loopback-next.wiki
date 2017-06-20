@@ -2,7 +2,7 @@ A `Route` is the mapping between your API specification and an Operation (JavaSc
 
 ## Operations
 
-Operations are JavaScript functions that accept parameters. They can be implemented as plain JavaScript function or as [[Controllers]].
+Operations are JavaScript functions that accept parameters. They can be implemented as plain JavaScript functions or as methods in [[Controllers]].
 
 ```js
 // greet is a basic operation
