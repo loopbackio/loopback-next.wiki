@@ -82,17 +82,41 @@ class MyController {
 
 # Writing Controller Methods
 
-- When writing up your business logic, you may need information only available from the req context (eg. routes, params, etc). LBN provides these to do you dynamically when invoke() is called in the Sequence so you can use the data from the elements in your business logic.
+Below is an example Controller that uses several built in helpers (decorators). These helpers give LoopBack hints about the Controller methods.
+
+
 
 ```js
 class HelloController {
-  greet(name) {
-    return `hello ${name}`; // name (data from the params element) is provided by loopback
+  constructor() {
+    this.messages = new Collection('messages');
+  }
+  @post('/message')
+  @param.body.string('message')
+  add(message) {
+    validate(message); // your logic
+    return this.messages.create({message});
+  }
+  @get('/messages')
+  @param.query.number('skip')
+  @param.query.number('limit')
+  list(skip = 0, limit = 10) {
+    if (limit > 100) limit = 100; // your logic
+    return this.messages.find({skip, limit});
+  }
+}
+
+function validate(message) {
+  if(!message || message.length > 100) {
+    throw new Error('invalid message');
   }
 }
 ```
 
-Notice there is only business logic in the controller methods. We recommend keeping controller methods decoupled from pre/postprocessing code (which should be in the sequence instead) to make things easy to test.
+- A `Collection` is LoopBack's database abstraction. See here for more.
+- `@post('/messages')` - creates the `Route` for the Operation using `app.route()`.
+- @param.body.string - builds the `params` section of the `Route` API Specification. This adds a `string` param with a source of `body`.
+- @param.query.number - This adds a `number` param with a source of `query`.
 
 ---
 
