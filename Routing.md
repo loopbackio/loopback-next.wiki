@@ -1,13 +1,13 @@
-An Operation is the mapping between your API endpoints and your JavaScript implementation. It tells LoopBack which function to `invoke()` given an HTTP request.
+A `Route` is the mapping between your API specification and your Operation (JavaScript implementation). It tells LoopBack which function to `invoke()` given an HTTP request.
 
-## Creating Operations
+## Creating Routes
+
+Operations are JavaScript functions that accept parameters.
 
 ```js
-// a basic operation implementation
-function greet(sequence) {
-  const route = sequence.parseRoute(request);
-  const {name} = sequence.parseParams(request, route);
-  sequence.send(`hello ${name}`);
+// greet is a basic operation
+function greet(name) {
+  return `hello ${name}`;
 }
 ```
 
@@ -17,13 +17,13 @@ The example below defines an operation that will be invoked for `GET /`.
 const app = new Application();
 
 const spec = {params: {name: 'string', source: 'query'}};
-const operation = new Operation('get', '/', spec, greet);
-app.operation(operation);
+const route = new Route('get', '/', spec, greet);
+app.route(route);
 
 app.start();
 ```
 
-## Declaring Operations with API Specifications
+## Declaring Routes with API Specifications
 
 Below is an example [Open API Specification]() that defines the same operation as the example above. This a declarative approach to defining operations.
 
