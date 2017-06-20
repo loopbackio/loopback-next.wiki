@@ -80,9 +80,9 @@ class MySequence extends Sequence {
   log(msg) {
     console.log(msg);
   }
-  async run() {
+  async run(request, response) {
     this.log('before request');
-    await this.super.run();
+    await this.super.run(request, response);
     this.log('after request');
   }
 }
