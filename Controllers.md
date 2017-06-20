@@ -71,7 +71,7 @@ class MyController {
   greet(name) {
   }
 }
-
+```
 
 # Decorators
 - A way to give LBN hints to your intent when executing a delegate fn/controller method
