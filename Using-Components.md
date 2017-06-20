@@ -21,9 +21,9 @@ Application `Controller` is a class which defines end-user's API/s.
 @api({
   basePath: '/',
   paths: {
-    '/whoAmI': {
+    '/greet': {
       get: {
-        'x-operation-name': 'whoAmI',
+        'x-operation-name': 'greet',
         responses: {
           '200': {
             type: 'string'
