@@ -1,6 +1,6 @@
-A `Route` is the mapping between your API specification and your Operation (JavaScript implementation). It tells LoopBack which function to `invoke()` given an HTTP request.
+A `Route` is the mapping between your API specification and an Operation (JavaScript implementation). It tells LoopBack which function to `invoke()` given an HTTP request.
 
-## Creating Routes
+## Operations
 
 Operations are JavaScript functions that accept parameters. They can be implemented as plain JavaScript function or as [[Controllers]].
 
@@ -11,7 +11,9 @@ function greet(name) {
 }
 ```
 
-The example below defines an operation that will be invoked for `GET /`.
+## Creating Routes
+
+The example below defines a `Route` that will be matched for `GET /`. When the `Route` is matched, the `greet` Operation (above) will be called.
 
 ```js
 const app = new Application();
