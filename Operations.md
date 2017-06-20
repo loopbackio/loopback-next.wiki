@@ -24,6 +24,8 @@ app.start();
 
 ## Declaring Operations with API Specifications
 
+Below is an example [Open API Specification]() that defines the same operation as the example above. This a declarative approach to defining operations.
+
 ```js
 const spec = {
   baseURL: '/',
