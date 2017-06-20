@@ -1,3 +1,24 @@
+A `Controller` is a class that group methods that implement related business logic. `Controllers` only operate on processed input and abstractions of backend services / databases.
+
+
+# Controller Method Operations
+
+In the previous Operation example, the `greet()` operation was defined as a plain JavaScript function. The example below shows this as a Controller method.
+
+```js
+// plain function Operation
+function greet(name) {
+  return `hello ${name}`;
+}
+
+// Controller method Operation
+class MyController {
+  greet(name) {
+    return `hello ${name}`;
+  }
+}
+```
+
 
 # start here
 - control is pass off in 2 ways, if fn just run the thing and return control
@@ -25,10 +46,6 @@ class HelloController {
 
 Pretty much looks identical, so you can think from a high level that a controller basically helps you group/organize related business logic.
 
-# Controllers
-- a way to group/organize business logic in your lbn app
-- doesn't care about preprocessing (parsing), postprocessing (writing) as much (ie. operates on results), leaves low level concerns to parser/writer (leave it to the sequence)
-- a place to provide operation/delegate fn metadata (ie. this fn/controller method needs authentication)
 
 # Decorators
 - A way to give LBN hints to your intent when executing a delegate fn/controller method
