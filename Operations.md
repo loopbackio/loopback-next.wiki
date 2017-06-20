@@ -1,12 +1,5 @@
 An Operation is the mapping between your API endpoints and your JavaScript implementation. It tells LoopBack which function to `invoke()` given an HTTP request.
 
-Operations consist of:
- - a url
- - a set of OpenAPI params
- - a verb
- - a set of OpenAPI responses
- - a function to execute
-
 ## Defining Operations without Controllers
 
 ```js
