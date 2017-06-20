@@ -89,7 +89,7 @@ Below is an example Controller that uses several built in helpers (decorators). 
 ```js
 class HelloController {
   constructor() {
-    this.messages = new Collection('messages');
+    this.messages = new Repository('messages');
   }
   @get('/messages')
   @param.query.number('limit')
@@ -100,7 +100,7 @@ class HelloController {
 }
 ```
 
-- A `Collection` is LoopBack's database abstraction. See here for more.
+- A `Repository` is LoopBack's database abstraction. See here for more.
 - `@post('/messages')` creates the `Route` for the Operation using `app.route()`.
 - `@param.query.number` adds a `number` param with a source of `query`.
 
