@@ -1,7 +1,7 @@
 A `Controller` is a class that group methods that implement related business logic. `Controllers` only operate on processed input and abstractions of backend services / databases.
 
 
-# Controller Method Operations
+# Operations
 
 In the previous Operation example, the `greet()` operation was defined as a plain JavaScript function. The example below shows this as a Controller method.
 
