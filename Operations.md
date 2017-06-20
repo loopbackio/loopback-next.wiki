@@ -2,16 +2,21 @@ An Operation is the mapping between your API endpoints and your JavaScript imple
 
 ## Defining Operations
 
+```js
+// a basic operation implementation
+function greet(sequence) {
+  const {name} = sequence.parseParams();
+  sequence.send(`hello ${name}`);
+}
+```
+
 The example below defines an operation that will be invoked for `GET /`.
 
 ```js
 const app = new Application();
 
 const spec = {params: {name: 'string', source: 'query'}};
-const operation = new Operation('get', '/', spec, (sequence) => {
-  const {name} = sequence.parseParams();
-  sequence.send(`hello ${name}`);
-});
+const operation = new Operation('get', '/', spec, greet);
 app.operation(operation);
 
 app.start();
@@ -30,11 +35,6 @@ const spec = {
       }
     }
   }
-}
-
-function greet(sequence) {
-  const {name} = sequence.parseParams();
-  sequence.send(`hello ${name}`);
 }
 
 app.api(spec);
