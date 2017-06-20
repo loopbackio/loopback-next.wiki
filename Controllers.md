@@ -19,32 +19,7 @@ class MyController {
 }
 ```
 
-
-# start here
-- control is pass off in 2 ways, if fn just run the thing and return control
-- the more interesting case is to a controller method
-
-# delegate fn vs controller method
-
-A basic function that takes data from elements and returns an element.
-
-```
-function greet(name) {
-  return `hello ${name}`;
-}
-```
-
-A controller method:
-
-```
-class HelloController {
-  greet(name) {
-    return `hello ${name}`;
-  }
-}
-```
-
-Pretty much looks identical, so you can think from a high level that a controller basically helps you group/organize related business logic.
+You should use Controllers to group related functionality into a single class.
 
 
 # Decorators
