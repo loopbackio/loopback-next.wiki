@@ -102,7 +102,7 @@ class HelloController {
 
 - A `Collection` is LoopBack's database abstraction. See here for more.
 - `@post('/messages')` - creates the `Route` for the Operation using `app.route()`.
-- @param.query.number - This adds a `number` param with a source of `query`.
+- `@param.query.number` - This adds a `number` param with a source of `query`.
 
 ---
 
