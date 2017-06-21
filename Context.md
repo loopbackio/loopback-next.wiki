@@ -28,7 +28,7 @@ In this case, you are using our sequence sugar/helper to register a new default 
 ### Sequence level context (request)
 - dynamically created for each incoming server request
 - extends the application level context (to give you access to application level dependencies during the request/response lifecycle)
-- is garbage collected once the response is sent
+- is garbage collected once the response is sent (memory management)
 
 Let's see this in action:
 
