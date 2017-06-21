@@ -1,11 +1,378 @@
-# design
- - outline your api resources in JSON / YAML
-  - define your semantics and patterns (how your urls look)
- - generate your api specification from your outline
- - write validators for your api specification
- - generate failing acceptance tests // generators for the values used in the AT
+## Thinking in LoopBack
 
-# impl
+LoopBack is the easiest way to build complex and scalable APIs. It is a core component of various projects at IBM.
+
+The benefit of using LoopBack is more than just the framework. Its the development process and practices it allows you to follow. Let's walk through these practices by building an API for a catalog of products using LoopBack.
+
+
+## Starting with Data
+
+Start by sketching out some example API responses data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
+
+```js
+const example = [
+  {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
+  {name: 'Mouse', price: 32.99, category: '/categories/accessories', available: true, deals: ['30% off', 'free shipping']},
+  {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, deals: ['free shipping']},
+  {name: 'yBook', price: 5999.99, category: '/categories/computers', available: true}
+]
+```
+
+## Resources
+
+Using the example above, break the data into individual proper nouns. In our example above we have:
+
+ - `CatalogItem` - the object in the array above
+ - `Category` - has a URL, and more information about the category
+ - `Product` - the name, price and other product information
+ - `Inventory` - the product availability
+ - `Deal` - information about deals on a group of products
+
+## API Outlining
+
+Our API outline is a high level specification of our API that only defines the
+differences of each resources. This allows for us to build patterns and templates
+that keep our implementation and specification free of duplication.
+
+## Resources
+
+This is where we choose how fine or coarse grain our API will be by deciding
+which proper nouns above will be available as Resources. For our API we need
+these resources. The easiest way to figure out which Resources you need is by
+sketching out the URLs (without verbs) for your API.
+
+ - `/products?{query}` - search the catalog
+ - `/product/{slug}` - get product details
+ - `/deals?{query}` - search deals
+ - `/product/{slug}` - product details
+ - `/categories` - list of categories
+ - `/category/{slug}` - category details
+ - `/category/{slug}/products?{query}` - searching products in a category
+
+Given these URLs it looks like we need three resources:
+
+ - `ProductResource`
+ - `DealResource`
+ - `CategoryResource`
+
+This is where its useful to determine similarities between our Resources.
+Eg. the `ProductResource` and `DealResource` both have the same URL structure:
+
+ - `/{pluaralName}?{query}` - search with a query and the resource plural name
+ - `/{name}/{slug}` - get details about the resource
+
+In order to reduce duplication in our API implementation, we can define a resource type
+that spells out this pattern.
+
+```
+const SearchableResource = (resource) => {{
+  paths: {
+    `/${resource.searchPath}`: {
+      get: {
+        'x-operation-name': 'search',
+        'x-controller-name': resource.controller,
+        params: {
+          query: {
+            type: 'string',
+            source: 'query'
+          }
+        },
+        responses: {
+          200: {
+            type: 'array',
+            items: resource.searchItemSchema
+          }
+        }
+      }
+    },
+    `/${resource.path}/{slug}`: {
+      get: {
+        'x-operation-name': 'getDetails',
+        'x-controller-name': resource.controller,
+        params: {
+          slug: {
+            type: 'string',
+            source: 'path'
+          }
+        },
+        responses: {
+          200: {
+            type: resource.detailSchema
+          }
+        }
+      }
+    }
+  }
+}};
+```
+
+Now that we have a re-usable resource we need to define the unique aspects of each actual Resource:
+
+```js
+const BaseSchema = {
+  "properties": {
+    "id": {
+      "description": "The unique identifier for a product",
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    }
+  }
+};
+
+const ProductBaseSchema = Object.assign({}, BaseSchema, {
+  "properties": {
+      "price": {
+        "type": "number",
+        "minimum": 0,
+        "exclusiveMinimum": true
+      }
+    }
+  }
+});
+
+const ProductSearchItemSchema = Object.assign({}, ProductBaseSchema, {
+  "properties": {
+    "category": {
+      "description": "the category",
+      "type": "string"
+    },
+    "available": {
+      "type": "boolean"
+    }
+  }
+});
+
+const ProductDetailSchema = Object.assign({}, ProductBaseSchema, {
+  "properties": {
+    "description": {
+      "description": "the product description",
+      "type": "string"
+    }
+  }
+});
+
+const DealSearchItemSchema = Object.assign({}, BaseSchema, {
+  "properties": {
+    "label": {
+      "type": "string",
+    },
+    "endDate": {
+      "type": "date"
+    }
+  }
+});
+
+const DealDetailSchema = Object.assign({}, BaseSchema, {
+  "properties": {
+    "label": {
+      "type": "string",
+    },
+    "endDate": {
+      "type": "date"
+    }
+  }
+});
+
+const CategoryListItemSchema = Object.assign({}, BaseSchema, {
+  "properties": {
+    "shortDescription": {
+      "type": "string"
+    }
+  }
+});
+
+const CategoryDetailSchema = Object.assign({}, BaseSchema, {
+  "properties": {
+    "featuredProducts": {
+      "type": "array",
+      "items": ProductBaseSchema.properties.id
+    }
+  }
+});
+```
+
+## Putting together the Pieces
+
+Now that we have our patterns and the unique schemas defined, we can put together
+the API Specification in outline form.
+
+```js
+let spec = {
+  baseURL: '/api'
+};
+
+const ProductResource = SearchableResource({
+  controller: 'Controller',
+  searchItemSchema: ProductSearchItemSchema,
+  detailSchema: ProductDetailSchema,
+  searchPath: '/products',
+  path: '/product'
+});
+
+const DealResource = SearchableResource({
+  controller: 'Controller',
+  searchItemSchema: DealSearchItemSchema,
+  detailSchema: DeailescriptionSchema,
+  searchPath: '/deals',
+  path: '/deal'
+});
+
+const CategoryResource = SearchableResource({
+  controller: 'Controller',
+  searchItemSchema: ProductSearchItemSchema,
+  detailSchema: {},
+  searchPath: '/category/{slug}/products',
+  path: '/category'
+});
+
+Object.assign(spec, DealResource);
+Object.assign(spec, CategoryResource);
+Object.assign(spec, ProductResource);
+```
+
+The `spec` object above is a fully defined OpenAPI specification that LoopBack
+can now use to build Routes to our Controllers.
+
+## Validating the API Specification
+
+At this point, we have an API Specification that is generated by our API outline.
+In order to ensure this specification is valid, we need to write a basic validator.
+For now, we'll only validate the uniquness of the paths. We can extend this validator
+to ensure best practices are maintained and our API follows our guidelines.
+
+```js
+import assert from 'assert';
+
+funciton validate(resources) {
+  const paths = [];
+  for (let [resourceName, resource] of Object.entries(resources)) {
+    for (let [path, operations], of Object.entries(resource.paths)) {
+      assert(!paths.includes(path), `${path} is not a unique path`);
+      paths.push(path);
+    }
+  }
+}
+```
+
+## Testing
+
+We should run our validation along with other automated testing.
+Here is an example using `mocha`.
+
+```js
+const resources = {DealResource, CategoryResource, ProductResource};
+
+describe('api outline', () => {
+  it('should pass validation', () => {
+    validate(resources)
+  });
+});
+```
+
+Since we have a specification of our API, we can generate tests for all
+of our operations.
+
+```js
+//
+// This example will likely change drastically
+// the important part here is that its possible to generate these
+// type of tests...
+//
+
+
+funciton generateTests(resources) {
+  for (let [resourceName, resource] of Object.entries(resources)) {
+    describe(resourceName, () => {
+      for (let [path, operations], of Object.entries(resource.paths)) {
+        for (let [verb, operation], of Object.entries(resource.paths)) {
+          describe(`${verb} ${path}`, () => {
+            it('should respond to a valid request', async () => {
+              const result = await testRequest(verb, path, operation);
+              expect(result.status).to.be(200);
+            });
+          });
+        }
+      }
+    });
+  }
+}
+
+function testRequest(verb, path, operation) {
+  // TBD
+  const url = toRealUrl(path, operation.params);
+  const body = buildBody(operation.params); // missing
+  const qs = buildQuery(operation.params); // missing
+  const fullUrl = buildFullUrl(url, qs); // missing
+  return client[verb](fullUrl, body);
+}
+```
+
+The example above when run with `mocha`, would execute a test for each operation.
+Since we haven't implemented anything in the API yet, these tests should all fail.
+
+## Implementing the API
+
+Below is an example implementation of one of our controllers.
+
+```
+import {Service} from '@loopback/service';
+import {Repository} from '@loopback/repository';
+import {DATASOURCE_CONFIG} from './config';
+
+class ProductController {
+  constructor() {
+    this.productSearchService = new Service({
+      url: 'http://search.acme.com/search'
+    });
+    this.products = new Repository('products', new DataSource(DATASOURCE_CONFIG));
+  }
+  async search(query) {
+    const formattedQuery = fromatQuery(query);
+    const results = await this.productSearchService.search(formattedQuery);
+    return results.map({
+      productId, price, category, available
+    } => {{
+      id: productId, price, category, available
+    }});
+  }
+  getDetails(slug) {
+    const product = this.products.findOne({where: {slug: slug}});
+    return {id: product.productId, ...product};
+  }
+}
+```
+
+## Mocking Controller Dependencies
+
+Before we wire up this controller, lets test it in isolation. In order to do this we have to
+mock its dependencies.
+
+ - `productSearchService` Service
+ - `products` Repository
+
+```
+// TBD - mocking example
+```
+
+## Introducing Dependency Injection
+
+Notice how our Controller knows how to build the product `Service` and `Repository`?
+This makes our Controller harder to test in isolation. Instead we can inject these dependencies.
+
+```js
+// TBD - injection example
+```
+
+## Mocking with Dependency Injection
+ - now we need a mock app
+ - providers for the dependencies above
+
+# TODO
  - scaffold your app and configure it
  - organize operations into controllers
  - write failing controller unit tests
