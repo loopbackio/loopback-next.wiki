@@ -57,7 +57,7 @@ Given these URLs it looks like we need three resources:
 This is where its useful to determine similarities between our Resources.
 Eg. the `ProductResource` and `DealResource` both have the same URL structure:
 
- - `/{pluaralName}?{query}` - search with a query and the resource plural name
+ - `/{pluralName}?{query}` - search with a query and the resource plural name
  - `/{name}/{slug}` - get details about the resource
 
 In order to reduce duplication in our API implementation, we can define a resource type
