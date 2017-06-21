@@ -50,21 +50,13 @@ class MySequence extends Sequence() {
 Items in the Context are indexed via a key and bound to a [[ContextValue]]. A [[ContextKey]] is simply a string value and is used to look up whatever you store along with the key. For example:
 
 ```
+// app level
 const app = new Application();
 app.bind('hello').to('world'); // ContextKey='hello', ContextValue='world'
 console.log(app.getSync('hello')); // => 'world'
 ```
 
-In this case, we bind the 'world' string ContextValue to the 'hello' ContextKey. When we fetch the ContextValue via `getSync`, we give it the ContextKey and it returns the ContextValue that was initially bound. The process of registering a ContextValue into the Context is known as [[Binding]].
-
-## Finding
-
-- Get
-- GetSync
-- Get Binding
-- Glob support
-- Finding by key (find)
-- Finding by tag
+In this case, we bind the 'world' string ContextValue to the 'hello' ContextKey. When we fetch the ContextValue via `getSync`, we give it the ContextKey and it returns the ContextValue that was initially bound. The process of registering a ContextValue into the Context is known as [[Binding]]. Sequence level bindings work the same way (shown 2 examples before).
 
 ## Injection
 
