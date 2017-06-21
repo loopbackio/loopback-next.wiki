@@ -84,8 +84,6 @@ class MyController {
 
 Below is an example Controller that uses several built in helpers (decorators). These helpers give LoopBack hints about the Controller methods.
 
-
-
 ```js
 class HelloController {
   constructor() {
@@ -103,6 +101,10 @@ class HelloController {
 - A `Repository` is LoopBack's database abstraction. See here for more.
 - `@post('/messages')` creates the `Route` for the Operation using `app.route()`.
 - `@param.query.number` adds a `number` param with a source of `query`.
+
+> Change above example to use @inject instead, ie. store some messages in app.bind('message').to('something');
+>
+> Then we can talk about Context next.
 
 ---
 
