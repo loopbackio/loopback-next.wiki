@@ -68,4 +68,4 @@ Not sure if we should go into this yet
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Context) | [Next](https://github.com/strongloop/loopback-next/wiki/Repostories)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Controllers) | [Next](https://github.com/strongloop/loopback-next/wiki/Repostories)
