@@ -15,7 +15,7 @@ This is an example `Sequence` that responds to every HTTP request with `hello $n
 ```js
 class MySequence extends Sequence {
   run(request, response) {
-    const spec = {params: {name: 'string', source: 'query'}};
+    const spec = {params: {name: {type: 'string', in: 'query'}}};
     const params = this.parseParams(request, spec);
     this.send(response, `hello ${params.name}`);
   }
