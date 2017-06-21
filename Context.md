@@ -16,7 +16,7 @@ LoopBack supports two types of context: Application-level and Sequence-level
 
 Here is a simple example:
 
-```
+```js
 const Application = require('@loopback/core').Application;
 const app = new Application(); // `app` is a "Context"
 class MySequence { ... }
@@ -32,7 +32,7 @@ In this case, you are using our sequence sugar/helper to register a new default 
 
 Let's see this in action:
 
-```
+```js
 class MySequence extends Sequence() {
   run(request, response) { // we provide these value for convenience (taken from the Context)
     const req = this.ctx.getSync('http.request'); // but it is still available in the sequence/request context
@@ -49,7 +49,7 @@ class MySequence extends Sequence() {
 
 Items in the Context are indexed via a key and bound to a [[ContextValue]]. A [[ContextKey]] is simply a string value and is used to look up whatever you store along with the key. For example:
 
-```
+```js
 // app level
 const app = new Application();
 app.bind('hello').to('world'); // ContextKey='hello', ContextValue='world'
@@ -69,7 +69,7 @@ How you access these things is via low level helpers like `app.getSync` or the `
 
 However, when using classes, LoopBack provides a better way to get at stuff in the contxet via the `@inject` decorator:
 
-```
+```js
 const Application = require('@loopback/core');
 const app = new Application();
 const app.bind('defaultName').to('John');
@@ -91,7 +91,7 @@ Notice we just use the default name as though it were available to the construct
 
 Other interesting decorators can be used to help give LoopBack hints to additional metadata you may want to provide in order to automatically set things up. For example, let's take the previous example and make it available on the 'GET /greet` route.
 
-```
+```js
 class HelloController {
   @get('/greet') // tell LoopBack you want this controller method to be available at the GET /greet route
   @query.string.name // tell LoopBack you want to accept the name parameter as a string from the query string
