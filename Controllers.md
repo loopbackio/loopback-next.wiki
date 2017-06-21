@@ -108,4 +108,4 @@ class HelloController {
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Routes) | [Next](https://github.com/strongloop/loopback-next/wiki/Repositories)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Routes) | [Next](https://github.com/strongloop/loopback-next/wiki/Context)
