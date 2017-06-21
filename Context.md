@@ -36,7 +36,7 @@ Let's see this in action:
 class MySequence extends Sequence() {
   run(request, response) { // we provide these value for convenience (taken from the Context)
     const req = this.ctx.getSync('http.request'); // but it is still available in the sequence/request context
-    this.send(`hello ${req.params.name}`)';
+    this.send(`hello ${req.params.name}`);
   }
 }
 ```
