@@ -11,8 +11,8 @@ Basic Concepts
 - [[Sequence]]
 - [[Routing]]
 - [[Controllers]]
-- [[Repositories]]
 - [[Context]]
+- [[Repositories]]
 - [[Thinking in LoopBack]]
 
 Beginner Guides
