@@ -1,11 +1,14 @@
-- an abstraction of all the dependencies in your application
-- context is how loopback "manages" everything (registry of all artifacts, state, dependencies, classes, etc)
-- like a global registry for anything and everything in your app
+- an abstraction of all state and dependencies in your application
+- Context is what LB uses to "manage" everything
+- A global registry for anything/everything in your app (all configs, state, dependencies, classes, etc)
 
 Why is it important to you?
-- Anytime you want "something" in any of your classes, you can ask LoopBack to get it for you
+
 - You can use the context as a way to give loopback more "info" so that other dependencies in your app may retrive it (ie. a centralized place/global builtin/in-memory storage mechanism)
-- LoopBack supports two types of context: Application-level and Sequence-level.
+- LoopBack can help "manage" your resources automatically (through [[Dependency Injection]] and decorators)
+- You have full access to updated/real-time application+request state at all times
+
+LoopBack supports two types of context: Application-level and Sequence-level
 
 ### Application level context (global)
 - stores all the initial and modified app state throughout the entire life of the app (while the process is alive)
@@ -31,18 +34,28 @@ Let's see this in action:
 
 ```
 class MySequence extends Sequence() {
-  run(request, response) { // we provide the value for convenience
+  run(request, response) { // we provide these value for convenience (taken from the Context)
     const req = this.ctx.getSync('http.request'); // but it is still available in the sequence/request context
+    this.send(`hello ${req.params.name}`)';
   }
 }
 ```
 
-As you can see from the example above, LoopBack's context makes it easy to store and fetch data and references to your application's dependencies. 
+- this.ctx is available to your sequence
+- allows you to craft your response using resources from the app in addition to the resources available to the request in real-time (right when you need it)
+- `getSync` is one way to get stuff out of the context, there are many others, see [[Retrieve items from the context]]
 
-## Bindings
+## Storing and retrieving items from a Context
 
-- Concept of keys
-- Tags when binding
+Items in the Context are indexed via a key and bound to a [[ContextValue]]. A [[ContextKey]] is simply a string value and is used to look up whatever you store along with the key. For example:
+
+```
+const app = new Application();
+app.bind('hello').to('world'); // ContextKey='hello', ContextValue='world'
+console.log(app.getSync('hello')); // => 'world'
+```
+
+In this case, we bind the 'world' string ContextValue to the 'hello' ContextKey. When we fetch the ContextValue via `getSync`, we give it the ContextKey and it returns the ContextValue that was initially bound. The process of registering a ContextValue into the Context is known as [[Binding]].
 
 ## Finding
 
