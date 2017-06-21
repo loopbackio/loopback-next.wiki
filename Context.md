@@ -60,11 +60,46 @@ In this case, we bind the 'world' string ContextValue to the 'hello' ContextKey.
 
 ## Dependency Injection
 
-- you add many configs during app boot time
+- many configs are adding to the Context during app instantiation/boot time by you/developer
+- when things are registered, the Context provides a way to use your deps during runtime
 
-Not sure if we should go into this yet
+How you access these things is via low level helpers like `app.getSync` or the `sequence` class that is provided to you as shown in the example in the previous section.
 
-- Binding allows us to do fancy things like DI via the provided metadata
+However, when using classes, LoopBack provides a better way to get at stuff in the contxet via the `@inject` decorator:
+
+```
+const Application = require('@loopback/core');
+const app = new Application();
+const app.bind('defaultName').to('John');
+
+class HelloController {
+  // consider this.ctx here
+  constructor(@inject('defaultName' name) {
+    this.name = name;
+  }
+  greet(name) {
+    return `Hello ${name || this.name}`;
+  }
+}
+```
+
+Notice we just use the default name as though it were available to the constructor. Context allows LoopBack to give you the necessary information at runtime even if you do not know the value when writing up the Controller. The above will print `Hello John` at run time.
+
+## Context metadata and sugar decorators
+
+Other interesting decorators can be used to help give LoopBack hints to additional metadata you may want to provide in order to automatically set things up. For example, let's take the previous example and make it available on the 'GET /greet` route.
+
+```
+class HelloController {
+  @get('/greet') // tell LoopBack you want this controller method to be available at the GET /greet route
+  @query.string.name // tell LoopBack you want to accept the name parameter as a string from the query string
+  greet(name) {
+    return `Hello ${name}`;
+  }
+}
+```
+
+These `sugar` decorators allow you to quickly build up your application without having to code up all the additional logic by simply giving LoopBack hints (in the form of metadata) to your intent.
 
 ---
 
