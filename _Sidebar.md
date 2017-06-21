@@ -24,6 +24,7 @@ Beginner Guides
 - [[Testing Your Application]]
 
 Advanced Guides
+- [[Context (Advanced)]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
 
