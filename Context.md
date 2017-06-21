@@ -58,7 +58,9 @@ console.log(app.getSync('hello')); // => 'world'
 
 In this case, we bind the 'world' string ContextValue to the 'hello' ContextKey. When we fetch the ContextValue via `getSync`, we give it the ContextKey and it returns the ContextValue that was initially bound. The process of registering a ContextValue into the Context is known as [[Binding]]. Sequence level bindings work the same way (shown 2 examples before).
 
-## Injection
+## Dependency Injection
+
+- you add many configs during app boot time
 
 Not sure if we should go into this yet
 
