@@ -319,7 +319,7 @@ Since we haven't implemented anything in the API yet, these tests should all fai
 
 Below is an example implementation of one of our controllers.
 
-```
+```js
 import {Service} from '@loopback/service';
 import {Repository} from '@loopback/repository';
 import {DATASOURCE_CONFIG} from './config';
