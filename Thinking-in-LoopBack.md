@@ -4,7 +4,7 @@ The benefit of using LoopBack is that it is more than just a framework. It's the
 
 ## Starting with Data
 
-Start by sketching out some example API responses data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
+Start by sketching out some example API response data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
 
 ```js
 const example = [
