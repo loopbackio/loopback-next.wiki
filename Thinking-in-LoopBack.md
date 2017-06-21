@@ -1,5 +1,3 @@
-## Thinking in LoopBack
-
 LoopBack is the easiest way to build complex and scalable APIs. It is a core component of various projects at IBM.
 
 The benefit of using LoopBack is more than just the framework. Its the development process and practices it allows you to follow. Let's walk through these practices by building an API for a catalog of products using LoopBack.
