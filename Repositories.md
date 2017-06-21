@@ -2,4 +2,4 @@
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Controllers) | [Next](https://github.com/strongloop/loopback-next/wiki/Context)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Context) | [Next](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack)
