@@ -15,15 +15,13 @@ Basic Concepts
 - [[Repositories]]
 - [[Thinking in LoopBack]]
 
-Beginner Guides
+Guides
 - [[Using Components]]
 - [[Writing Components]]
 - [[Services]]
 - [[Persisting Data with Repositories]]
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
-
-Advanced Guides
 - [[Context (Advanced)]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
