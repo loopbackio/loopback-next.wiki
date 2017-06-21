@@ -64,7 +64,7 @@ Eg. the `ProductResource` and `DealResource` both have the same URL structure:
 In order to reduce duplication in our API implementation, we can define a resource type
 that spells out this pattern.
 
-```
+```js
 const SearchableResource = (resource) => {{
   paths: {
     `/${resource.searchPath}`: {
