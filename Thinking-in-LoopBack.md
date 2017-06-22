@@ -10,9 +10,9 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 - [Preparing your API for consumption](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#preparing-your-api-for-consumption)
 - [Closing thoughts](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#closing-thoughts)
 
-# Define your API
+## Define your API
 
-## Starting with Data
+### Starting with Data
 
 Start by sketching out some example API response data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
 
