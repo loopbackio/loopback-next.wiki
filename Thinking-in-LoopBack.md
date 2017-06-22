@@ -6,7 +6,7 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 - [Smoke test your API input/output]
 - [Write acceptance tests for your business logic]
 - [Implement your business logic]
-- [Verify your acceptance criteria against your implementation]
+- [Wire everything together to meet the acceptance criteria]
 - [Preparing your API for consumption]
 
 # Define your API
