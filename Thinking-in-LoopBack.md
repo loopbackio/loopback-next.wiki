@@ -27,6 +27,8 @@ Using the example above, break the data into individual proper nouns. In our exa
  - `Inventory` - the product availability
  - `Deal` - information about deals on a group of products
 
+> Rename deal to `Promotion` or `Promo`
+
 ## API Outlining
 
 Our API outline is a high level specification of our API that only defines the
@@ -247,7 +249,7 @@ to ensure best practices are maintained and the API follows our guidelines.
 ```js
 import assert from 'assert';
 
-funciton validate(resources) {
+export function validate(resources) {
   const paths = [];
   for (let [resourceName, resource] of Object.entries(resources)) {
     for (let [path, operations], of Object.entries(resource.paths)) {
@@ -260,36 +262,35 @@ funciton validate(resources) {
 
 ## Testing
 
-We should run our validation along with other automated testing.
-Here is an example using `mocha`.
+We should run our validation code alongside other automated tests. Here is an example using `mocha`:
 
 ```js
+import validate from './validate';
 const resources = {DealResource, CategoryResource, ProductResource};
 
 describe('api outline', () => {
-  it('should pass validation', () => {
+  it('passes validation', () => {
     validate(resources)
   });
 });
 ```
 
-Since we have a specification of our API, we can generate tests for all
-of our operations.
+Once we confirm the specification of our API is valid, LoopBack has enough information to help generate acceptance tests for your API.
+
+```shell
+lb generate-tests acceptance|unit # (re)generates tests based on your API spec
+```
+
+> I think we should put generated tests alongside the standard dir structure (ie. test/acceptance/generated, test/unit/generated, etc).
 
 ```js
-//
-// This example will likely change drastically
-// the important part here is that its possible to generate these
-// type of tests...
-//
-
-
-funciton generateTests(resources) {
+function generateTests(resources) {
   for (let [resourceName, resource] of Object.entries(resources)) {
     describe(resourceName, () => {
       for (let [path, operations], of Object.entries(resource.paths)) {
         for (let [verb, operation], of Object.entries(resource.paths)) {
-          describe(`${verb} ${path}`, () => {
+          // above should be in generator code
+          describe(`${verb} ${path}`, () => { // should be static, not dynamic values IMO
             it('should respond to a valid request', async () => {
               const result = await testRequest(verb, path, operation);
               expect(result.status).to.be(200);
@@ -311,12 +312,27 @@ function testRequest(verb, path, operation) {
 }
 ```
 
-The example above when run with `mocha`, would execute a test for each operation.
-Since we haven't implemented anything in the API yet, these tests should all fail.
+> I don't think we need above, the lb command should generate the static files so that when `npm test` is run normally, all the generated tests fail.
+
+Let's try running the generated tests.
+
+```shell
+npm test # mocha
+```
+
+You should see many failures:
+
+```
+0 passing
+```
+
+With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
 ## Implementing the API
 
-Below is an example implementation of one of our controllers.
+> Open up `test/acceptance/generated/searchable-resource.js` to see how the tests will be run.
+
+Let's take care of the first failing resource in our tests. Let's start by creating a Product controller:
 
 ```js
 import {Service} from '@loopback/service';
@@ -324,14 +340,14 @@ import {Repository} from '@loopback/repository';
 import {DATASOURCE_CONFIG} from './config';
 
 class ProductController {
-  constructor() {
+  constructor() { // DI Service and Repository and DataSource
     this.productSearchService = new Service({
       url: 'http://search.acme.com/search'
     });
     this.products = new Repository('products', new DataSource(DATASOURCE_CONFIG));
   }
   async search(query) {
-    const formattedQuery = fromatQuery(query);
+    const formattedQuery = formatQuery(query);
     const results = await this.productSearchService.search(formattedQuery);
     return results.map({
       productId, price, category, available
@@ -346,25 +362,61 @@ class ProductController {
 }
 ```
 
-## Mocking Controller Dependencies
-
-Before we wire up this controller, lets test it in isolation. In order to do this we have to
-mock its dependencies.
-
- - `productSearchService` Service
- - `products` Repository
-
-```
-// TBD - mocking example
-```
-
 ## Introducing Dependency Injection
 
 Notice how our Controller knows how to build the product `Service` and `Repository`?
 This makes our Controller harder to test in isolation. Instead we can inject these dependencies.
 
+## Mocking Controller Dependencies
+
+Before we wire up this controller, let's test it in isolation via some unit testing. Let's start by testing the constructor:
+
 ```js
-// TBD - injection example
+import expect from '@loopback/testing';
+import ProductController from '../../controllers/product';
+
+describe('ProductController', () => {
+  let ProductController;
+
+  describe('constructor', () => {
+    it('registers provided dependencies correctly', () => {
+      class Service {}
+      const mockService = new Service(); // mock service
+      class Repository {}
+      const mockRepo = new Repository(); // mock repo
+      ProductController = new ProductController(mockService, mockRepository);
+      expect(ProductController.services.length).to.equal(2);
+      expect(ProductController.services[0].name).to.equal(Service);
+      expect(ProductController.services[0].name).to.equal(Repository);
+    });
+  });
+
+  describe('search', () => {
+    before(createProducts);
+
+    it('returns the correct result for the given string', async () => {
+      const query = {where: {name: 'Air freshener'}};
+      const results = await productController.search(query);
+      expect(results.length).to.equal(4);
+    });
+
+    function createProducts() {
+      // use fake repo above and register some product instances
+    }
+  });
+
+  describe('getDetails', () => {
+    before(createProduct);
+
+    it('returns the correct product for the given slug', () => {
+      const slug = '/air-fresheners';
+      const results = productController.getDetails(slug);
+      expect(results.length).to.equal(1);
+    });
+
+    function createFakeProduct() {}
+  });
+});
 ```
 
 ## Mocking with Dependency Injection
