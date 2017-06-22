@@ -2,24 +2,34 @@ LoopBack is the easiest way to build complex and scalable APIs. It is a core com
 
 LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
 
+- how to build apis
+  - audience
+    - architect/team lead - how to architect the lb app (devs to able test results)
+    - individual devs - how to use the thing and test it to ensure results expected by director
+
 - Define your API
   - Starting with data
   - Break down the data into resources
   - Outline your API
-- Build a static version in LoopBack
-  - Scaffold your LB app
-  - Validate your API (using tools provided by LB -- ie. loopback-openapi-validator)
-  - Generate acceptance tests for your API
-  - Run the tests and watch them fail
-- Implement your business logic
-  - Create the Controllers for the tests that failed (hardcode external deps for now)
-  - Test your controller in isolation (introduce mocking/stubbing)
-  - Replace static external deps with real IO
+  - Validate your API
+- Smoke test IO/ for my API (200) for every url in the spec
+  - Define all the required inputs (category slugs, product slugs, example search queries)
+  - Write a function that generates tests for each url in the `spec`
+  - Run the smoke tests and watch them fail with 404 (this is a list of things to implement)
+- Writing acceptance tests
+ - for each smoke test you need an acceptance test
+- Implement controllers and unit tests (Test your controller in isolation) - mocking or stubbing the return values
+  - Write a failing unit test for a controller
+  - Create the Controller for the unit tests with hard coded return values until the unit tests and related smoke tests pass
+  - (introduce spy/stubbing/mocking)
+- Implement hard coded repos and services
+  - Write a failing unit test for repos/services
+  - Create the repos/services for the unit tests with hard coded return values until the unit tests pass
+- Replace hardcoded return values using services / repos (integration test)
     - Services (with connector) for third party
     - Test Service in isolation via unit test
     - Repositories (with DS and connectors)
-    - Test Repository in isolation via unit test
-    - E2E test everything together via the generated acceptance test, everything should now pass
+    - run smoke tests
 - Congrats, you now have an API that is fully tested (conclusion)
   - takeaways
   - where to go from here
@@ -308,21 +318,7 @@ lb generate-tests acceptance|unit # (re)generates tests based on your API spec
 
 ```js
 function generateTests(resources) {
-  for (let [resourceName, resource] of Object.entries(resources)) {
-    describe(resourceName, () => {
-      for (let [path, operations], of Object.entries(resource.paths)) {
-        for (let [verb, operation], of Object.entries(resource.paths)) {
-          // above should be in generator code
-          describe(`${verb} ${path}`, () => { // should be static, not dynamic values IMO
-            it('should respond to a valid request', async () => {
-              const result = await testRequest(verb, path, operation);
-              expect(result.status).to.be(200);
-            });
-          });
-        }
-      }
-    });
-  }
+  // generate tests
 }
 
 function testRequest(verb, path, operation) {
