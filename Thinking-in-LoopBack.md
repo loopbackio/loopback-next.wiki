@@ -2,7 +2,7 @@ LoopBack is the easiest way to build complex and scalable APIs. It is a core com
 
 The benefit of using LoopBack is that it is more than just a framework. It's the development process and practices it encourages you to follow. Let's walk through some of these best practices by building an API for a catalog of products using LoopBack.
 
-> LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through opionated/defined/predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
+> LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
 
 ## Starting with Data
 
