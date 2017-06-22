@@ -12,7 +12,7 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 ## Define your API
 
-### Starting with Data
+#### Starting with Data
 
 Start by sketching out some example API response data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
 
