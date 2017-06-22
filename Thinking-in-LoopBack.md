@@ -25,19 +25,22 @@ const example = [
 ]
 ```
 
----
+## Break down the data into resources
+## Outline your API
+## Validate your API
 
-- Define your API
-  - Starting with data
-  - Break down the data into resources
-  - Outline your API
-  - Validate your API
+# Smoke test your API input/output
 - Smoke test IO/ for my API (200) for every url in the spec
   - Define all the required inputs (category slugs, product slugs, example search queries)
   - Write a function that generates tests for each url in the `spec`
   - Run the smoke tests and watch them fail with 404 (this is a list of things to implement)
+
+# Write acceptance tests for your business logic
 - Writing acceptance tests
  - for each smoke test you need an acceptance test
+
+# Implement your business logic
+
 - Implement controllers and unit tests (Test your controller in isolation) - mocking or stubbing the return values
   - Write a failing unit test for a controller
   - Create the Controller for the unit tests with hard coded return values until the unit tests and related smoke tests pass
@@ -45,18 +48,26 @@ const example = [
 - Implement hard coded repos and services
   - Write a failing unit test for repos/services
   - Create the repos/services for the unit tests with hard coded return values until the unit tests pass
+
+# Wire everything together to meet the acceptance criteria
 - Replace hardcoded return values using services / repos (integration test)
     - Services (with connector) for third party
     - Test Service in isolation via unit test
     - Repositories (with DS and connectors)
     - run smoke tests
+
+# Preparing your API for consumption
+- Documentation
+- Public endpoint for the swagger spec (for discovery)
+- more?
+
+# Closing thoughts
 - Congrats, you now have an API that is fully tested (conclusion)
   - takeaways
   - where to go from here
   - tell us what you think at ...
 
 ---
-
 
 ## Resources
 
