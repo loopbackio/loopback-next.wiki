@@ -3,7 +3,7 @@ A `Sequence` controls how an `Application` produces responses for requests by co
 ```js
 app.sequence((sequence, request, response) => {
   const spec = {params: {name: 'string', source: 'query'}};
-  const params = sequence.parseParams(spec);
+  const params = sequence.parseParams(request, spec);
   sequence.send(response, `hello ${params.name}`);
 });
 ```
