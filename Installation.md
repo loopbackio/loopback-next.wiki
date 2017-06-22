@@ -75,4 +75,7 @@ OR:
    node index.js
    ```
 
-See [Quick start](https://github.com/strongloop/loopback-next-quick-start) for more info.
+
+---
+
+[Next](https://github.com/strongloop/loopback-next/wiki/Hello-world)
