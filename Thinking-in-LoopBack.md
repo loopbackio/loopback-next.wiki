@@ -2,6 +2,23 @@ LoopBack is the easiest way to build complex and scalable APIs. It is a core com
 
 LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
 
+# Define your API
+
+## Starting with Data
+
+Start by sketching out some example API response data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
+
+```js
+const example = [
+  {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
+  {name: 'Mouse', price: 32.99, category: '/categories/accessories', available: true, deals: ['30% off', 'free shipping']},
+  {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, deals: ['free shipping']},
+  {name: 'yBook', price: 5999.99, category: '/categories/computers', available: true}
+]
+```
+
+---
+
 - Define your API
   - Starting with data
   - Break down the data into resources
@@ -32,18 +49,6 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 ---
 
-## Starting with Data
-
-Start by sketching out some example API response data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
-
-```js
-const example = [
-  {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
-  {name: 'Mouse', price: 32.99, category: '/categories/accessories', available: true, deals: ['30% off', 'free shipping']},
-  {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, deals: ['free shipping']},
-  {name: 'yBook', price: 5999.99, category: '/categories/computers', available: true}
-]
-```
 
 ## Resources
 
