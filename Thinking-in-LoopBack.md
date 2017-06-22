@@ -2,6 +2,13 @@ LoopBack is the easiest way to build complex and scalable APIs. It is a core com
 
 LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
 
+- [Define your API]
+- [Smoke test your API input/output]
+- [Write acceptance tests for your business logic]
+- [Implement your business logic]
+- [Verify your acceptance criteria against your implementation]
+- [Preparing your API for consumption]
+
 # Define your API
 
 ## Starting with Data
