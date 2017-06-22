@@ -2,12 +2,13 @@ LoopBack is the easiest way to build complex and scalable APIs. It is a core com
 
 LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
 
-- [Define your API]
-- [Smoke test your API input/output]
-- [Write acceptance tests for your business logic]
-- [Implement your business logic]
-- [Wire everything together to meet the acceptance criteria]
-- [Preparing your API for consumption]
+- [Define your API](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#define-your-api)
+- [Smoke test your API input/output](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#smoke-test-your-api)
+- [Write acceptance tests for your business logic](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#write-acceptance-tests-for-your-business-logic)
+- [Implement your business logic](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#implement-your-business-logic)
+- [Wire everything together to meet the acceptance criteria](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#wire-everything-together-to-meet-the-acceptance-criteria)
+- [Preparing your API for consumption](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#preparing-your-api-for-consumption)
+- [Closing thoughts](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#closing-thoughts)
 
 # Define your API
 
