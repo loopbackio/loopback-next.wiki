@@ -1,10 +1,9 @@
 # Persisting Data with Legacy Juggler
 
 ## Installation
-Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` dependency in your application, and import` juggler` from `legacy-juggler-bridge` file as follows:
+Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` dependency in your application, and import` juggler` from it:
 ```javascript
-import {juggler, DataSourceConstructor} from
-'../../node_modules/@loopback/repository/lib6/legacy-juggler-bridge';
+import {juggler, DataSourceConstructor} from '@loopback/repository/';
 ```
 You can then install your favourite connector by saving it as part of your application dependencies. 
 
