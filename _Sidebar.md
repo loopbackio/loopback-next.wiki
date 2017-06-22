@@ -30,11 +30,7 @@ Guides
 - [[Contributing]]
 
 ### References
-- [[Glossary]]
+- [[Examples]]
 - [[FAQ]]
-- [[Tutorials and Examples]]
+- [[Glossary]]
 - [[Upcoming releases]]
-
----
-
-- [[Todo]]
