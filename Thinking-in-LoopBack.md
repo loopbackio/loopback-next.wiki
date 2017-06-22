@@ -1,8 +1,31 @@
 LoopBack is the easiest way to build complex and scalable APIs. It is a core component of various projects at IBM.
 
-The benefit of using LoopBack is that it is more than just a framework. It's the development process and practices it encourages you to follow. Let's walk through some of these best practices by building an API for a catalog of products using LoopBack.
+LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
 
-> LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through some of these guidelines by building an API for a catalog of products using LoopBack.
+- Define your API
+  - Starting with data
+  - Break down the data into resources
+  - Outline your API
+- Build a static version in LoopBack
+  - Scaffold your LB app
+  - Validate your API (using tools provided by LB -- ie. loopback-openapi-validator)
+  - Generate acceptance tests for your API
+  - Run the tests and watch them fail
+- Implement your business logic
+  - Create the Controllers for the tests that failed (hardcode external deps for now)
+  - Test your controller in isolation (introduce mocking/stubbing)
+  - Replace static external deps with real IO
+    - Services (with connector) for third party
+    - Test Service in isolation via unit test
+    - Repositories (with DS and connectors)
+    - Test Repository in isolation via unit test
+    - E2E test everything together via the generated acceptance test, everything should now pass
+- Congrats, you now have an API that is fully tested (conclusion)
+  - takeaways
+  - where to go from here
+  - tell us what you think at ...
+
+---
 
 ## Starting with Data
 
