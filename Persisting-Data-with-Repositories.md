@@ -157,4 +157,84 @@ Update Controller method:
 
 Please See [Testing Your Application](https://github.com/strongloop/loopback-next/wiki/Testing-Your-Application) section in order to set up and write unit, acceptance, and integration tests for your application.
 
+# Persisting Data without Juggler [Using MySQL database]
+LoopBack Next gives you the flexibility to create your own custom Datasources which utilize your own custom connector for your favourite back end database. You can then fine tune your CRUD methods to your liking.
+
+## Steps to create your own concrete DataSource
+1. Implement the `CrudConnector` interface from `@loopback/repository` package. [Here is one way to do it](https://github.com/strongloop/loopback-next-example/blob/validate-repo-without-juggler/services/accountsansjuggler/repositories/account/datasources/mysqlds.ts#L14-#L100)
+2. Implement the `DataSource` interface from `@loopback/repository`. In order to implement the `DataSource` interface, you would need to give it a name, supply your custom connector class created in Step 1), and instantiate it.
+```javascript
+export class MySQLDs implements DataSource {
+  name: 'mysqlDs'
+  connector: MySqlConn
+  settings: Object
+
+  constructor() {
+      this.settings = require('./mysql.json'); //connection configuration
+      this.connector = new MySqlConn(this.settings);
+  }
+}
+```
+3. Extend `CrudRepositoryImpl` class from `@loopback/repository` and supply your custom DataSource and model to it.
+```javascript
+import { CrudRepositoryImpl } from 'loopback-next/packages/repository';
+import { MySQLDs } from './datasources/mysqlds';
+import { Account } from './models/Account';
+
+export class newRepository extends CrudRepositoryImpl<Account, string> {
+  constructor() {
+    let ds = new MySQLDs();
+    super(ds, Account);
+  }
+}
+```
+You can override the functions it provides, which ultimately call on your connector's implementation of them, or write new ones.
+
+## Controller configuration (wire up your new DataSource to your controller)
+This step is essentially the same as [above](https://github.com/strongloop/loopback-next/wiki/Persisting-Data-with-Repositories#controller-configuration), but can also be done as follows using DI:
+1. Bind instance of your repository to a certain key in your application class
+```javascript
+class AccountMicroservice extends Application {
+  private _startTime: Date;
+
+  constructor() {
+    super();
+    const app = this;
+    app.controller(AccountController);
+    app.bind('repositories.account').toClass(accountRepository);
+```
+2. Inject the bound instance into the repository property of your controller. `inject` can be imported from `@loopback/context`.
+```javascript
+export class AccountController {
+  @inject('repositories.account') private repository: newRepository;
+```
+
+## Example custom connector CRUD methods
+Here is an example of a `find` function which uses the node-js `mysql` driver to retrieve all the rows that match a particular filter for a model instance.
+```javascript
+  public find(
+    modelClass: Class<Entity>,
+    filter: Filter,
+    options: Options
+  ): Promise<EntityData[]> {
+    let self = this;
+    let sqlStmt = "SELECT * FROM " + modelClass.name;
+    if (filter.where) {
+      let sql = "?? = ?";
+      let formattedSql = "";
+      for (var key in filter.where) {
+        formattedSql = mysql.format(sql, [key, filter.where[key]]);
+      }
+      sqlStmt += " WHERE " + formattedSql;
+    }
+    debug("Find ", sqlStmt);
+    return new Promise<Account[]>(function(resolve, reject) {
+      self.connection.query(sqlStmt, function(err: any, results: Account[]) {
+        if (err !== null) return reject(err);
+        resolve(results);
+      });
+    });
+  }
+```
+
 
