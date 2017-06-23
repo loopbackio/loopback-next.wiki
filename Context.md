@@ -94,8 +94,7 @@ Other interesting decorators can be used to help give LoopBack hints to addition
 ```js
 class HelloController {
   @get('/greet') // tell LoopBack you want this controller method to be available at the GET /greet route
-  @query.string.name // tell LoopBack you want to accept the name parameter as a string from the query string
-  greet(name) {
+  greet(@query.string.name name) { // tell LoopBack you want to accept the name parameter as a string from the query string
     return `Hello ${name}`;
   }
 }
