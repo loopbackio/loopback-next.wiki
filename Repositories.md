@@ -1,4 +1,4 @@
-# WIP
+See https://github.com/strongloop/loopback-next/tree/master/packages/repository
 
 ---
 
