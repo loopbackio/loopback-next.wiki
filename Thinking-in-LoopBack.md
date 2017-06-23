@@ -12,7 +12,7 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 ## Define your API
 
-###### Start with data
+### Start with data
 
 Sketch out some example API response data.
 
@@ -25,7 +25,7 @@ const products = [
 ];
 ```
 
-###### Break down the data into resources
+### Break down the data into resources
 
 Using the example above, separate the data into individual proper nouns. In our example above we have:
 
@@ -34,83 +34,6 @@ Using the example above, separate the data into individual proper nouns. In our 
  - `Product` - The name, price and other product information
  - `Inventory` - The product availability
  - `Promotion` - Information about promotions on a group of products
-
-### Outline your API
-
-Our API outline is a high level specification of our API that only defines the
-differences of each resources. This allows for us to build patterns and templates
-that keep our implementation and specification free of duplication.
-
-### Resources
-
-This is where we choose how fine or coarse grain our API will be by deciding
-which proper nouns above will be available as Resources. For our API we need
-these resources. The easiest way to figure out which Resources you need is by
-sketching out the URLs (without verbs) for your API.
-
- - `/products?{query}` - search the catalog
- - `/product/{slug}` - get product details
- - `/deals?{query}` - search deals
- - `/product/{slug}` - product details
- - `/categories` - list of categories
- - `/category/{slug}` - category details
- - `/category/{slug}/products?{query}` - searching products in a category
-
-Given these URLs it looks like we need three resources:
-
- - `ProductResource`
- - `DealResource`
- - `CategoryResource`
-
-This is where its useful to determine similarities between our Resources.
-Eg. the `ProductResource` and `DealResource` both have the same URL structure:
-
- - `/{pluralName}?{query}` - search with a query and the resource plural name
- - `/{name}/{slug}` - get details about the resource
-
-
-## Validate your API
-
-# Smoke test your API input/output
-- Smoke test IO/ for my API (200) for every url in the spec
-  - Define all the required inputs (category slugs, product slugs, example search queries)
-  - Write a function that generates tests for each url in the `spec`
-  - Run the smoke tests and watch them fail with 404 (this is a list of things to implement)
-
-# Write acceptance tests for your business logic
-- Writing acceptance tests
- - for each smoke test you need an acceptance test
-
-# Implement your business logic
-
-- Implement controllers and unit tests (Test your controller in isolation) - mocking or stubbing the return values
-  - Write a failing unit test for a controller
-  - Create the Controller for the unit tests with hard coded return values until the unit tests and related smoke tests pass
-  - (introduce spy/stubbing/mocking)
-- Implement hard coded repos and services
-  - Write a failing unit test for repos/services
-  - Create the repos/services for the unit tests with hard coded return values until the unit tests pass
-
-# Wire everything together to meet the acceptance criteria
-- Replace hardcoded return values using services / repos (integration test)
-    - Services (with connector) for third party
-    - Test Service in isolation via unit test
-    - Repositories (with DS and connectors)
-    - run smoke tests
-
-# Preparing your API for consumption
-- Documentation
-- Public endpoint for the swagger spec (for discovery)
-- more?
-
-# Closing thoughts
-- Congrats, you now have an API that is fully tested (conclusion)
-  - takeaways
-  - where to go from here
-  - tell us what you think at ...
-
----
-
 
 In order to reduce duplication in our API implementation, we can define a resource type
 that spells out this pattern.
@@ -247,6 +170,12 @@ const CategoryDetailSchema = Object.assign({}, BaseSchema, {
 });
 ```
 
+### Outline your API
+
+Our API outline is a high level specification of our API that only defines the
+differences of each resources. This allows for us to build patterns and templates
+that keep our implementation and specification free of duplication.
+
 ## Putting together the Pieces
 
 Now that we have our patterns and the unique schemas defined, we can put together
@@ -288,6 +217,41 @@ Object.assign(spec, ProductResource);
 
 The `spec` object above is a fully defined OpenAPI specification that LoopBack
 can now use to build Routes to our Controllers.
+
+### Resources
+
+This is where we choose how fine or coarse grain our API will be by deciding
+which proper nouns above will be available as Resources. For our API we need
+these resources. The easiest way to figure out which Resources you need is by
+sketching out the URLs (without verbs) for your API.
+
+ - `/products?{query}` - search the catalog
+ - `/product/{slug}` - get product details
+ - `/deals?{query}` - search deals
+ - `/product/{slug}` - product details
+ - `/categories` - list of categories
+ - `/category/{slug}` - category details
+ - `/category/{slug}/products?{query}` - searching products in a category
+
+Given these URLs it looks like we need three resources:
+
+ - `ProductResource`
+ - `DealResource`
+ - `CategoryResource`
+
+This is where its useful to determine similarities between our Resources.
+Eg. the `ProductResource` and `DealResource` both have the same URL structure:
+
+ - `/{pluralName}?{query}` - search with a query and the resource plural name
+ - `/{name}/{slug}` - get details about the resource
+
+## Validate your API
+
+# Smoke test your API input/output
+- Smoke test IO/ for my API (200) for every url in the spec
+  - Define all the required inputs (category slugs, product slugs, example search queries)
+  - Write a function that generates tests for each url in the `spec`
+  - Run the smoke tests and watch them fail with 404 (this is a list of things to implement)
 
 ## Validating the API Specification
 
@@ -364,7 +328,20 @@ You should see many failures:
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
-## Implementing the API
+# Write acceptance tests for your business logic
+- Writing acceptance tests
+ - for each smoke test you need an acceptance test
+
+# Implement your business logic
+
+- Implement controllers and unit tests (Test your controller in isolation) - mocking or stubbing the return values
+  - Write a failing unit test for a controller
+  - Create the Controller for the unit tests with hard coded return values until the unit tests and related smoke tests pass
+  - (introduce spy/stubbing/mocking)
+- Implement hard coded repos and services
+  - Write a failing unit test for repos/services
+  - Create the repos/services for the unit tests with hard coded return values until the unit tests pass
+
 
 > Open up `test/acceptance/generated/searchable-resource.js` to see how the tests will be run.
 
@@ -397,6 +374,8 @@ class ProductController {
   }
 }
 ```
+
+
 
 ## Introducing Dependency Injection
 
@@ -465,3 +444,27 @@ describe('ProductController', () => {
  - write failing controller unit tests
  - make them pass by implementing controller methods
  - customize your sequence to add app wide functionality
+
+# Wire everything together to meet the acceptance criteria
+- Replace hardcoded return values using services / repos (integration test)
+    - Services (with connector) for third party
+    - Test Service in isolation via unit test
+    - Repositories (with DS and connectors)
+    - run smoke tests
+
+# Preparing your API for consumption
+- Documentation
+- Public endpoint for the swagger spec (for discovery)
+- more?
+
+# Closing thoughts
+- Congrats, you now have an API that is fully tested (conclusion)
+  - takeaways
+  - where to go from here
+  - tell us what you think at ...
+
+---
+
+
+
+## Implementing the API
