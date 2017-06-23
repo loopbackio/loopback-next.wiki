@@ -17,10 +17,19 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 Start by sketching out some example API response data.
 
 ```js
-const example = [
-  {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
-  {name: 'Mouse', price: 32.99, category: '/categories/accessories', available: true, deals: ['30% off', 'free shipping']},
-  {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, deals: ['free shipping']},
+const example = [{
+  name: 'Headphones',
+  price: 29.99,
+  category: '/categories/accessories',
+  available: true,
+  promotions: ['50% off', 'free shipping']
+}, {
+  name: 'Mouse',
+  price: 32.99,
+  category: '/categories/accessories',
+  available: true,
+  promotions: ['30% off', 'free shipping']
+}, {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, deals: ['free shipping']},
   {name: 'yBook', price: 5999.99, category: '/categories/computers', available: true}
 ]
 ```
