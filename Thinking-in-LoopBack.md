@@ -14,7 +14,9 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 ### Starting with Data
 
-Start by sketching out some example API response data. This should be an example that combines several sources of data. Eg. multiple services, database tables, etc.
+Start by sketching out some example API response data.
+
+>Should combine several sources of data (multiple services, database tables, etc).
 
 ```js
 const example = [
