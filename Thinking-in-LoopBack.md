@@ -25,7 +25,7 @@ const products = [
 ];
 ```
 
-### Break down the data into resources
+###### Break down the data into resources
 
 Using the example above, separate the data into individual proper nouns. In our example above we have:
 
