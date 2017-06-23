@@ -12,7 +12,7 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 ## Define your API
 
-### Start with data
+###### Start with data
 
 Sketch out some example API response data.
 
