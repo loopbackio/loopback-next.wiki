@@ -16,8 +16,6 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 Start by sketching out some example API response data.
 
->Should combine several sources of data (multiple services, database tables, etc).
-
 ```js
 const example = [
   {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
