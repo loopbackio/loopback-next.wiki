@@ -1,4 +1,6 @@
-(This page is WIP since component PR and Auth PR are WIP)
+This page is WIP until the following PRs land:
+- https://github.com/strongloop/loopback-next/pull/359
+- https://github.com/strongloop/loopback-next/pull/381
 
 A `component` provides LoopBack `Application` a set of `Controllers` and `Providers`.
 
