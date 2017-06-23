@@ -25,7 +25,7 @@ const products = [
 ];
 ```
 
-## Break down the data into resources
+### Break down the data into resources
 
 Using the example above, separate the data into individual proper nouns. In our example above we have:
 
@@ -35,7 +35,7 @@ Using the example above, separate the data into individual proper nouns. In our 
  - `Inventory` - The product availability
  - `Promotion` - Information about promotions on a group of products
 
-## Outline your API
+### Outline your API
 
 Our API outline is a high level specification of our API that only defines the
 differences of each resources. This allows for us to build patterns and templates
