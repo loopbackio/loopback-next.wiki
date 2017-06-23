@@ -33,14 +33,14 @@ const products = [
     promotions: ['30% off', 'free shipping']
   },
   {
-    name: 'Phone',
+    name: 'yPhone',
     price: 299.99,
     category: '/categories/phones',
     available: true,
     promotions: ['free shipping']
   },
   {
-    name: 'Laptop',
+    name: 'yBook',
     price: 5999.99,
     category: '/categories/computers',
     available: true
