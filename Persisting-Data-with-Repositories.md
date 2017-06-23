@@ -155,4 +155,6 @@ Update Controller method:
 }
 ```
 
+Please See [Testing Your Application](https://github.com/strongloop/loopback-next/wiki/Testing-Your-Application) section in order to set up and write unit, acceptance, and integration tests for your application.
+
 
