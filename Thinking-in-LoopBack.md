@@ -462,9 +462,3 @@ describe('ProductController', () => {
   - takeaways
   - where to go from here
   - tell us what you think at ...
-
----
-
-
-
-## Implementing the API
