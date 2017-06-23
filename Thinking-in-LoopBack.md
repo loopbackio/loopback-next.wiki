@@ -48,6 +48,16 @@ const products = [
 ];
 ```
 
+## Break down the data into resources
+
+Using the example above, separate the data into individual proper nouns. In our example above we have:
+
+ - `CatalogItem` - The object in the array above
+ - `Category` - Has a URL, and more information about the category
+ - `Product` - The name, price and other product information
+ - `Inventory` - The product availability
+ - `Promotion` - Information about promotions on a group of products
+
 ## Outline your API
 
 Our API outline is a high level specification of our API that only defines the
@@ -81,15 +91,6 @@ Eg. the `ProductResource` and `DealResource` both have the same URL structure:
  - `/{pluralName}?{query}` - search with a query and the resource plural name
  - `/{name}/{slug}` - get details about the resource
 
-## Break down the data into resources
-
-Using the example above, separate the data into individual proper nouns. In our example above we have:
-
- - `CatalogItem` - The object in the array above
- - `Category` - Has a URL, and more information about the category
- - `Product` - The name, price and other product information
- - `Inventory` - The product availability
- - `Promotion` - Information about promotions on a group of products
 
 ## Validate your API
 
