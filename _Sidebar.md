@@ -25,6 +25,7 @@ Guides
 - [[Context (Advanced)]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
+- [[Migrating from LB3 to LB4]]
 
 ### Community
 - [[Contributing]]
