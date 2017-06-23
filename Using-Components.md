@@ -55,11 +55,9 @@ class MyController {
 An example of `Provider` in LoopBack can be AuthenticationProvider. (TODO: below example shows only mock strategy, since there is no end-to-end test case yet in loopback-next showing how end user can use Providers)
 
 ```js
-    let myAuthProvider: Provider<AuthenticateFn>;
-    let strategy: MockStrategy;
-    strategy = new MockStrategy();
-    strategy.setMockUser(mockUser);
-    myAuthProvider = new AuthenticationProvider(strategy);
+      class MyProvider {
+        value() { return 'myValue'; }
+      }
 ``` 
 
 Tying it all together by using above Controller and Provider to create a `Component` and use it for the `Application`
@@ -67,7 +65,7 @@ Tying it all together by using above Controller and Provider to create a `Compon
 ```js
       const myComponent: Component = {
         controllers: [MyController],
-        Providers: {[authentication.provider] : myAuthProvider}
+        Providers: {[example.provider] : MyProvider}
       };
       const myApp = new Application({components: [myComponent]})
 ```
