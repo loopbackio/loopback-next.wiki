@@ -25,6 +25,39 @@ const example = [
 ]
 ```
 
+## Outline your API
+
+Our API outline is a high level specification of our API that only defines the
+differences of each resources. This allows for us to build patterns and templates
+that keep our implementation and specification free of duplication.
+
+### Resources
+
+This is where we choose how fine or coarse grain our API will be by deciding
+which proper nouns above will be available as Resources. For our API we need
+these resources. The easiest way to figure out which Resources you need is by
+sketching out the URLs (without verbs) for your API.
+
+ - `/products?{query}` - search the catalog
+ - `/product/{slug}` - get product details
+ - `/deals?{query}` - search deals
+ - `/product/{slug}` - product details
+ - `/categories` - list of categories
+ - `/category/{slug}` - category details
+ - `/category/{slug}/products?{query}` - searching products in a category
+
+Given these URLs it looks like we need three resources:
+
+ - `ProductResource`
+ - `DealResource`
+ - `CategoryResource`
+
+This is where its useful to determine similarities between our Resources.
+Eg. the `ProductResource` and `DealResource` both have the same URL structure:
+
+ - `/{pluralName}?{query}` - search with a query and the resource plural name
+ - `/{name}/{slug}` - get details about the resource
+
 ## Break down the data into resources
 
 Using the example above, separate the data into individual proper nouns. In our example above we have:
@@ -34,12 +67,6 @@ Using the example above, separate the data into individual proper nouns. In our 
  - `Product` - The name, price and other product information
  - `Inventory` - The product availability
  - `Promotion` - Information about promotions on a group of products
-
-## Outline your API
-
-Our API outline is a high level specification of our API that only defines the
-differences of each resources. This allows for us to build patterns and templates
-that keep our implementation and specification free of duplication.
 
 ## Validate your API
 
@@ -83,39 +110,6 @@ that keep our implementation and specification free of duplication.
 
 ---
 
-
-## API Outlining
-
-Our API outline is a high level specification of our API that only defines the
-differences of each resources. This allows for us to build patterns and templates
-that keep our implementation and specification free of duplication.
-
-## Resources
-
-This is where we choose how fine or coarse grain our API will be by deciding
-which proper nouns above will be available as Resources. For our API we need
-these resources. The easiest way to figure out which Resources you need is by
-sketching out the URLs (without verbs) for your API.
-
- - `/products?{query}` - search the catalog
- - `/product/{slug}` - get product details
- - `/deals?{query}` - search deals
- - `/product/{slug}` - product details
- - `/categories` - list of categories
- - `/category/{slug}` - category details
- - `/category/{slug}/products?{query}` - searching products in a category
-
-Given these URLs it looks like we need three resources:
-
- - `ProductResource`
- - `DealResource`
- - `CategoryResource`
-
-This is where its useful to determine similarities between our Resources.
-Eg. the `ProductResource` and `DealResource` both have the same URL structure:
-
- - `/{pluralName}?{query}` - search with a query and the resource plural name
- - `/{name}/{slug}` - get details about the resource
 
 In order to reduce duplication in our API implementation, we can define a resource type
 that spells out this pattern.
