@@ -25,7 +25,7 @@ const products = [
 
 ### Break down the data into resources
 Using the example above, separate the data into individual proper nouns:
-- `CatalogItem` - The object in the array above
+- `CatalogItem` - Each object in the array above
 - `Category` - Has a URL, and more information about the category
 - `Product` - The name, price and other product information
 - `Inventory` - The product availability
@@ -36,8 +36,6 @@ Using the example above, separate the data into individual proper nouns:
 Our API outline is a high level specification of our API that only defines the
 differences of each resources. This allows for us to build patterns and templates
 that keep our implementation and specification free of duplication.
-
-
 
 ### Resources
 
