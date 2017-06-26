@@ -31,11 +31,6 @@ Using the example above, separate the data into individual proper nouns:
 - `Inventory` - The product availability
 - `Deals` - Information about promotions on a group of products
 
-### Outline your API
-
-Our API outline is a high level specification of our API that only defines the
-differences of each resources. This allows for us to build patterns and templates
-that keep our implementation and specification free of duplication.
 
 ### Resources
 
@@ -241,6 +236,11 @@ Object.assign(spec, ProductResource);
 
 The `spec` object above is a fully defined OpenAPI specification that LoopBack
 can now use to build Routes to our Controllers.
+### Outline your API
+
+Our API outline is a high level specification of our API that only defines the
+differences of each resources. This allows for us to build patterns and templates
+that keep our implementation and specification free of duplication.
 
 
 ## Validate your API
