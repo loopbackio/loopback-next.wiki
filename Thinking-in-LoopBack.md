@@ -176,6 +176,32 @@ const CategoryDetailSchema = Object.assign({}, BaseSchema, {
 });
 ```
 
+### Resources
+
+This is where we choose how fine or coarse grain our API will be by deciding
+which proper nouns above will be available as Resources. For our API we need
+these resources. The easiest way to figure out which Resources you need is by
+sketching out the URLs (without verbs) for your API.
+
+ - `/products?{query}` - search the catalog
+ - `/product/{slug}` - get product details
+ - `/deals?{query}` - search deals
+ - `/product/{slug}` - product details
+ - `/categories` - list of categories
+ - `/category/{slug}` - category details
+ - `/category/{slug}/products?{query}` - searching products in a category
+
+Given these URLs it looks like we need three resources:
+
+ - `ProductResource`
+ - `DealResource`
+ - `CategoryResource`
+
+This is where its useful to determine similarities between our Resources.
+Eg. the `ProductResource` and `DealResource` both have the same URL structure:
+
+ - `/{pluralName}?{query}` - search with a query and the resource plural name
+ - `/{name}/{slug}` - get details about the resource
 
 ## Putting together the Pieces
 
@@ -219,32 +245,6 @@ Object.assign(spec, ProductResource);
 The `spec` object above is a fully defined OpenAPI specification that LoopBack
 can now use to build Routes to our Controllers.
 
-### Resources
-
-This is where we choose how fine or coarse grain our API will be by deciding
-which proper nouns above will be available as Resources. For our API we need
-these resources. The easiest way to figure out which Resources you need is by
-sketching out the URLs (without verbs) for your API.
-
- - `/products?{query}` - search the catalog
- - `/product/{slug}` - get product details
- - `/deals?{query}` - search deals
- - `/product/{slug}` - product details
- - `/categories` - list of categories
- - `/category/{slug}` - category details
- - `/category/{slug}/products?{query}` - searching products in a category
-
-Given these URLs it looks like we need three resources:
-
- - `ProductResource`
- - `DealResource`
- - `CategoryResource`
-
-This is where its useful to determine similarities between our Resources.
-Eg. the `ProductResource` and `DealResource` both have the same URL structure:
-
- - `/{pluralName}?{query}` - search with a query and the resource plural name
- - `/{name}/{slug}` - get details about the resource
 
 ## Validate your API
 
