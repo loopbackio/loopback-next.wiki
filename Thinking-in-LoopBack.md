@@ -41,6 +41,34 @@ Using the example above, separate the data into individual proper nouns. In our 
  - `Inventory` - The product availability
  - `Promotion` - Information about promotions on a group of products
 
+### Resources
+
+This is where we choose how fine or coarse grain our API will be by deciding
+which proper nouns above will be available as Resources. For our API we need
+these resources. The easiest way to figure out which Resources you need is by
+sketching out the URLs (without verbs) for your API.
+
+ - `/products?{query}` - search the catalog
+ - `/product/{slug}` - get product details
+ - `/deals?{query}` - search deals
+ - `/product/{slug}` - product details
+ - `/categories` - list of categories
+ - `/category/{slug}` - category details
+ - `/category/{slug}/products?{query}` - searching products in a category
+
+Given these URLs it looks like we need three resources:
+
+ - `ProductResource`
+ - `DealResource`
+ - `CategoryResource`
+
+This is where its useful to determine similarities between our Resources.
+Eg. the `ProductResource` and `DealResource` both have the same URL structure:
+
+ - `/{pluralName}?{query}` - search with a query and the resource plural name
+ - `/{name}/{slug}` - get details about the resource
+
+
 In order to reduce duplication in our API implementation, we can define a resource type
 that spells out this pattern.
 
@@ -175,33 +203,6 @@ const CategoryDetailSchema = Object.assign({}, BaseSchema, {
   }
 });
 ```
-
-### Resources
-
-This is where we choose how fine or coarse grain our API will be by deciding
-which proper nouns above will be available as Resources. For our API we need
-these resources. The easiest way to figure out which Resources you need is by
-sketching out the URLs (without verbs) for your API.
-
- - `/products?{query}` - search the catalog
- - `/product/{slug}` - get product details
- - `/deals?{query}` - search deals
- - `/product/{slug}` - product details
- - `/categories` - list of categories
- - `/category/{slug}` - category details
- - `/category/{slug}/products?{query}` - searching products in a category
-
-Given these URLs it looks like we need three resources:
-
- - `ProductResource`
- - `DealResource`
- - `CategoryResource`
-
-This is where its useful to determine similarities between our Resources.
-Eg. the `ProductResource` and `DealResource` both have the same URL structure:
-
- - `/{pluralName}?{query}` - search with a query and the resource plural name
- - `/{name}/{slug}` - get details about the resource
 
 ## Putting together the Pieces
 
