@@ -31,9 +31,6 @@ Using the example above, separate the data into individual proper nouns:
 - `Inventory` - The product availability
 - `Deals` - Information about promotions on a group of products
 
-
-### Resources
-
 This is where we choose how fine or coarse grain our API will be by deciding
 which proper nouns above will be available as Resources. For our API we need
 these resources. The easiest way to figure out which Resources you need is by
