@@ -25,6 +25,12 @@ const products = [
 ];
 ```
 
+### Outline your API
+
+Our API outline is a high level specification of our API that only defines the
+differences of each resources. This allows for us to build patterns and templates
+that keep our implementation and specification free of duplication.
+
 ### Break down the data into resources
 
 Using the example above, separate the data into individual proper nouns. In our example above we have:
@@ -170,11 +176,6 @@ const CategoryDetailSchema = Object.assign({}, BaseSchema, {
 });
 ```
 
-### Outline your API
-
-Our API outline is a high level specification of our API that only defines the
-differences of each resources. This allows for us to build patterns and templates
-that keep our implementation and specification free of duplication.
 
 ## Putting together the Pieces
 
