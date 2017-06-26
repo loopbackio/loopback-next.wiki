@@ -82,7 +82,7 @@ class MySequence extends Sequence {
   }
   async run(request, response) {
     this.log('before request');
-    await this.super.run(request, response);
+    await super.run(request, response);
     this.log('after request');
   }
 }
