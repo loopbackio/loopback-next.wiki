@@ -12,7 +12,9 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 
 ## Define your API
 
-Start by sketching out some example API response data.
+### Start with data
+
+Sketch out some example API response data:
 
 ```js
 const products = [
