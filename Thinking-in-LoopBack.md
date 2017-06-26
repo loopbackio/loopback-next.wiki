@@ -51,11 +51,12 @@ This is where it's useful to determine similarities between our Resources (eg. t
  - `/{pluralName}?{query}` - search with a query and the resource plural name
  - `/{name}/{slug}` - get details about the resource
 
-In order to reduce duplication in our API implementation, we can define a resource type that spells out this pattern:
+### Using patterns to reduce duplication
+To promote reusablility in our API implementation, we can define a resource types with the following patterns:
 ```js
 const SearchableResource = (resource) => {{
   paths: {
-    `/${resource.searchPath}`: {
+    `/${resource.searchPath}`: { // pattern
       get: {
         'x-operation-name': 'search',
         'x-controller-name': resource.controller,
@@ -73,7 +74,7 @@ const SearchableResource = (resource) => {{
         }
       }
     },
-    `/${resource.path}/{slug}`: {
+    `/${resource.path}/{slug}`: { // pattern
       get: {
         'x-operation-name': 'getDetails',
         'x-controller-name': resource.controller,
@@ -94,7 +95,7 @@ const SearchableResource = (resource) => {{
 }};
 ```
 
-Now that we have a re-usable resource we need to define the unique aspects of each actual Resource:
+Now that we have a reusable resource we need to define the unique aspects of each actual Resource:
 
 ```js
 const BaseSchema = {
