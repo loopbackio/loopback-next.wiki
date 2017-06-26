@@ -13,17 +13,23 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 ## Define your API
 
 ### Start with data
-
 Sketch out some example API response data:
-
 ```js
 const products = [
-  {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, promotions: ['50% off', 'free shipping']},
-  {name: 'Mouse', price: 32.99, category: '/categories/accessories', available: true, promotions: ['30% off', 'free shipping']},
-  {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, promotions: ['free shipping']},
+  {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
+  {name: 'Mouse', price: 32.99, category: '/categories/accessories', available: true, deals: ['30% off', 'free shipping']},
+  {name: 'yPhone', price: 299.99, category: '/categories/phones', available: true, deals: ['free shipping']},
   {name: 'yBook', price: 5999.99, category: '/categories/computers', available: true}
 ];
 ```
+
+### Break down the data into resources
+Using the example above, separate the data into individual proper nouns. In our example above we have:
+- `CatalogItem` - The object in the array above
+- `Category` - Has a URL, and more information about the category
+- `Product` - The name, price and other product information
+- `Inventory` - The product availability
+- `Deals` - Information about promotions on a group of products
 
 ### Outline your API
 
@@ -31,15 +37,7 @@ Our API outline is a high level specification of our API that only defines the
 differences of each resources. This allows for us to build patterns and templates
 that keep our implementation and specification free of duplication.
 
-### Break down the data into resources
 
-Using the example above, separate the data into individual proper nouns. In our example above we have:
-
- - `CatalogItem` - The object in the array above
- - `Category` - Has a URL, and more information about the category
- - `Product` - The name, price and other product information
- - `Inventory` - The product availability
- - `Promotion` - Information about promotions on a group of products
 
 ### Resources
 
