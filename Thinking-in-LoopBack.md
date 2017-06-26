@@ -23,13 +23,14 @@ const products = [
 ];
 ```
 
-### Break down the data into resources
 Using the example above, separate the data into individual proper nouns:
 - `CatalogItem` - Each object in the array above
 - `Category` - Has a URL, and more information about the category
 - `Product` - The name, price and other product information
 - `Inventory` - The product availability
 - `Deals` - Information about promotions on a group of products
+
+### Outline the API
 
 This is where we choose how fine or coarse grain our API will be by deciding
 which proper nouns above will be available as Resources. For our API we need
@@ -43,6 +44,9 @@ sketching out the URLs (without verbs) for your API.
  - `/categories` - list of categories
  - `/category/{slug}` - category details
  - `/category/{slug}/products?{query}` - searching products in a category
+
+### Break down the data into resources
+
 
 Given these URLs it looks like we need three resources:
 
