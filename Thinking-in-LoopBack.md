@@ -24,7 +24,7 @@ const products = [
 ```
 
 ### Break down the data into resources
-Using the example above, separate the data into individual proper nouns. In our example above we have:
+Using the example above, separate the data into individual proper nouns:
 - `CatalogItem` - The object in the array above
 - `Category` - Has a URL, and more information about the category
 - `Product` - The name, price and other product information
