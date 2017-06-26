@@ -31,12 +31,7 @@ Using the example above, separate the data into individual proper nouns:
 - `Deals` - Information about promotions on a group of products
 
 ### Outline the API
-
-This is where we choose how fine or coarse grain our API will be by deciding
-which proper nouns above will be available as Resources. For our API we need
-these resources. The easiest way to figure out which Resources you need is by
-sketching out the URLs (without verbs) for your API.
-
+This is where we choose how fine or coarse grain our API will be by deciding which proper nouns above will be available as Resources. The easiest way to figure out which Resources are needed is by sketching out the URLs (without verbs) for your API:
  - `/products?{query}` - search the catalog
  - `/product/{slug}` - get product details
  - `/deals?{query}` - search deals
@@ -46,24 +41,17 @@ sketching out the URLs (without verbs) for your API.
  - `/category/{slug}/products?{query}` - searching products in a category
 
 ### Break down the data into resources
-
-
 Given these URLs it looks like we need three resources:
-
  - `ProductResource`
  - `DealResource`
  - `CategoryResource`
 
-This is where its useful to determine similarities between our Resources.
-Eg. the `ProductResource` and `DealResource` both have the same URL structure:
+This is where it's useful to determine similarities between our Resources (eg. the `ProductResource` and `DealResource` both have the same URL structure):
 
  - `/{pluralName}?{query}` - search with a query and the resource plural name
  - `/{name}/{slug}` - get details about the resource
 
-
-In order to reduce duplication in our API implementation, we can define a resource type
-that spells out this pattern.
-
+In order to reduce duplication in our API implementation, we can define a resource type that spells out this pattern:
 ```js
 const SearchableResource = (resource) => {{
   paths: {
