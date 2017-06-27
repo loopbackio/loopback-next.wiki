@@ -70,9 +70,9 @@ OR:
     ```
     tsc index.ts
     ``` 
-1. Run the compiled JavaScript output file by enerting this command:
+1. Run the compiled JavaScript output file by entering this command:
    ```
-   node index.js
+   node index.js # world
    ```
 
 
