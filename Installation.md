@@ -26,7 +26,7 @@ app.get('hello').then(value => {
 Then run `index.js`:
 
 ```shell
-node index.js // world
+node index.js # world
 ```
 
 ## TypeScript project
