@@ -26,7 +26,7 @@ app.get('hello').then(value => {
 Then run `index.js`:
 
 ```shell
-node index.js # world
+node index.js # you should see `world`
 ```
 
 ## TypeScript project
@@ -62,7 +62,7 @@ Then run `index.ts`.  Do one of the following:
     ```
 1. Run the app:
     ```
-    ts-node index.ts
+    ts-node index.ts # you should see `world`
     ```
 
 OR:
@@ -72,10 +72,8 @@ OR:
     ``` 
 1. Run the compiled JavaScript output file by entering this command:
    ```
-   node index.js
+   node index.js # you should see `world`
    ```
-
-In all cases, you should see `world` as the result of you command.
 
 ---
 
