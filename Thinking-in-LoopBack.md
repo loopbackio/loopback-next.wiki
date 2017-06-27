@@ -32,13 +32,12 @@ Using the example above, separate the data into individual proper nouns:
 
 ### Outline the API
 This is where we choose how fine or coarse grain our API will be by deciding which proper nouns above will be available as Resources. The easiest way to figure out which Resources are needed is by sketching out the URLs (without verbs) for your API:
- - `/products?{query}` - search the catalog
- - `/product/{slug}` - get product details
- - `/deals?{query}` - search deals
- - `/product/{slug}` - product details
- - `/categories` - list of categories
- - `/category/{slug}` - category details
- - `/category/{slug}/products?{query}` - searching products in a category
+ - `/products?{query}` - Search for products in the catalog
+ - `/product/{slug}` - Get the details for a particular product
+ - `/deals?{query}` - Search for deals
+ - `/categories` - List all categories
+ - `/category/{slug}` - Get the details for a particular category
+ - `/category/{slug}/products?{query}` - Search for products in a particular category
 
 ### Break down the data into resources
 Given these URLs it looks like we need three resources:
