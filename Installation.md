@@ -62,7 +62,7 @@ Then run `index.ts`.  Do one of the following:
     ```
 1. Run the app:
     ```
-    ts-node index.ts # world
+    ts-node index.ts
     ```
 
 OR:
@@ -72,9 +72,10 @@ OR:
     ``` 
 1. Run the compiled JavaScript output file by entering this command:
    ```
-   node index.js # world
+   node index.js
    ```
 
+In all cases, you should see `world` as the result of you command.
 
 ---
 
