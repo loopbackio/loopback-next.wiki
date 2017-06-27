@@ -1,19 +1,20 @@
-A `Sequence` controls how an `Application` produces responses for requests by composing Actions and Elements. 
+A `Sequence` is a stateless grouping of Actions that allow you to control how an `Application` produces responses for requests.
 
 ```js
-app.sequence((sequence, request, response) => {
+app.handler((sequence, request, response) => {
   const spec = {params: {name: 'string', source: 'query'}};
   const params = sequence.parseParams(request, spec);
   sequence.send(response, `hello ${params.name}`);
 });
 ```
 
-This is an example `Sequence` that responds to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
+In this example, we define a `handler` function that uses the `Sequence` to respond to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
 
-`Sequences` can also be implemented as classes that extend the default `Sequence` class.
+The handler function and `Sequence` can also be implemented as a combined class.
 
 ```js
 class MySequence extends Sequence {
+  // this is the same as using `app.handler(run)`
   run(request, response) {
     const spec = {params: {name: {type: 'string', in: 'query'}}};
     const params = this.parseParams(request, spec);
