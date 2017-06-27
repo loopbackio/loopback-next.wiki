@@ -62,7 +62,7 @@ Then run `index.ts`.  Do one of the following:
     ```
 1. Run the app:
     ```
-    ts-node index.ts // world
+    ts-node index.ts # world
     ```
 
 OR:
