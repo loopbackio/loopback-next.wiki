@@ -27,7 +27,15 @@ The example below defines a `Route` that will be matched for `GET /`. When the `
 ```js
 const app = new Application();
 
-const spec = {params: {name: 'string', source: 'query'}};
+const spec = {
+  parameters: [{name: 'name', in: 'query', type: 'string'},
+  responses: {
+    '200': {
+      description: 'greeting text',
+      schema: {type: 'string'},
+    }
+  }
+};
 const route = new Route('get', '/', spec, greet);
 app.route(route);
 
@@ -44,8 +52,13 @@ const spec = {
   paths: {
     '/': {
       get: {
-        params: {name: 'string', source: 'query'},
-        'x-operation': greet
+        parameters: [{name: 'name', in: 'query', type: 'string'},
+        responses: {
+          '200': {
+            description: 'greeting text',
+            schema: {type: 'string'},
+          }
+        }
       }
     }
   }
