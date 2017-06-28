@@ -55,9 +55,9 @@ This is where it's useful to determine similarities between our Resources (eg. t
 ### Using patterns to reduce duplication
 To promote reusablility in our API implementation, we can define a resource types with the following patterns:
 ```js
-const SearchableResource = (resource) => {{
+const SearchableResource = (resource) => ({
   paths: {
-    `/${resource.searchPath}`: { // pattern
+    [`/${resource.searchPath}`]: { // pattern
       get: {
         'x-operation-name': 'search',
         'x-controller-name': resource.controller,
@@ -75,7 +75,7 @@ const SearchableResource = (resource) => {{
         }
       }
     },
-    `/${resource.path}/{slug}`: { // pattern
+    [`/${resource.path}/{slug}`]: { // pattern
       get: {
         'x-operation-name': 'getDetails',
         'x-controller-name': resource.controller,
@@ -93,7 +93,7 @@ const SearchableResource = (resource) => {{
       }
     }
   }
-}};
+});
 ```
 
 Now that we have a reusable resource we need to define the unique aspects of each actual Resource:
