@@ -28,7 +28,7 @@ The example below defines a `Route` that will be matched for `GET /`. When the `
 const app = new Application();
 
 const spec = {
-  parameters: [{name: 'name', in: 'query', type: 'string'},
+  parameters: [{name: 'name', in: 'query', type: 'string'}],
   responses: {
     '200': {
       description: 'greeting text',
