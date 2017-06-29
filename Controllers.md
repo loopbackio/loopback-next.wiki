@@ -21,10 +21,15 @@ class MyController {
 
 # Routing to Controllers
 
-There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
+This is a basic API Specification used in the following examples.
 
 ```js
 const spec = {params: {name: 'name', type: 'string', source: 'query'}};
+```
+
+There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
+
+```js
 app.route('/greet', spec, MyController, 'greet');
 ```
 
@@ -32,7 +37,7 @@ Decorators allow you to annotate your Controller methods with routing metadata, 
 
 ```js
 class MyController {
-  @get('/greet', {params: {name: 'string', source: 'query'}})
+  @get('/greet', spec)
   greet(name) {
   }
 }
