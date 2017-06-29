@@ -35,4 +35,5 @@ Guides
 - [[Examples]]
 - [[FAQ]]
 - [[Glossary]]
+- [[Meeting notes]]
 - [[Upcoming releases]]
