@@ -1,6 +1,7 @@
 # Jun 29, 2017
 - Unblock @bajtos on findRoute design issues (parsing pathParams + route are coupled)
-- Discussed whether to decompose findRoute, ended up with passing in ParsedRequest into the sequence (parsing earlier on to normalize the request input
+  - Discussed whether to decompose findRoute, ended up with passing in ParsedRequest into the sequence (parsing earlier on to normalize the request input
+  - See https://github.com/strongloop/loopback-next/issues/400#issuecomment-312016873
 - Unblocked @mahesh on when to run api doc generation (prepublish instead of in build)
 
 # June 01, 2017
