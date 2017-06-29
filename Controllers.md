@@ -19,8 +19,6 @@ class MyController {
 }
 ```
 
-You should use Controllers to group related functionality into a single class.
-
 # Routing to Controllers
 
 There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
