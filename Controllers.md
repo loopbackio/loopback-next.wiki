@@ -24,7 +24,8 @@ class MyController {
 There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
 
 ```js
-app.route('/greet', {params: {name: 'string', source: 'query'}}, MyController, 'greet');
+const spec = {params: {name: 'name', type: 'string', source: 'query'}};
+app.route('/greet', spec, MyController, 'greet');
 ```
 
 Decorators allow you to annotate your Controller methods with routing metadata, so LoopBack can call the `app.route()` function for you.
