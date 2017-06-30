@@ -52,6 +52,7 @@ const spec = {
   paths: {
     '/': {
       get: {
+        'x-operation': greet,
         parameters: [{name: 'name', in: 'query', type: 'string'}],
         responses: {
           '200': {
