@@ -24,13 +24,13 @@ class MyController {
 This is a basic API Specification used in the following examples.
 
 ```js
-const spec = {params: {name: 'name', type: 'string', source: 'query'}};
+const spec = {parameters: [{name: 'name', type: 'string', in: 'query'}]};
 ```
 
 There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
 
 ```js
-app.route('/greet', spec, MyController, 'greet');
+app.route('get', '/greet', spec, MyController, 'greet');
 ```
 
 Decorators allow you to annotate your Controller methods with routing metadata, so LoopBack can call the `app.route()` function for you.
@@ -53,7 +53,9 @@ app.api({
   paths: {
     '/greet': {
       get: {
-        params: {name: 'string', source: 'query'}
+        parameters: [
+          {name: 'string', type: 'string', in: 'query'}
+        ],
         'x-operation-name': 'greet',
         'x-controller': 'MyController'
       }
@@ -71,7 +73,9 @@ The `@api` decorator allows you to annotate your Controller with a specification
   paths: {
     '/greet': {
       get: {
-        params: {name: 'string', source: 'query'}
+        parameters: [
+          {name: 'string', type: 'string', in: 'query'}
+        ],
         'x-operation-name': 'greet',
         'x-controller': 'MyController'
       }
