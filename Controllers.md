@@ -110,10 +110,6 @@ class HelloController {
 - `@post('/messages')` creates the `Route` for the Operation using `app.route()`.
 - `@param.query.number` adds a `number` param with a source of `query`.
 
-> Change above example to use @inject instead, ie. store some messages in app.bind('message').to('something');
->
-> Then we can talk about Context next.
-
 ---
 
 [Prev](https://github.com/strongloop/loopback-next/wiki/Routes) | [Next](https://github.com/strongloop/loopback-next/wiki/Context)
