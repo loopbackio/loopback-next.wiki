@@ -1,4 +1,4 @@
-**Action**: TBD
+**Action**: JavaScript functions that only accept or return Elements. Since the input of one action (an Element) is the output of another action (Element) they are easily composed. 
 
 **API specification**: An [OpenAPI](https://www.openapis.org) document containing metadata (verbs, paths, headers, etc) a client needs to make a valid request to the API. For more information, see [[API specification]].
 
@@ -13,6 +13,8 @@
 **Controller**: The implementation of API endpoints. For more information, see [[Controller]].
 
 **DataSource**: A named configuration for data that exists in an external system. For more information, see [[DataSource]].
+
+**Element:**  The building blocks of a Sequence, such as route, params, and result.  For more information, see [[Sequence#elements]].
 
 **Model**: Defines application data and how it is connected to other data. For more information, see [[Model]].
 
