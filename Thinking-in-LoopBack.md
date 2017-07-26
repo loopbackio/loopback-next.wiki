@@ -116,11 +116,10 @@ const BaseSchema = {
 
 const ProductBaseSchema = Object.assign({}, BaseSchema, {
   "properties": {
-      "price": {
-        "type": "number",
-        "minimum": 0,
-        "exclusiveMinimum": true
-      }
+    "price": {
+      "type": "number",
+      "minimum": 0,
+      "exclusiveMinimum": true
     }
   }
 });
