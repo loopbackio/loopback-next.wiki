@@ -1,16 +1,20 @@
-- an abstraction of all state and dependencies in your application
-- Context is what LB uses to "manage" everything
-- A global registry for anything/everything in your app (all configs, state, dependencies, classes, etc)
+What is Context?
+
+- An abstraction of all state and dependencies in your application.
+- Context is what LB uses to "manage" everything.
+- A global registry for anything/everything in your app (all configs, state, dependencies, classes, etc).
+- An IoC container used to inject dependencies into your code.
 
 Why is it important to you?
 
-- You can use the context as a way to give loopback more "info" so that other dependencies in your app may retrive it (ie. a centralized place/global builtin/in-memory storage mechanism)
-- LoopBack can help "manage" your resources automatically (through [[Dependency Injection]] and decorators)
-- You have full access to updated/real-time application+request state at all times
+- You can use the context as a way to give loopback more "info" so that other dependencies in your app may retrieve it (ie. a centralized place/global builtin/in-memory storage mechanism).
+- LoopBack can help "manage" your resources automatically (through [[Dependency Injection]] and decorators).
+- You have full access to updated/real-time application+request state at all times.
 
 LoopBack supports two types of context: Application-level and Sequence-level
 
 ### Application level context (global)
+
 - stores all the initial and modified app state throughout the entire life of the app (while the process is alive)
 - Generally configured when the application is created (though other things may modify things in the context while alive/running)
 
@@ -26,6 +30,7 @@ app.sequence(MySequence);
 In this case, you are using our sequence sugar/helper to register a new default sequence. The important point to note is `MySequence` is actually registered into the Application Context (`app` is a [[Context]]).
 
 ### Sequence level context (request)
+
 - dynamically created for each incoming server request
 - extends the application level context (to give you access to application level dependencies during the request/response lifecycle)
 - is garbage collected once the response is sent (memory management)
@@ -41,7 +46,7 @@ class MySequence extends Sequence() {
 }
 ```
 
-- this.ctx is available to your sequence
+- `this.ctx` is available to your sequence
 - allows you to craft your response using resources from the app in addition to the resources available to the request in real-time (right when you need it)
 - `getSync` is one way to get stuff out of the context, there are many others, see [[Retrieve items from the context]]
 
@@ -76,7 +81,7 @@ const app.bind('defaultName').to('John');
 
 class HelloController {
   // consider this.ctx here
-  constructor(@inject('defaultName' name) {
+  constructor(@inject('defaultName') name) {
     this.name = name;
   }
   greet(name) {
@@ -93,14 +98,18 @@ Other interesting decorators can be used to help give LoopBack hints to addition
 
 ```js
 class HelloController {
-  @get('/greet') // tell LoopBack you want this controller method to be available at the GET /greet route
-  greet(@query.string.name name) { // tell LoopBack you want to accept the name parameter as a string from the query string
+  @get('/greet') // tell LoopBack you want this controller method 
+                 // to be available at the GET /greet route
+  @param.query.string('name') // tell LoopBack you want to accept 
+                              // the name parameter as a string from
+                              // the query string
+  greet(name) {
     return `Hello ${name}`;
   }
 }
 ```
 
-These `sugar` decorators allow you to quickly build up your application without having to code up all the additional logic by simply giving LoopBack hints (in the form of metadata) to your intent.
+These "sugar" decorators allow you to quickly build up your application without having to code up all the additional logic by simply giving LoopBack hints (in the form of metadata) to your intent.
 
 ---
 
