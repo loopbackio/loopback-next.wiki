@@ -1,71 +1,29 @@
-This page is WIP until the following PRs land:
-- https://github.com/strongloop/loopback-next/pull/359
-- https://github.com/strongloop/loopback-next/pull/381
+Components are an important part of LoopBack Next. We are keeping the core small and easy to extend, making it easy for independent developers to contribute additional features to LoopBack. Components are the vehicle for bringing more goodness to your applications.
 
-A `component` provides LoopBack `Application` a set of `Controllers` and `Providers`.
+A typical LoopBack component is an [npm](https://www.npmjs.com/) package exporting a Component class which can be added to your application.
 
 ```js
-export interface Component {
-  controllers?: Constructor<any>[];
-  providers?: {
-    [key: string]: Constructor<Provider<any>>;
-  };
-}
-```
+import {Application} from '@loopback/core';
+import {AuthenticationComponent} from '@loopback/authentication';
 
-User can pass in set of components to an `Application` through Application constructor as AppConfig.
-
-```js
-const app = new Application({components: [myComponent]})
-```
-
-User can also set a single component using `Application.component()` API .
-(TODO this approach is not supported in the PR yet)
-
-```js
 const app = new Application();
-app.component(myComponent);
+app.component(AuthenticationComponent);
 ```
 
-Application `Controller` is a class which defines end-user's API/s.  
+Alternatively, you can register a component through application config object.
 
 ```js
-@api({
-  basePath: '/',
-  paths: {
-    '/greet': {
-      get: {
-        'x-operation-name': 'greet',
-        responses: {
-          '200': {
-            type: 'string'
-          }
-        }
-      }
-    }
-  }
-})
-class MyController {
-  greet(name) {
-    return `hello ${name}`;
-  }
-}
+const app = new Application({
+  components: [AuthenticationComponent],
+});
 ```
 
-An example of `Provider` in LoopBack can be AuthenticationProvider. (TODO: below example shows only a sample provider, since there is no end-to-end test case yet in loopback-next showing how end user can use Providers)
+In general, components can contribute the following items:
 
-```js
-      class MyProvider {
-        value() { return 'myValue'; }
-      }
-``` 
+ - [Controllers](https://github.com/strongloop/loopback-next/wiki/Controllers)
+ - Providers of additional [Context values](https://github.com/strongloop/loopback-next/wiki/Context)
 
-Tying it all together by using above Controller and Provider to create a `Component` and use it for the `Application`
+In the future (before the GA release), components will be able to contribute additional items:
 
-```js
-      const myComponent: Component = {
-        controllers: [MyController],
-        Providers: {[example.provider] : MyProvider}
-      };
-      const myApp = new Application({components: [myComponent]})
-```
+ - Models
+ - Repositories
