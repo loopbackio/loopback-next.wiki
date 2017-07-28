@@ -26,4 +26,4 @@ In general, components can contribute the following items:
 In the future (before the GA release), components will be able to contribute additional items:
 
  - Models
- - Repositories
+ - [Repositories](https://github.com/strongloop/loopback-next/wiki/Repositories)
