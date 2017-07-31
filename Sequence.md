@@ -10,10 +10,8 @@ app.handler((sequence, request, response) => {
 
 In this example, we define a `handler` function that uses the `Sequence` to respond to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
 
-The handler function and `Sequence` can also be implemented as a combined class.
-
 ```js
-class MySequence extends Sequence {
+class MySequence extends SequenceHandler {
   // this is the same as using `app.handler(run)`
   run(request, response) {
     const spec = {params: {name: {type: 'string', in: 'query'}}};
@@ -23,10 +21,10 @@ class MySequence extends Sequence {
 }
 ``` 
 
-The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The default `Sequence` looks like this:
+The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The `DefaultSequence` looks like this:
 
 ```js
-class DefaultSequence extends Sequence {
+class DefaultSequence {
   async run(request, response) {
     try {
       const route = this.findRoute(request);
@@ -59,7 +57,7 @@ In the example above, `route`, `params`, and `result` are all Elements. When bui
 Actions are JavaScript functions that only accept or return `Elements`. Since the input of one action (an Element) is the output of another action (Element) you can easily compose them. Below is an example that uses several built-in Actions:
 
 ```js
-class MySequence extends Sequence {
+class MySequence extends SequenceHandler {
   async run(request, response) {
     // findRoute() produces an element
     const route = this.findRoute(request);
@@ -78,7 +76,7 @@ class MySequence extends Sequence {
 Most use cases can be accomplished with the default `Sequence` or by slightly customizing it:
 
 ```js
-class MySequence extends Sequence {
+class MySequence extends SequenceHandler {
   log(msg) {
     console.log(msg);
   }
