@@ -38,7 +38,7 @@ In this case, you are using our sequence sugar/helper to register a new default 
 Let's see this in action:
 
 ```js
-class MySequence extends Sequence() {
+class MySequence extends SequenceHandler {
   run(request, response) { // we provide these value for convenience (taken from the Context)
     const req = this.ctx.getSync('http.request'); // but it is still available in the sequence/request context
     this.send(`hello ${req.params.name}`);
