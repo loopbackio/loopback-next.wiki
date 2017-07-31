@@ -11,7 +11,7 @@ Why is it important to you?
 - LoopBack can help "manage" your resources automatically (through [[Dependency Injection]] and decorators).
 - You have full access to updated/real-time application+request state at all times.
 
-LoopBack supports two types of context: Application-level and Sequence-level
+LoopBack supports two types of context: Application-level and Request-level
 
 ### Application level context (global)
 
@@ -29,7 +29,7 @@ app.sequence(MySequence);
 
 In this case, you are using our sequence sugar/helper to register a new default sequence. The important point to note is `MySequence` is actually registered into the Application Context (`app` is a [[Context]]).
 
-### Sequence level context (request)
+### Request level context (request)
 
 - dynamically created for each incoming server request
 - extends the application level context (to give you access to application level dependencies during the request/response lifecycle)
