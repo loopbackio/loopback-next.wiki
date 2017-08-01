@@ -73,7 +73,7 @@ app.api(spec);
 This example breaks down how `Sequences` determine and call the matching operation for any given request.
 
 ```js
-class MySequence extends SequenceHandler {
+class MySequence extends DefaultSequence {
   async run(request, response) {
     // find the route that matches this request
     const route = this.findRoute(request);
