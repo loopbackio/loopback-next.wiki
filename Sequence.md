@@ -11,7 +11,7 @@ app.handler((sequence, request, response) => {
 In this example, we define a `handler` function that uses the `Sequence` to respond to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
 
 ```js
-class MySequence extends SequenceHandler {
+class MySequence extends DefaultSequence {
   // this is the same as using `app.handler(run)`
   run(request, response) {
     const spec = {params: {name: {type: 'string', in: 'query'}}};
@@ -57,7 +57,7 @@ In the example above, `route`, `params`, and `result` are all Elements. When bui
 Actions are JavaScript functions that only accept or return `Elements`. Since the input of one action (an Element) is the output of another action (Element) you can easily compose them. Below is an example that uses several built-in Actions:
 
 ```js
-class MySequence extends SequenceHandler {
+class MySequence extends DefaultSequence {
   async run(request, response) {
     // findRoute() produces an element
     const route = this.findRoute(request);
@@ -73,10 +73,10 @@ class MySequence extends SequenceHandler {
 
 ## Custom Sequences
 
-Most use cases can be accomplished with the default `Sequence` or by slightly customizing it:
+Most use cases can be accomplished with `DefaultSequence` or by slightly customizing it:
 
 ```js
-class MySequence extends SequenceHandler {
+class MySequence extends DefaultSequence {
   log(msg) {
     console.log(msg);
   }
