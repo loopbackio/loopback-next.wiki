@@ -24,7 +24,7 @@ class MySequence extends DefaultSequence {
 The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The `DefaultSequence` looks like this:
 
 ```js
-class DefaultSequence {
+class DefaultSequence implements SequenceHandler {
   async run(request, response) {
     try {
       const route = this.findRoute(request);
