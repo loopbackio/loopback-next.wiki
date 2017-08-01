@@ -18,7 +18,7 @@ const API_SPEC = {
   }
 };
 
-class MySequence extends SequenceHandler {
+class MySequence extends DefaultSequence {
   async run(request) {
     const {methodName} = this.findRoute(request, API_SPEC);
     await this.sendResponse(methodName); // => greet
