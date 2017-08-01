@@ -20,6 +20,138 @@ When a component is mounted to an application, a new instance of the component c
 
 The example `MyComponent` above will add `MyController` to application's API and create a new binding `my.value` that will be resolved using `MyValueProvider`.
 
+## Providers
+
+Providers are the mechanism allowing components to export values that can be used by the target application or other components. A provider is a class that provides `value()` function, this function is called by [Context](https://github.com/strongloop/loopback-next/wiki/Context) whenever another entity requests a value to be injected.
+
+```js
+import {Provider} from '@loopback/context';
+
+export class MyValueProvider {
+  value() {
+    return 'Hello world';
+  }
+}
+```
+
+The `value()` function can be asynchronous too:
+
+```js
+const request = require('request-promise-native');
+const weatherUrl = 
+  'http://samples.openweathermap.org/data/2.5/weather?appid=b1b15e88fa797225412429c1c50c122a1'
+
+export class CurrentTemperatureProvider {
+  async value() {
+    const data = await(request(`${weatherUrl}&q=Prague,CZ`, {json:true});
+    return data.main.temp; 
+  }
+}
+```
+
+In some cases, the provider may depend on other parts of LoopBack, for example the current `request` object. Such dependencies should be listed in provider's constructor and annotated with `@inject` keyword, so that LoopBack runtime can resolve them automatically for you.
+
+```js
+const uuid = require('uuid/v4');
+
+class CorrelationIdProvider {
+  constructor(@inject('http.request') request) {
+    this.request = request;
+  }
+
+  value() {
+    return this.request.headers['X-Correlation-Id'] || uuid();
+  }
+}
+```
+
+### Specifying binding key
+
+Notice that the provider class itself does not specify any binding key, the key is assigned by the component class.
+
+```js
+import MyValueProvider from './providers/my-value-provider';
+
+export class MyComponent {
+  constructor() {
+    this.providers = {
+      'my-component.my-value': MyValueProvider
+    };
+  }
+}
+```
+
+Applications can use `@inject` decorators to access the value provided by our exported provider.
+
+```js
+const app = new Application({
+  components: [MyComponent]
+});
+
+class MyController {
+  constructor(@inject('my-component.my-value') greeting) {
+    this.greeting = greeting;
+  }
+
+  @get('/greet')
+  greet() {
+    return this.greeting;
+  }
+}
+```
+
+A note on binding names: In order to avoid name conflicts, always add a unique prefix to your binding key (`my-component.` in the example above). See [Reserved binding keys](https://github.com/strongloop/loopback-next/wiki/Reserved-binding-keys) for the list of keys reserved for the framework use.
+
+## Modifying request handling logic
+
+A frequent use case for components is to modify the way how all requests are handled. For example, the authentication component needs to verify user credentials before the actual handler can be invoked, a logger component needs to record start time and write a log entry when the request has been handled.
+
+The idiomatic solution has two parts:
+
+ 1. The component should define and bind a new [Sequence action](https://github.com/strongloop/loopback-next/wiki/Sequence#actions), for example `authentication.actions.authenticate`:
+
+    ```js
+    class AuthenticationComponent {
+      constructor() {
+        this.providers = {
+          'authentication.actions.authenticate': AuthenticateActionProvider
+        };
+      }
+    }
+    ```
+
+ 2. The application should use a custom `Sequence` class which calls this new sequence action in an appropriate place.
+
+    ```js
+    class AppSequence implements SequenceHandler {
+      constructor(
+        @inject('sequence.actions.findRoute') findRoute,
+        @inject('sequence.actions.invokeMethod') invoke,
+        @inject('sequence.actions.send') send: Send,
+        @inject('sequence.actions.reject') reject: Reject,
+        @inject('authentication.actions.authenticate') authenticate
+      ) {
+        this.findRoute = findRoute;
+        this.invoke = invoke;
+        this.send = send;
+        this.reject = reject;
+        this.authenticate = authenticate;
+      }
+ 
+      async handle(req: ParsedRequest, res: ServerResponse) {
+        try {
+          const route = this.findRoute(req);
+          const user = await this.authenticateRequest(req);
+          const args = await parseOperationArgs(req, route);
+          const result = await this.invoke(route, args);
+          this.send(res, result);
+        } catch (err) {
+          this.reject(res, req, err);
+        }
+      }
+    }
+    ```
+
 ## Configuring components
 
 More often than not, the component may want to offer different value providers depending on the configuration. For example, a component providing Email API may offer different transports (stub, SMTP, etc.).
@@ -37,4 +169,4 @@ class EmailComponent {
     };
   }
 }
-``` 
+```
