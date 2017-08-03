@@ -141,7 +141,7 @@ The idiomatic solution has two parts:
       async handle(req: ParsedRequest, res: ServerResponse) {
         try {
           const route = this.findRoute(req);
-          const user = await this.authenticateRequest(req);
+          const user = await this.authenticate(req);
           const args = await parseOperationArgs(req, route);
           const result = await this.invoke(route, args);
           this.send(res, result);
