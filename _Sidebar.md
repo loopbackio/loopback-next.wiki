@@ -3,10 +3,10 @@
 
 ### Docs
 - [[Get started]]
+- [[Installation]]
 - [[Take the tutorial]]
 
 Basic Concepts
-- [[Installation]]
 - [[Sequence]]
 - [[Routing]]
 - [[Controllers]]
