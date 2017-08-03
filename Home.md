@@ -1,6 +1,6 @@
 LoopBack.next is a platform for building APIs.
 
-[Get Started](https://github.com/strongloop/loopback-next/wiki/Hello-world) or [[Take the Tutorial]]
+[[Get Started]] or [[Take the Tutorial]]
 
 ## Easily build APIs
 
