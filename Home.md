@@ -19,3 +19,7 @@ LoopBack.next is a platform for building APIs.
  - Use LoopBack as a starting point for your own framework or platform
  - Build libraries of reusable components in a standardized way
  - Integrate with databases, web services, and other platforms using connectors
+
+---
+
+[Next](https://github.com/strongloop/loopback-next/wiki/Get-started)
