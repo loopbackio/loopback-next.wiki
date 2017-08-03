@@ -1,5 +1,3 @@
-The [playground]() (missing) allows you to try out LoopBack.next without installing anything. If you want to try it out locally follow the instructions on the [[Installation]] guide.
-
 Below is the most basic LoopBack.next application.
 
 ```js
@@ -19,6 +17,8 @@ app.handler((sequence, request, response) => {
 The example above creates an `Application` that responds to all HTTP requests with the text "Hello World".
 
 In the following guides we will slowly introduce the fundamental concepts of LoopBack.next required to build scalable, maintainable and consistent APIs.
+
+If you want to try it out locally follow the instructions on the [[Installation]] guide next, then [[Tutorial]]
 
 ---
 
