@@ -77,4 +77,4 @@ OR:
 
 ---
 
-[Next](https://github.com/strongloop/loopback-next/wiki/Hello-world)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Get-started) | [Next](https://github.com/strongloop/loopback-next/wiki/Take-the-tutorial)
