@@ -2,7 +2,7 @@
 - [[Home]]
 
 ### Docs
-- [Quick start](https://github.com/strongloop/loopback-next/wiki/Hello-World)
+- ][Get started]]
 - [[Take the tutorial]]
 
 Basic Concepts
