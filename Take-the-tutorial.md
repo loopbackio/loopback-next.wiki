@@ -6,6 +6,6 @@ Some real application
 
 Step by step tutorial:
 
-https://github.com/strongloop/loopback-next-ts-starter
+https://github.com/strongloop/loopback-next-hello-world
 
 new vs existing user paths
