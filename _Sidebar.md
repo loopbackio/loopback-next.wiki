@@ -2,7 +2,7 @@
 - [[Home]]
 
 ### Docs
-- ][Get started]]
+- [[Get started]]
 - [[Take the tutorial]]
 
 Basic Concepts
