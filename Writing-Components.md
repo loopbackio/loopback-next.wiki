@@ -34,37 +34,6 @@ export class MyValueProvider {
 }
 ```
 
-The `value()` function can be asynchronous too:
-
-```js
-const request = require('request-promise-native');
-const weatherUrl = 
-  'http://samples.openweathermap.org/data/2.5/weather?appid=b1b15e88fa797225412429c1c50c122a1'
-
-export class CurrentTemperatureProvider {
-  async value() {
-    const data = await(request(`${weatherUrl}&q=Prague,CZ`, {json:true});
-    return data.main.temp; 
-  }
-}
-```
-
-In some cases, the provider may depend on other parts of LoopBack, for example the current `request` object. Such dependencies should be listed in provider's constructor and annotated with `@inject` keyword, so that LoopBack runtime can resolve them automatically for you.
-
-```js
-const uuid = require('uuid/v4');
-
-class CorrelationIdProvider {
-  constructor(@inject('http.request') request) {
-    this.request = request;
-  }
-
-  value() {
-    return this.request.headers['X-Correlation-Id'] || uuid();
-  }
-}
-```
-
 ### Specifying binding key
 
 Notice that the provider class itself does not specify any binding key, the key is assigned by the component class.
@@ -81,7 +50,9 @@ export class MyComponent {
 }
 ```
 
-Applications can use `@inject` decorators to access the value provided by our exported provider.
+### Accessing values from Providers
+
+Applications should use `@inject` decorators to access the value provided by our exported provider.
 
 ```js
 const app = new Application({
@@ -90,6 +61,7 @@ const app = new Application({
 
 class MyController {
   constructor(@inject('my-component.my-value') greeting) {
+    // LoopBack sets greeting to 'Hello World' when creating a controller instance
     this.greeting = greeting;
   }
 
@@ -101,6 +73,43 @@ class MyController {
 ```
 
 A note on binding names: In order to avoid name conflicts, always add a unique prefix to your binding key (`my-component.` in the example above). See [Reserved binding keys](https://github.com/strongloop/loopback-next/wiki/Reserved-binding-keys) for the list of keys reserved for the framework use.
+
+### Asynchronous providers
+
+Provider's `value()` method can be asynchronous too:
+
+```js
+const request = require('request-promise-native');
+const weatherUrl = 
+  'http://samples.openweathermap.org/data/2.5/weather?appid=b1b15e88fa797225412429c1c50c122a1'
+
+export class CurrentTemperatureProvider {
+  async value() {
+    const data = await(request(`${weatherUrl}&q=Prague,CZ`, {json:true});
+    return data.main.temp; 
+  }
+}
+```
+
+In this case, LoopBack will wait until the promise returned by `value()` is resolved, and use the resolved value for dependency injection.
+
+### Working with HTTP request/response
+
+In some cases, the provider may depend on other parts of LoopBack, for example the current `request` object. Such dependencies should be listed in provider's constructor and annotated with `@inject` keyword, so that LoopBack runtime can resolve them automatically for you.
+
+```js
+const uuid = require('uuid/v4');
+
+class CorrelationIdProvider {
+  constructor(@inject('http.request') request) {
+    this.request = request;
+  }
+
+  value() {
+    return this.request.headers['X-Correlation-Id'] || uuid();
+  }
+}
+```
 
 ## Modifying request handling logic
 
@@ -129,6 +138,7 @@ The idiomatic solution has two parts:
         @inject('sequence.actions.invokeMethod') invoke,
         @inject('sequence.actions.send') send: Send,
         @inject('sequence.actions.reject') reject: Reject,
+        // Inject the new action here:
         @inject('authentication.actions.authenticate') authenticate
       ) {
         this.findRoute = findRoute;
@@ -141,7 +151,10 @@ The idiomatic solution has two parts:
       async handle(req: ParsedRequest, res: ServerResponse) {
         try {
           const route = this.findRoute(req);
+
+          // Invoke the new action:
           const user = await this.authenticate(req);
+
           const args = await parseOperationArgs(req, route);
           const result = await this.invoke(route, args);
           this.send(res, result);
