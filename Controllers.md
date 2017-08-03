@@ -57,7 +57,7 @@ app.api({
           {name: 'string', type: 'string', in: 'query'}
         ],
         'x-operation-name': 'greet',
-        'x-controller': 'MyController'
+        'x-controller-name': 'MyController'
       }
     }
   } 
@@ -77,7 +77,7 @@ The `@api` decorator allows you to annotate your Controller with a specification
           {name: 'string', type: 'string', in: 'query'}
         ],
         'x-operation-name': 'greet',
-        'x-controller': 'MyController'
+        'x-controller-name': 'MyController'
       }
     }
   } 
