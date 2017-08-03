@@ -22,4 +22,4 @@ If you want to try it out locally follow the instructions on the [[Installation]
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Installation) | [Next](https://github.com/strongloop/loopback-next/wiki/Sequence)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Home) | [Next](https://github.com/strongloop/loopback-next/wiki/Installation)
