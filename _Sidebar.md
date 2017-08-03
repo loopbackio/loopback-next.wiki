@@ -7,7 +7,6 @@
 
 Basic Concepts
 - [[Installation]]
-- [[Hello world]]
 - [[Sequence]]
 - [[Routing]]
 - [[Controllers]]
