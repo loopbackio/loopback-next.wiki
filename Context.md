@@ -39,7 +39,7 @@ Let's see this in action:
 
 ```js
 class MySequence extends DefaultSequence {
-  run(request, response) { // we provide these value for convenience (taken from the Context)
+  handle(request, response) { // we provide these value for convenience (taken from the Context)
     const req = this.ctx.getSync('http.request'); // but it is still available in the sequence/request context
     this.send(`hello ${req.params.name}`);
   }
@@ -48,7 +48,7 @@ class MySequence extends DefaultSequence {
 
 - `this.ctx` is available to your sequence
 - allows you to craft your response using resources from the app in addition to the resources available to the request in real-time (right when you need it)
-- `getSync` is one way to get stuff out of the context, there are many others, see [[Retrieve items from the context]]
+- `getSync` is one way to get stuff out of the context, there are many others, see below
 
 ## Storing and retrieving items from a Context
 
