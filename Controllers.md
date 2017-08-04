@@ -41,6 +41,8 @@ class MyController {
   greet(name) {
   }
 }
+
+app.controller(MyController);
 ```
 
 # Specifying Controller APIs
@@ -56,8 +58,8 @@ app.api({
         parameters: [
           {name: 'string', type: 'string', in: 'query'}
         ],
-        'x-operation-name': 'greet',
-        'x-controller-name': 'MyController'
+        'x-controller-name': 'MyController',
+        'x-operation-name': 'greet'
       }
     }
   } 
@@ -76,8 +78,8 @@ The `@api` decorator allows you to annotate your Controller with a specification
         parameters: [
           {name: 'string', type: 'string', in: 'query'}
         ],
+        'x-controller-name': 'MyController',
         'x-operation-name': 'greet',
-        'x-controller-name': 'MyController'
       }
     }
   } 
@@ -86,6 +88,7 @@ class MyController {
   greet(name) {
   }
 }
+app.controller(MyController);
 ```
 
 # Writing Controller Methods
