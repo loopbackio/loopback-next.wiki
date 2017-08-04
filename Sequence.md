@@ -8,7 +8,7 @@ app.handler((sequence, request, response) => {
 });
 ```
 
-In this example, we define a `handler` function that uses the `Sequence` to respond to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
+In the following example, we define a `handler` function that uses the `Sequence` to respond to every HTTP request with `hello $name` (eg. `GET /?name=bob => 'hello bob'`).
 
 ```js
 class MySequence extends DefaultSequence {
