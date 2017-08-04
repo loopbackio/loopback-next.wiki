@@ -1,6 +1,6 @@
 Make sure you have the following installed:
 
-- [Node.js](https://nodejs.org/en/download/) >= 8.0.0
+- [Node.js](https://nodejs.org/en/download/current/) >= 8.0.0
 
 Then add LoopBack.next as a dependency to your Node.js project:
 
