@@ -2,7 +2,7 @@ A `Sequence` is a stateless grouping of Actions that allow you to control how an
 
 ```js
 app.handler((sequence, request, response) => {
-  const spec = {params: {name: 'string', source: 'query'}};
+  const spec = {parameters: {name: 'string', source: 'query'}};
   const params = sequence.parseParams(request, spec);
   sequence.send(response, `hello ${params.name}`);
 });
@@ -12,8 +12,8 @@ In the following example, we define a `handler` function that uses the `Sequence
 
 ```js
 class MySequence extends DefaultSequence {
-  // this is the same as using `app.handler(run)`
-  run(request, response) {
+  // this is the same as using `app.handler(handle)`
+  handle(request, response) {
     const spec = {params: {name: {type: 'string', in: 'query'}}};
     const params = this.parseParams(request, spec);
     this.send(response, `hello ${params.name}`);
@@ -24,11 +24,11 @@ class MySequence extends DefaultSequence {
 The contract of a `Sequence` is simple: it must produce a response to a request. Creating your own `Sequence` gives you full control over how your `Application` handles requests and responses. The `DefaultSequence` looks like this:
 
 ```js
-class DefaultSequence implements SequenceHandler {
-  async run(request, response) {
+class DefaultSequence {
+  async handle(request, response) {
     try {
       const route = this.findRoute(request);
-      const params = this.parseParams(route);
+      const params = this.parseParams(request, route);
       const result = await this.invoke(route, params);
       await this.send(response, result);
     } catch(err) {
@@ -58,7 +58,7 @@ Actions are JavaScript functions that only accept or return `Elements`. Since th
 
 ```js
 class MySequence extends DefaultSequence {
-  async run(request, response) {
+  async handle(request, response) {
     // findRoute() produces an element
     const route = this.findRoute(request);
     // parseParams() uses the route element and produces the params element
@@ -80,9 +80,9 @@ class MySequence extends DefaultSequence {
   log(msg) {
     console.log(msg);
   }
-  async run(request, response) {
+  async handle(request, response) {
     this.log('before request');
-    await super.run(request, response);
+    await super.handle(request, response);
     this.log('after request');
   }
 }
