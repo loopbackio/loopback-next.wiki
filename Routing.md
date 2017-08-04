@@ -74,7 +74,7 @@ This example breaks down how `Sequences` determine and call the matching operati
 
 ```js
 class MySequence extends DefaultSequence {
-  async run(request, response) {
+  async handle(request, response) {
     // find the route that matches this request
     const route = this.findRoute(request);
 
