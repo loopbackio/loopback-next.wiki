@@ -1,12 +1,11 @@
 Make sure you have the following installed:
 
-- [Node.js](https://nodejs.org/en/download/) >= 7.6.0
-- [TypeScript](https://www.typescriptlang.org/index.html#download-links) >= 2.0.0 `npm i -g typescript`
+- [Node.js](https://nodejs.org/en/download/) >= 8.0.0
 
 Then add LoopBack.next as a dependency to your Node.js project:
 
 ```shell
-npm install -S @loopback/core
+npm install --save @loopback/core
 ```
 
 ## JavaScript project
@@ -31,13 +30,13 @@ node index.js # you should see "world"
 
 ## TypeScript project
 
-In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es6"`:
+In your `tsconfig.json` `compilerOptions` configuration, add `"target": "es2017"`:
 
-```json
+```js
 {
   "compilerOptions": {
-    ...
-    "target": "es6" <-- Add this
+    // ...
+    "target": "es2017" //<-- Add this
   }
 }
 ```
@@ -66,10 +65,18 @@ Then run `index.ts`.  Do one of the following:
     ```
 
 OR:
+
+1. Install [TypeScript](https://www.typescriptlang.org/index.html#download-links) >= 2.0.0 
+
+    ```
+    npm i -g typescript
+    ```
+
 1. Compile `index.ts` by entering this command:
     ```
     tsc index.ts
     ``` 
+
 1. Run the compiled JavaScript output file by entering this command:
    ```
    node index.js # you should see "world"
