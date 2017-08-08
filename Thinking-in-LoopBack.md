@@ -248,7 +248,7 @@ In order to ensure this specification is valid, we can use the validator provide
 
 ```js
 import * as SwaggerParser from 'swagger-parser';
-import {OpenApiSpec} from 'loopback-openapi-spec';
+import {OpenApiSpec} from '@loopback/openapi-spec';
 
 export async function validateApiSpec(spec: OpenApiSpec): Promise<void> {
   const opts: SwaggerParser.Options = { ... }
@@ -262,14 +262,14 @@ export async function validateApiSpec(spec: OpenApiSpec): Promise<void> {
 We should run our validation code alongside other automated tests. Here is an example using validateApiSpec with `mocha`:
 
 ```js
-import validateApiSpec from 'loopback-testlab';
+import validateApiSpec from '@loopback/testlab';
+import {OpenApiSpec} from '@loopback/openapi-spec';
 
 describe('validate api spec', () => {
-  let app = createApp();
-  let apiSpec = app.getApiSpec();
+  // let spec: OpenApiSpec;
 
   it('api spec is valid', async () => {
-    await validateApiSpec(apiSpec);
+    await validateApiSpec(spec);
   });
 });
 ```
