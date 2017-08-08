@@ -262,7 +262,7 @@ export async function validateApiSpec(spec: OpenApiSpec): Promise<void> {
 We should run our validation code alongside other automated tests. Here is an example using validateApiSpec with `mocha`:
 
 ```js
-import validateApiSpec from '@loopback/testlab';
+import validateApiSpec from 'loopback-testlab';
 
 describe('validate api spec', () => {
   let app = createApp();
