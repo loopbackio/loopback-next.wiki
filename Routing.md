@@ -28,11 +28,23 @@ The example below defines a `Route` that will be matched for `GET /`. When the `
 const app = new Application();
 
 const spec = {
-  parameters: [{name: 'name', in: 'query', type: 'string'}],
-  responses: {
-    '200': {
-      description: 'greeting text',
-      schema: {type: 'string'},
+  swagger: '2.0',
+  info: {
+    title: 'greetSpec',
+    version: '1.0'
+  },
+  paths: {
+    '/': {
+      get: {
+        'x-operation': greet,
+        parameters: [{name: 'name', in: 'query', type: 'string'}],
+        responses: {
+          '200': {
+            description: 'greeting text',
+            schema: {type: 'string'},
+          }
+        }
+      }
     }
   }
 };
@@ -48,7 +60,11 @@ Below is an example [Open API Specification]() that defines the same operation a
 
 ```js
 const spec = {
-  baseURL: '/',
+  swagger: '2.0',
+  info: {
+    title: 'greetSpec',
+    version: '1.0'
+  },
   paths: {
     '/': {
       get: {
