@@ -24,7 +24,27 @@ class MyController {
 This is a basic API Specification used in the following examples.
 
 ```js
-const spec = {parameters: [{name: 'name', type: 'string', in: 'query'}]};
+const spec = {
+  swagger: '2.0',
+  info: {
+    title: 'greetSpec',
+    version: '1.0'
+  },
+  paths: {
+    '/': {
+      get: {
+        'x-operation-name': greet,
+        parameters: [{name: 'name', type: 'string', in: 'query'}],
+        responses: {
+          '200': {
+            description: 'greeting text',
+            schema: {type: 'string'},
+          }
+        }
+      }
+    }
+  }
+};
 ```
 
 There are several ways to define `Routes` to Controller methods. The first example defines a route to the Controller without any magic.
@@ -51,18 +71,26 @@ For larger LoopBack applications, you can organize your routes into API Specific
 
 ```js
 app.api({
-  baseURL: '/',
+  swagger: '2.0',
+  info: {
+    title: 'greetSpec',
+    version: '1.0'
+  },
   paths: {
-    '/greet': {
+    '/': {
       get: {
-        parameters: [
-          {name: 'string', type: 'string', in: 'query'}
-        ],
+        'x-operation-name': greet,
         'x-controller-name': 'MyController',
-        'x-operation-name': 'greet'
+        parameters: [{name: 'name', type: 'string', in: 'query'}],
+        responses: {
+          '200': {
+            description: 'greeting text',
+            schema: {type: 'string'},
+          }
+        }
       }
     }
-  } 
+  }
 });
 app.controller(MyController);
 ```
@@ -71,18 +99,26 @@ The `@api` decorator allows you to annotate your Controller with a specification
 
 ```js
 @api({
-  baseURL: '/',
+  swagger: '2.0',
+  info: {
+    title: 'greetSpec',
+    version: '1.0'
+  },
   paths: {
-    '/greet': {
+    '/': {
       get: {
-        parameters: [
-          {name: 'string', type: 'string', in: 'query'}
-        ],
+        'x-operation-name': greet,
         'x-controller-name': 'MyController',
-        'x-operation-name': 'greet',
+        parameters: [{name: 'name', type: 'string', in: 'query'}],
+        responses: {
+          '200': {
+            description: 'greeting text',
+            schema: {type: 'string'},
+          }
+        }
       }
     }
-  } 
+  }
 })
 class MyController {
   greet(name) {
