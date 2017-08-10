@@ -4,7 +4,9 @@ The following list documents the set of reserved binding keys and should not be 
 
 **Do not override these in your application**
 
-**TODO:** Proposed list of binding keys to consider reserved for potential future use? - `loopback.core.*` or `loopback.*` or `lb-next.*` 
+**TODO:** Proposed list of binding keys to consider reserved for potential future use?  
+- `loopback.core.*` or `loopback.*` or `lb-next.*` 
+- `connectors.*`
 
 ## Package: authentication
 |Name|Type|Description|
