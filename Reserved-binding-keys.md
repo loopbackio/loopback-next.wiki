@@ -1,10 +1,10 @@
 WIP - see https://github.com/strongloop/loopback-next/issues/156
 
-The following list documents the set of reserved binding keys as they are used by the @loopback. The list provides the type and description for each binding so you may use them in your application if you need to.
+The following list documents the set of reserved binding keys and should not be modified by an application as they are used by @loopback. The list provides the type and description for each binding so you may use the result but under no circumstances should an application override them directly.
 
 **Do not override these in your application**
 
-**TODO: **Proposed list of binding keys to consider reserved for potential future use? - `loopback.core.*` or `loopback.*` or `lb-next.*` 
+**TODO:** Proposed list of binding keys to consider reserved for potential future use? - `loopback.core.*` or `loopback.*` or `lb-next.*` 
 
 ## Package: authentication
 |Name|Type|Description|
