@@ -2,7 +2,8 @@
 
 # Dependency injection
 
-- What is it? Basic explanation
+Dependency Injection is a technique where the construction of dependencies of a class or function is separated from its behavior, in order to keep the code loosely coupled. See [[Dependency Injection]] for a longer introduction.
+
 - Introduce TypeScript as it is needed here to get the benefits of DI via decorators
 - Build on top of the last step of the hello world application
 - Inject the routeHandler in the constructor
