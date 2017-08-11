@@ -62,7 +62,7 @@ class InfoController {
   }
 ```
 
-Recommended reading:
+## Additional resources
 
  - [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection) on Wikipedia
  - [Dependency Inversion Principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle) on Wikipedia
