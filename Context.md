@@ -115,4 +115,4 @@ These "sugar" decorators allow you to quickly build up your application without 
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Controllers) | [Next](https://github.com/strongloop/loopback-next/wiki/Repostories)
+[Prev](https://github.com/strongloop/loopback-next/wiki/Controllers) | [Next](https://github.com/strongloop/loopback-next/wiki/Dependency-Injection)
