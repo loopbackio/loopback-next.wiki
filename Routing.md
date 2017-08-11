@@ -22,21 +22,16 @@ function greet(name) {
 
 ## Creating Routes
 
-The example below defines a `Route` that will be matched for `GET /`. When the `Route` is matched, the `greet` Operation (above) will be called.
+The example below defines a `Route` that will be matched for `GET /`. When the `Route` is matched, the `greet` Operation (above) will be called. It accepts an OpenAPI [OperationObject](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#operationObject) which is defined using `spec`.
 
 ```js
 const app = new Application();
 
 const spec = {
-  swagger: '2.0',
-  info: {
-    title: 'greetSpec',
-    version: '1.0'
-  },
   paths: {
     '/': {
       get: {
-        'x-operation-name': greet,
+        'x-operation': greet,
         parameters: [{name: 'name', in: 'query', type: 'string'}],
         responses: {
           '200': {
@@ -56,19 +51,15 @@ app.start();
 
 ## Declaring Routes with API Specifications
 
-Below is an example [Open API Specification]() that defines the same operation as the example above. This a declarative approach to defining operations.
+Below is an example [Open API Specification]() that defines the same operation as the example above. This a declarative approach to defining operations. The `x-operation` field in the example below references the handler JavaScript function for the API operation, and should not be confused with `x-operation-name`, which is a string for the Controller method name.
 
 ```js
 const spec = {
-  swagger: '2.0',
-  info: {
-    title: 'greetSpec',
-    version: '1.0'
-  },
+  basePath: '/',
   paths: {
     '/': {
       get: {
-        'x-operation-name': greet,
+        'x-operation': greet,
         parameters: [{name: 'name', in: 'query', type: 'string'}],
         responses: {
           '200': {
