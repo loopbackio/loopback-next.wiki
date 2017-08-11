@@ -11,6 +11,7 @@ Basic Concepts
 - [[Routing]]
 - [[Controllers]]
 - [[Context]]
+- [[Dependency Injection]]
 - [[Repositories]]
 - [[Thinking in LoopBack]]
 
