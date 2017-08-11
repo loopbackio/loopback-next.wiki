@@ -165,6 +165,58 @@ The idiomatic solution has two parts:
     }
     ```
 
+### Accessing Elements contributed by other Sequence Actions
+
+When writing a custom sequence action, you need to access Elements contributed by other actions run in the sequence. For example, `authenticate()` action needs information about the invoked route in order to decide whether and how to authenticate the request.
+
+Because all Actions are resolved before the Sequence `handle` function is run, Elements contributed by Actions are not available for injection yet. To solve this problem, use `@inject.getter` decorator to obtain a getter function instead of the actual value. This allows you to defer resolution of your dependency only until the sequence action contributing this value has already finished.
+
+```js
+export class AuthenticationProvider {
+  constructor(
+    @inject.getter(BindingKeys.Authentication.STRATEGY)
+    readonly getStrategy
+  ) {
+    this.getStrategy = getStrategy;
+  }
+
+  value() {
+    return async (request: ParsedRequest) => {
+      const strategy = await getStrategy();
+      // ...
+    };
+  }
+}
+```
+
+
+### Contributing Elements from Sequence Actions
+
+Use `@inject.setter` decorator to obtain a setter function that can be used to contribute new Elements to the request context.
+
+```js
+export class AuthenticationProvider {
+  constructor(
+    @inject.getter(BindingKeys.Authentication.STRATEGY)
+    readonly getStrategy,
+    @inject.setter(BindingKeys.Authentication.CURRENT_USER)
+    readonly setCurrentUser,
+  ) {
+    this.getStrategy = getStrategy;
+    this.setCurrentUser = setCurrentUser;
+  }
+
+  value() {
+    return async (request: ParsedRequest) => {
+      const strategy = await getStrategy();
+      const user = // ... authenticate
+      setCurrentUser(user);
+      return user;
+    };
+  }
+}
+```
+
 ## Configuring components
 
 More often than not, the component may want to offer different value providers depending on the configuration. For example, a component providing Email API may offer different transports (stub, SMTP, etc.).
