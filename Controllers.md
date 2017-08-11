@@ -21,19 +21,10 @@ class MyController {
 
 # Routing to Controllers
 
-This is a basic API Specification used in the following examples.
+This is a basic API Specification used in the following examples. It is an [Operation Object](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#operation-object).
 
 ```js
 const spec = {
-  swagger: '2.0',
-  info: {
-    title: 'greetSpec',
-    version: '1.0'
-  },
-  paths: {
-    '/': {
-      get: {
-        'x-operation-name': greet,
         parameters: [{name: 'name', type: 'string', in: 'query'}],
         responses: {
           '200': {
@@ -41,9 +32,6 @@ const spec = {
             schema: {type: 'string'},
           }
         }
-      }
-    }
-  }
 };
 ```
 
@@ -67,17 +55,13 @@ app.controller(MyController);
 
 # Specifying Controller APIs
 
-For larger LoopBack applications, you can organize your routes into API Specifications using the OpenAPI specification.
+For larger LoopBack applications, you can organize your routes into API Specifications using the OpenAPI specification. The `@api` decorator takes a spec with type `ControllerSpec` which comprises of a string `basePath` and a [Paths Object](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#paths-object). It is _not_ a full [Swagger](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#swagger-object) specification.
 
 ```js
 app.api({
-  swagger: '2.0',
-  info: {
-    title: 'greetSpec',
-    version: '1.0'
-  },
+  basePath: '/',
   paths: {
-    '/': {
+    '/greet': {
       get: {
         'x-operation-name': greet,
         'x-controller-name': 'MyController',
@@ -95,17 +79,13 @@ app.api({
 app.controller(MyController);
 ```
 
-The `@api` decorator allows you to annotate your Controller with a specification, so LoopBack can call the `app.api()` function for you.
+It allows you to annotate your Controller with a specification, so LoopBack can call the `app.api()` function for you.
 
 ```js
 @api({
-  swagger: '2.0',
-  info: {
-    title: 'greetSpec',
-    version: '1.0'
-  },
+  basePath: '/',
   paths: {
-    '/': {
+    '/greet': {
       get: {
         'x-operation-name': greet,
         'x-controller-name': 'MyController',
