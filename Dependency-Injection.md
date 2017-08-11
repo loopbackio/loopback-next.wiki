@@ -61,3 +61,8 @@ class InfoController {
     return {pid: process.pid};
   }
 ```
+
+Recommended reading:
+
+ - [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection) on Wikipedia
+ - [Dependency Inversion Principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle) on Wikipedia
