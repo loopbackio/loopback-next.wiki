@@ -1,4 +1,4 @@
-LoopBack.next is a platform for building APIs.
+LoopBack.next is a platform for building APIs and Microservices.
 
 [[Get Started]] or [[Take the Tutorial]]
 
