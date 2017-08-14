@@ -63,7 +63,7 @@ app.api({
   paths: {
     '/greet': {
       get: {
-        'x-operation-name': greet,
+        'x-operation-name': 'greet',
         'x-controller-name': 'MyController',
         parameters: [{name: 'name', type: 'string', in: 'query'}],
         responses: {
@@ -87,7 +87,7 @@ The `@api` decorator allows you to annotate your Controller with a specification
   paths: {
     '/greet': {
       get: {
-        'x-operation-name': greet,
+        'x-operation-name': 'greet',
         'x-controller-name': 'MyController',
         parameters: [{name: 'name', type: 'string', in: 'query'}],
         responses: {
