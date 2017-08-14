@@ -8,7 +8,7 @@
 
 Basic Concepts
 - [[Sequence]]
-- [[Routing]]
+- [[Routes]]
 - [[Controllers]]
 - [[Context]]
 - [[Dependency Injection]]
