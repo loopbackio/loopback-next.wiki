@@ -25,13 +25,13 @@ This is a basic API Specification used in the following examples. It is an [Oper
 
 ```js
 const spec = {
-        parameters: [{name: 'name', type: 'string', in: 'query'}],
-        responses: {
-          '200': {
-            description: 'greeting text',
-            schema: {type: 'string'},
-          }
-        }
+  parameters: [{name: 'name', type: 'string', in: 'query'}],
+  responses: {
+    '200': {
+      description: 'greeting text',
+      schema: {type: 'string'},
+    }
+  }
 };
 ```
 
