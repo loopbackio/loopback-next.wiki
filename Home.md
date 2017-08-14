@@ -2,7 +2,7 @@ LoopBack.next is a platform for building APIs.
 
 [[Get Started]] or [[Take the Tutorial]]
 
-## Easily build APIs
+## Built for API developers
 
  - Define your API endpoints and schemas using the [OpenAPI](https://www.openapis.org/) standard
  - Write your endpoints in modern JavaScript using ES2017, `async` / `await`, modules
@@ -14,7 +14,7 @@ LoopBack.next is a platform for building APIs.
  - Maintain consistency by automating the validation of your endpoints and schemas  
  - First class support for [TypeScript](https://www.typescriptlang.org) (strongly typed JavaScript)
 
-## Build your Platform
+## Built for your Platform
 
  - Use LoopBack as a starting point for your own framework or platform
  - Build libraries of reusable components in a standardized way
