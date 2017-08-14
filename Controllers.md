@@ -79,7 +79,7 @@ app.api({
 app.controller(MyController);
 ```
 
-It allows you to annotate your Controller with a specification, so LoopBack can call the `app.api()` function for you.
+The `@api` decorator allows you to annotate your Controller with a specification, so LoopBack can call the `app.api()` function for you.
 
 ```js
 @api({
