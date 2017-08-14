@@ -24,6 +24,7 @@ For component developers creating new Binding, to avoid conflict with other pack
 ### Other Binding Keys
 |Name|Type|Description|
 |---|---|---|
+|`authentication.currentUser`|`UserProfile`|Authenticated user profile for the current request|
 |`authentication.operationMetadata`|`AuthenticationMetadata`|Authentication Metadata|
 |`authentication.strategy`|`Strategy`|Provider for a [passport](http://passportjs.org/) strategy|
 
@@ -52,7 +53,7 @@ _None_
 ### Other Binding Keys
 |Name|Type|Description|
 |---|---|---|
-|`api-spec`|`OpenApiSpec`|OpenAPI Specification describing your application's routes|
+|`application.apiSpec`|`OpenApiSpec`|OpenAPI Specification describing your application's routes|
 |`bindElement`|`BindElement`|Convenience provider function to bind value to `Context`|
 |`components.${component.name}`|`Component`|Components used by your application|
 |`controllers.${controller.name}`|`ControllerClass`|The controller's bound to the application|
