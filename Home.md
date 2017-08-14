@@ -1,4 +1,4 @@
-LoopBack.next is a platform for building APIs and Microservices.
+LoopBack.next is a platform for building APIs and Microservices in Node.js.
 
 [[Get Started]] or [[Take the Tutorial]]
 
