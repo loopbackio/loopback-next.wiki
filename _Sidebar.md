@@ -4,6 +4,7 @@
 - [[Get started]]
 - [[Installation]]
 - [[Take the tutorial]]
+- [[Glossary]]
 
 ### Concepts
 - [Conceptual differences between v3 and v4](Conceptual-differences-between-LoopBack-v3-and-v4)
