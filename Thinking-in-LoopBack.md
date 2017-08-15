@@ -256,10 +256,11 @@ import validateApiSpec from '@loopback/testlab';
 import {OpenApiSpec} from '@loopback/openapi-spec';
 
 describe('validate api spec', () => {
-  // let spec: OpenApiSpec;
+  let app: Application = createApp();
+  let apiSpec: OpenApiSpec = app.getApiSpec();
 
   it('api spec is valid', async () => {
-    await validateApiSpec(spec);
+    await validateApiSpec(apiSpec);
   });
 });
 ```
