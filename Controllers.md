@@ -1,7 +1,7 @@
-A `Controller` is a class that group methods that implement related business logic. `Controllers` only operate on processed input and abstractions of backend services / databases.
+A `Controller` is a class that implements operations defined by application's REST API. It implements an application's business logic and acts as a bridge between the HTTP/REST API and domain/database models.
+A `Controller` operates only on processed input and abstractions of backend services / databases.
 
-
-# Operations
+## Operations
 
 In the previous Operation example, the `greet()` operation was defined as a plain JavaScript function. The example below shows this as a Controller method.
 
@@ -19,7 +19,7 @@ class MyController {
 }
 ```
 
-# Routing to Controllers
+## Routing to Controllers
 
 This is a basic API Specification used in the following examples. It is an [Operation Object](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#operation-object).
 
@@ -53,7 +53,7 @@ class MyController {
 app.controller(MyController);
 ```
 
-# Specifying Controller APIs
+## Specifying Controller APIs
 
 For larger LoopBack applications, you can organize your routes into API Specifications using the OpenAPI specification. The `@api` decorator takes a spec with type `ControllerSpec` which comprises of a string `basePath` and a [Paths Object](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#paths-object). It is _not_ a full [Swagger](https://github.com/OAI/OpenAPI-Specification/blob/0e51e2a1b2d668f434e44e5818a0cdad1be090b4/versions/2.0.md#swagger-object) specification.
 
@@ -107,7 +107,7 @@ class MyController {
 app.controller(MyController);
 ```
 
-# Writing Controller Methods
+## Writing Controller Methods
 
 Below is an example Controller that uses several built in helpers (decorators). These helpers give LoopBack hints about the Controller methods.
 
@@ -131,4 +131,4 @@ class HelloController {
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Routes) | [Next](https://github.com/strongloop/loopback-next/wiki/Context)
+[Prev](Routes) | [Next](Context)
