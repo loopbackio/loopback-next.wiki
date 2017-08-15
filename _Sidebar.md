@@ -25,7 +25,7 @@ Guides
 - [[Context (Advanced)]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
-- [[Conceptual differences between LB3 to LB4]]
+- [Conceptual differences v3 and v4](Conceptual-differences-between-LoopBack-v3-and-v4)
 - [[Migrating between LB3 to LB4]]
 
 ### Community
