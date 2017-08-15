@@ -1,6 +1,6 @@
-The implementation of API endpoints.
+**NOTE: This article is superseded by [[Controllers]].**
 
-# GET /greet in a custom HelloWorld controller
+`GET /greet in a custom HelloWorld controller`
 
 ```
 class HelloWorldController extend Controller {
