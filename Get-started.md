@@ -20,6 +20,8 @@ In the following guides we will slowly introduce the fundamental concepts of Loo
 
 If you want to try it out locally follow the instructions on the [[Installation]] guide next, then [[Take the tutorial]].  Let's go!
 
+> NOTE: See also [[Getting started tutorial]].  Anything useful to copy over from there?
+
 ---
 
 [Prev](https://github.com/strongloop/loopback-next/wiki/Home) | [Next](https://github.com/strongloop/loopback-next/wiki/Installation)
