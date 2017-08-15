@@ -113,6 +113,24 @@ class HelloController {
 
 These "sugar" decorators allow you to quickly build up your application without having to code up all the additional logic by simply giving LoopBack hints (in the form of metadata) to your intent.
 
+## From old article
+
+> This is from an old wiki article on Context. Anything worth keeping here?
+
+Organizing bindings:
+
+- Tagged bindings
+  - what are they
+  - fetching and retrieving via tags
+
+Finding:
+
+- Get
+- GetSync
+- Get Binding
+- Glob support
+- Finding by key (find)
+- Finding by tag
 ---
 
 [Prev](https://github.com/strongloop/loopback-next/wiki/Controllers) | [Next](https://github.com/strongloop/loopback-next/wiki/Dependency-Injection)
