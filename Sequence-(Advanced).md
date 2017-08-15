@@ -8,11 +8,17 @@ This example demonstrates determining which endpoint (controller method) to invo
 import {findRoute} from '@loopback/core'
 
 const API_SPEC = {
-  basePath: '/',
+  basePath: "/",
   paths: {
-    '/greet': {
+    "/greet": {
       get: {
-        'x-operation-name': 'greet'
+        "x-operation-name": "greet",
+        responses: {
+          "200": {
+            description: "greeting text",
+            schema: { type: "string" }
+          }
+        }
       }
     }
   }
