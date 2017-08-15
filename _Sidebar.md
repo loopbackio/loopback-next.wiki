@@ -1,4 +1,3 @@
-### LoopBack
 - [[Home]]
 
 ### Docs
@@ -6,7 +5,7 @@
 - [[Installation]]
 - [[Take the tutorial]]
 
-Basic Concepts
+### Concepts
 - [[Sequence]]
 - [[Routes]]
 - [[Controllers]]
@@ -15,7 +14,7 @@ Basic Concepts
 - [[Repositories]]
 - [[Thinking in LoopBack]]
 
-Guides
+### Guides
 - [[Using Components]]
 - [[Writing Components]]
 - [[Services]]
