@@ -6,13 +6,14 @@
 - [[Take the tutorial]]
 
 ### Concepts
+- [Conceptual differences between v3 and v4](Conceptual-differences-between-LoopBack-v3-and-v4)
+- [[Thinking in LoopBack]]
 - [[Sequence]]
 - [[Routes]]
 - [[Controllers]]
 - [[Context]]
 - [[Dependency Injection]]
 - [[Repositories]]
-- [[Thinking in LoopBack]]
 
 ### Guides
 - [[Using Components]]
@@ -24,8 +25,7 @@
 - [[Context (Advanced)]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
-- [Conceptual differences v3 and v4](Conceptual-differences-between-LoopBack-v3-and-v4)
-- [[Migrating between LB3 to LB4]]
+- [[Migrating from v3 to v4]]
 
 ### Community
 - [[Contributing]]
