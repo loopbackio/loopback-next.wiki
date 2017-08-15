@@ -97,7 +97,7 @@ const SearchableResource = (resource) => ({
 Now that we have a reusable resource we need to define the unique aspects of each actual Resource:
 
 ```shell
-npm i deep-assign
+npm install --save deep-assign
 ```
 
 ```js
@@ -117,7 +117,7 @@ const BaseSchema = {
   }
 };
 
-const ProductBaseSchema = deepAssign(BaseSchema, {
+const ProductBaseSchema = deepAssign({}, BaseSchema, {
   "properties": {
     "price": {
       "type": "number",
@@ -127,7 +127,7 @@ const ProductBaseSchema = deepAssign(BaseSchema, {
   }
 });
 
-const ProductSearchItemSchema = deepAssign(ProductBaseSchema, {
+const ProductSearchItemSchema = deepAssign({}, ProductBaseSchema, {
   "properties": {
     "category": {
       "description": "the category",
@@ -139,7 +139,7 @@ const ProductSearchItemSchema = deepAssign(ProductBaseSchema, {
   }
 });
 
-const ProductDetailSchema = deepAssign(ProductBaseSchema, {
+const ProductDetailSchema = deepAssign({}, ProductBaseSchema, {
   "properties": {
     "description": {
       "description": "the product description",
@@ -148,7 +148,7 @@ const ProductDetailSchema = deepAssign(ProductBaseSchema, {
   }
 });
 
-const DealSearchItemSchema = deepAssign(BaseSchema, {
+const DealSearchItemSchema = deepAssign({}, BaseSchema, {
   "properties": {
     "label": {
       "type": "string",
@@ -159,7 +159,7 @@ const DealSearchItemSchema = deepAssign(BaseSchema, {
   }
 });
 
-const DealDetailSchema = deepAssign(BaseSchema, {
+const DealDetailSchema = deepAssign({}, BaseSchema, {
   "properties": {
     "label": {
       "type": "string",
@@ -170,7 +170,7 @@ const DealDetailSchema = deepAssign(BaseSchema, {
   }
 });
 
-const CategoryListItemSchema = deepAssign(BaseSchema, {
+const CategoryListItemSchema = deepAssign({}, BaseSchema, {
   "properties": {
     "shortDescription": {
       "type": "string"
@@ -178,7 +178,7 @@ const CategoryListItemSchema = deepAssign(BaseSchema, {
   }
 });
 
-const CategoryDetailSchema = deepAssign(BaseSchema, {
+const CategoryDetailSchema = deepAssign({}, BaseSchema, {
   "properties": {
     "featuredProducts": {
       "type": "array",
@@ -222,9 +222,9 @@ const CategoryResource = SearchableResource({
   path: '/category'
 });
 
-spec = deepAssign(spec, DealResource);
-spec = deepAssign(spec, CategoryResource);
-spec = deepAssign(spec, ProductResource);
+spec = deepAssign({}, spec, DealResource);
+spec = deepAssign({}, spec, CategoryResource);
+spec = deepAssign({}, spec, ProductResource);
 ```
 
 The `spec` object above is a fully defined OpenAPI specification that LoopBack
