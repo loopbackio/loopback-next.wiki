@@ -56,36 +56,28 @@ To promote reusability in our API implementation, we can define a resource types
 const SearchableResource = (resource) => ({
   paths: {
     [`/${resource.searchPath}`]: { // pattern
+      parameters: [{ name: `${resource.name}`, type: "string", in: "query" }],
       get: {
         'x-operation-name': 'search',
         'x-controller-name': resource.controller,
-        params: {
-          query: {
-            type: 'string',
-            source: 'query'
-          }
-        },
         responses: {
           200: {
-            type: 'array',
-            items: resource.searchItemSchema
+            description: "successful response",
+            schema: resource.searchItemSchema
           }
         }
       }
     },
     [`/${resource.path}/{slug}`]: { // pattern
+      parameters: [{ name: "slug", type: "string", in: "path" }],
       get: {
         'x-operation-name': 'getDetails',
         'x-controller-name': resource.controller,
-        params: {
-          slug: {
-            type: 'string',
-            source: 'path'
-          }
         },
         responses: {
           200: {
-            type: resource.detailSchema
+            description: "successful response",
+            schema: resource.detailSchema
           }
         }
       }
@@ -103,6 +95,7 @@ npm install --save deep-assign
 ```js
 import deepAssign = require('deep-assign');
 const BaseSchema = {
+  type: "object",
   "properties": {
     "id": {
       "description": "The unique identifier for a product",
@@ -195,7 +188,7 @@ the API Specification in outline form.
 
 ```js
 let spec = {
-  baseURL: '/api'
+  basePath: '/api'
 };
 
 const ProductResource = SearchableResource({
@@ -203,7 +196,8 @@ const ProductResource = SearchableResource({
   searchItemSchema: ProductSearchItemSchema,
   detailSchema: ProductDetailSchema,
   searchPath: '/products',
-  path: '/product'
+  path: '/product',
+  name: 'ProductResource'
 });
 
 const DealResource = SearchableResource({
@@ -211,7 +205,8 @@ const DealResource = SearchableResource({
   searchItemSchema: DealSearchItemSchema,
   detailSchema: DeailescriptionSchema,
   searchPath: '/deals',
-  path: '/deal'
+  path: '/deal',
+  name: "DealResource"
 });
 
 const CategoryResource = SearchableResource({
@@ -219,7 +214,8 @@ const CategoryResource = SearchableResource({
   searchItemSchema: ProductSearchItemSchema,
   detailSchema: {},
   searchPath: '/category/{slug}/products',
-  path: '/category'
+  path: '/category',
+  name: "CategoryResource"
 });
 
 spec = deepAssign({}, spec, DealResource);
