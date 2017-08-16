@@ -1,4 +1,4 @@
-A Repository is a type of [[Service]] that represents a collection of data within a DataSource.
+A Repository is a type of [Service](Services) that represents a collection of data within a DataSource.
 
 See:
 - [[Persisting Data with Repositories]]
