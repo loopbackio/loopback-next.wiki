@@ -26,7 +26,22 @@ The starting point of this flavour of JavaSript is [`es6`](http://www.ecma-inter
  - `async` / `await`
  - es2015-modules
 
-**All documentation should be written in this flavor of JavaScript.**
+**All examples and snippets in the documentation should use this flavor of JavaScript.**
+
+## API Documentation
+
+We will use [TypeDoc](http://typedoc.org/) for API documentation.
+
+General plan is to have app like apidocs.strongloop.com that calls TypeDoc or .ts modules and strong-docs for .js modules.
+
+**Temporary API Reference (until we publish to npm/apidocs.strongloop.com)**
+
+*   [authentication](https://strongloop.github.io/loopback-next-apidocs/pac-auth/index.html)
+*   [context](https://strongloop.github.io/loopback-next-apidocs/pac-context/index.html)
+*   [core](https://strongloop.github.io/loopback-next-apidocs/pac-core/index.html)
+*   [openapi-spec](https://strongloop.github.io/loopback-next-apidocs/pac-open-api-spec/index.html)
+*   [openapi-spec-builder](https://strongloop.github.io/loopback-next-apidocs/pac-open-api-spec-builder/index.html)
+*   [repository](https://strongloop.github.io/loopback-next-apidocs/pac-repository/index.html)
 
 ## Documentation Outline
 
@@ -190,3 +205,8 @@ controller
   - creating mocks
   - creating stubs
   - creating spys
+
+## Loose Ends
+
+The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, or included in the docs in some other way.  Most importantly, they should not be forgotten!
+
