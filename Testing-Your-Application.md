@@ -1,10 +1,10 @@
-# Setup
+## Setup
 
-## With `loopback-cli` -- missing
+### With `loopback-cli` -- missing
 
 If you are just getting started with LoopBack, we recommend using `loopback-cli`. It's ready to use and installs simply by `npm install -g loopback-cli`. You don't need to do any extra steps for setup, and can head straight to the [next section](https://github.com/strongloop/loopback-next/wiki/Testing-Your-Application#acceptance-testing).
 
-## Without `loopback-cli`
+### Without `loopback-cli`
 
 If you have an existing application you'll need to install a few packages to make everything work well together. Minimally, you will need `@loopback/testlab` and `mocha`.
 
@@ -29,7 +29,7 @@ Your package.json should look something like:
 
 And you're good to go.
 
-# Acceptance testing
+## Acceptance testing
 
 Let's create an application that returns "hello world" for GET / requests.
 
@@ -103,7 +103,7 @@ Takeaways:
 
 The code for this example is available at [[examples/acceptance-testing]].
 
-# Unit testing
+## Unit testing
 
 Some interesting things to note above is how the business logic of the application is coupled to the sequence.
 
@@ -205,7 +205,7 @@ Takeaways:
 
 The code for this example is available at [[examples/unit-testing]].
 
-# Integration testing - WIP
+## Integration testing - WIP
 
 While acceptance tests and unit tests get us most of the way there, sometimes we only want to test a few units together in isolation. As long as those units together, we can be fairly sure the entire application will continue to work as expected.
 
@@ -214,7 +214,6 @@ To show an example of this, say we want to organize our routes into a [[Controll
 Let's begin by refactoring the application to use a [[Controller]] together with the route handler. As usual, start by writing a test:
 
 ```
-
 // prod.comproot.json
 {
   capitalize: '/path/to/capitalize.js#capitalize',
@@ -246,7 +245,7 @@ describe('GreetController.greet()', () => {
      expect(greetController.greet()).to.equal('hello BOB');
   });
 });
-```
+
 
 export default class Test {
   const capitalize = this.capitalize;
@@ -259,6 +258,7 @@ export default class Test {
     this.capitalize();
   }
 }
+```
 
 Notes:
 
@@ -290,8 +290,8 @@ class GreetController {
 }
 ```
 
-a - route handlerisolation unit
-b - greet isolation unit
+- **a** - route handlerisolation unit
+- **b** - greet isolation unit
 
 Fairly straightfoward. Run the tests again:
 
@@ -352,7 +352,7 @@ Takeaways:
 1. Integration tests do not guarantee your application still works as a whole (only the units under test), you still need acceptance tests!
 1. Easier to set up and get going than acceptance tests
 
-# Conclusion
+## Conclusion
 
 That's all there is to it. We can summarize the entire process to:
 
