@@ -214,7 +214,6 @@ The following pages exist in the wiki, but are not in the navigation sidebar.  T
 - [[API Specification]]
 - [[Application]]
 - [[Connector]]
-- [[Customization]]
 - [[DataSource]]
 - [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
 - [[Model]]
