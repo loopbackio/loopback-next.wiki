@@ -211,18 +211,18 @@ controller
 
 The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, deleted, or included in the docs in some other way.  Most importantly, they should not be forgotten!
 
+- [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
+- [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
+
+These are "stub pages with little or no content - need to either delete or complete:
 - [[API Specification]]
 - [[Application]]
 - [[Connector]]
 - [[DataSource]]
-- [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
 - [[Model]]
-- [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
 - [[Server]]
 - [[Services]]
 - [[Tools]]
-
-May be able to delete (confirm):
-- [[Images]]
+- [[Images]] (this looks superfluous - confirm)
 
 
