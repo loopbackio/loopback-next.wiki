@@ -28,6 +28,7 @@
 
 ### Community
 - [[Contributing]]
+- [[Feature proposals]]
 - [[Documentation Plan]]
 
 ### References
