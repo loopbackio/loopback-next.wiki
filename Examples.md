@@ -1,23 +1,6 @@
-Name|
-[Hello world](https://github.com/strongloop/loopback-next-hello-world)
-
-
-Examples with step-by-step guides to follow.
-
-- [Getting started](https://github.com/strongloop/loopback-next/wiki/Getting-started-tutorial)
-  - How to use LoopBack-next
-  - Introduction to the basic constructs
-
-# Examples
-
-No step-by-step guides to follow, usually just enough content to demonstrate the topic.
-
-- [loopback-next-example](https://github.com/strongloop/loopback-next-example)
-  - How to design your infrastructure using a microservices with LoopBack-next
-
----
-
-> WIP
+Currently, there are two main examples:
+- "Hello World" - [loopback-next-hello-world](https://github.com/strongloop/loopback-next-hello-world).  Ultimately, this will have an accompanying tutorial to help introduce developers to LB-next.
+- [loopback-next-example](https://github.com/strongloop/loopback-next-example). This will demonstrate how to design your infrastructure using a microservices with LoopBack-next
 
 **Tutorials**
 - [[Testing Your Application]]
