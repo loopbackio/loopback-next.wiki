@@ -23,3 +23,10 @@ LoopBack.next is a platform for building APIs and Microservices in Node.js.
 ---
 
 [Next](https://github.com/strongloop/loopback-next/wiki/Get-started)
+
+---
+
+## Project docs 
+
+These are not draft user docs, but include important project-related information:
+- [[Benchmarks]]
