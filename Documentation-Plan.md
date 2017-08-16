@@ -209,5 +209,21 @@ controller
 
 ## Loose Ends
 
-The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, or included in the docs in some other way.  Most importantly, they should not be forgotten!
+The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, deleted, or included in the docs in some other way.  Most importantly, they should not be forgotten!
+
+- [[API Specification]]
+- [[Application]]
+- [[Connector]]
+- [[Customization]]
+- [[DataSource]]
+- [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
+- [[Model]]
+- [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
+- [[Server]]
+- [[Services]]
+- [[Tools]]
+
+May be able to delete (confirm):
+- [[Images]]
+
 
