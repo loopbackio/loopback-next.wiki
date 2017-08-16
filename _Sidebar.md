@@ -22,7 +22,6 @@
 - [[Persisting Data with Repositories]]
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
-- [[Context (Advanced)]]
 - [[Sequence (Advanced)]]
 - [[Testing Your Application (Advanced)]]
 - [[Migrating from v3 to v4]]
