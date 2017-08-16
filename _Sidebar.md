@@ -35,5 +35,4 @@
 - [[FAQ]]
 - [[Glossary]]
 - [[Reserved binding keys]]
-- [[Meeting notes]]
 - [[Upcoming releases]]
