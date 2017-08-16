@@ -56,10 +56,10 @@ To promote reusability in our API implementation, we can define a resource types
 const SearchableResource = (resource) => ({
   paths: {
     [`/${resource.searchPath}`]: { // pattern
-      parameters: [{ name: `${resource.name}`, type: "string", in: "query" }],
       get: {
         'x-operation-name': 'search',
         'x-controller-name': resource.controller,
+        parameters: [{ name: `${resource.name}`, type: "string", in: "query" }],
         responses: {
           200: {
             description: "successful response",
@@ -69,11 +69,10 @@ const SearchableResource = (resource) => ({
       }
     },
     [`/${resource.path}/{slug}`]: { // pattern
-      parameters: [{ name: "slug", type: "string", in: "path" }],
       get: {
         'x-operation-name': 'getDetails',
         'x-controller-name': resource.controller,
-        },
+        parameters: [{ name: "slug", type: "string", in: "path" }],
         responses: {
           200: {
             description: "successful response",
