@@ -28,5 +28,7 @@ LoopBack.next is a platform for building APIs and Microservices in Node.js.
 
 ## Project docs 
 
-These are not draft user docs, but include important project-related information:
+These are not draft user docs, but may include important project-related information (review needed):
+
 - [[Benchmarks]]
+- [[CLI]]
