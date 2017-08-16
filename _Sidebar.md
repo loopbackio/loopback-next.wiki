@@ -1,7 +1,7 @@
 ### [[Home]]
 
 ### Docs
-- [[Get started]]
+- [[Getting started]]
 - [[Installation]]
 
 ### Concepts
