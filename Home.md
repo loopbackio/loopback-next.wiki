@@ -1,6 +1,6 @@
 LoopBack.next is a platform for building APIs and Microservices in Node.js.
 
-[[Get Started]] or [[Take the Tutorial]]
+Start with [[Getting Started]].
 
 ## Built for API developers
 
