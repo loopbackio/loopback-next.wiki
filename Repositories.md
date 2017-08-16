@@ -1,4 +1,8 @@
-See https://github.com/strongloop/loopback-next/tree/master/packages/repository
+A Repository is a type of [[Service]] that represents a collection of data within a DataSource.
+
+See:
+- [[Persisting Data with Repositories]]
+- Code: https://github.com/strongloop/loopback-next/tree/master/packages/repository
 
 ---
 
