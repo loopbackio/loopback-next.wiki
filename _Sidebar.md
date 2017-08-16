@@ -6,7 +6,7 @@
 - [[Take the tutorial]]
 
 ### Concepts
-- [Conceptual differences between v3 and v4](Conceptual-differences-between-LoopBack-v3-and-v4)
+- [Differences between v3 and v4](Conceptual-differences-between-LoopBack-v3-and-v4)
 - [[Thinking in LoopBack]]
 - [[Sequence]]
 - [[Routes]]
