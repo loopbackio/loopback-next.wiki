@@ -22,7 +22,7 @@ Start with [[Getting Started]].
 
 ---
 
-[Next](https://github.com/strongloop/loopback-next/wiki/Get-started)
+[Next](Getting-started)
 
 ---
 
