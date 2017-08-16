@@ -32,3 +32,4 @@ These are not draft user docs, but may include important project-related informa
 
 - [[Benchmarks]]
 - [[CLI]]
+- [[Coding style guide]]
