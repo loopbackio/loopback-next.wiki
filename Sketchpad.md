@@ -1,3 +1,20 @@
+- [Spike: LoopBack + Native TypeScript](#spike-loopback--native-typescript)
+- [Testing your LoopBack app](#testing-your-loopback-app)
+- [Routing](#routing)
+- [Request routing](#request-routing)
+- [New dev stack](#new-dev-stack)
+  - [New Stack](#new-stack)
+  - [Considerations](#considerations)
+    - [VS Code](#vs-code)
+    - [Cucumber](#cucumber)
+    - [TypeScript Definitions](#typescript-definitions)
+- [Model repository controller](#model-repository-controller)
+- [DI](#di)
+- [Custom per request context for controllers](#custom-per-request-context-for-controllers)
+- [Context design](#context-design)
+  - [Current e2e](#current-e2e)
+  - [Prototype](#prototype)
+
 ## Spike: LoopBack + Native TypeScript
 
 This wiki entry documents our findings during the spike to rewrite / introduce TypeScript into LoopBack as a `first class citizen`. We will outline the experience we had doing so below and provide suggestions for next steps.
