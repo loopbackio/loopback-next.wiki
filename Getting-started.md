@@ -1,4 +1,4 @@
-Below is the most basic LoopBack.next application.
+Here is the most basic LoopBack.next application:
 
 ```js
 import {Application} from '@loopback/core';
@@ -16,9 +16,11 @@ app.handler((sequence, request, response) => {
 
 The example above creates an `Application` that responds to all HTTP requests with the text "Hello World".
 
-In the following guides we will slowly introduce the fundamental concepts of LoopBack.next required to build scalable, maintainable and consistent APIs.
+To see what the complete application looks like, see [loopback-next-hello-world](https://github.com/strongloop/loopback-next-hello-world/).
 
-If you want to try it out locally follow the instructions on the [[Installation]] guide next, then [[Take the tutorial]].  Let's go!
+The following guides introduce the fundamental concepts of LoopBack.next required to build scalable, maintainable, and consistent APIs.
+
+If you want to try it out locally follow the instructions on the [[Installation]] guide.  Let's go!
 
 ---
 
