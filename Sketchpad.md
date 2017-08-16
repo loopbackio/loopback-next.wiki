@@ -1,10 +1,8 @@
-# TypeScript spike
-
-# Spike: LoopBack + Native TypeScript
+## Spike: LoopBack + Native TypeScript
 
 This wiki entry documents our findings during the spike to rewrite / introduce TypeScript into LoopBack as a `first class citizen`. We will outline the experience we had doing so below and provide suggestions for next steps.
 
-## **To native or not to native that is the question.**
+### **To native or not to native that is the question.**
 
 When adopting TypeScript we have two choices:
 
@@ -12,7 +10,7 @@ When adopting TypeScript we have two choices:
  - userland - document and support TypeScript in user apps
 
 
-### **Native**
+#### **Native**
 
 Pros
  - Dog fooding / practice what we preach
@@ -44,7 +42,7 @@ Additional concerns from https://github.com/strongloop/loopback-next/issues/6
  - [ ] Are static methods inherited in ES6/TypeScript classes? In the current design, most data-access methods are static, i.e. MyModel.create, and inherited from base PersistedModel.
  - Performance impacts: Promises seems to add 2x runtime overhead to callbacks. Async/await adds 3-5x overhead on top of raw Bluebird promises.
 
-### **Userland**
+#### **Userland**
 
 Pros
  - Allows us to claim another language
@@ -63,8 +61,7 @@ Cons
  - Large manual documentation effort (examples in javascript + typescript)
 
 
-
-# Testing your LoopBack app
+## Testing your LoopBack app
 
 Goals for testing / DI design:
 
@@ -120,8 +117,6 @@ export class CodeHubApplication extends Application {
 }
 
 
-
-
 // tests/int/HelloController.test.ts
 
 
@@ -163,7 +158,7 @@ const suite = module.exports = function(request) {
 suite.dependencies = [Client];
 ```
 
-# Routing
+## Routing
 
 For things we want app devs to customize, we should be injecting behaviour/strategy, not re-binding values. That way the code implementing the actual (business) logic can stay decoupled from our IoC container (`ctx.bind`).
 
@@ -328,17 +323,11 @@ const app = new Application();
 
       app.get(OPERATION);
 
-      
-
       router.invoke = () => {
-
-         
 
       }
 
     });
-
-
 
 http.createServer handler fn
 
@@ -376,12 +365,9 @@ http.createServer handler fn
         ctx.bind(OPERATION_NAME, Controller.name + '.' + method.name);
 
            
-
         c authorize, etc.
 
-
         const result = await super.invoke(Controller, method, args);
-
 
          // perform any post-processing
 
@@ -403,7 +389,6 @@ http.createServer handler fn
         return args;
 
       }
-
       
 
       validateArgs(req, args) {
@@ -514,14 +499,11 @@ http.createServer handler fn
     });
 
         
-
-
     // EXAMPLE of doing DependencyInjection with IoC at function-level 
 
     // Too many levels of inception, Miroslav prefers class-based design
 
     // shown a bit above
-
 
     // default
 
@@ -548,7 +530,6 @@ http.createServer handler fn
 
     });
 
-
     class SwaggerRouter {
 
       constructor(@inject('OPERATION_ARGS_PARSER_BUILDER') private parserBuilder:
@@ -558,12 +539,9 @@ http.createServer handler fn
       }
 
     }
-
-
-
 ```
 
-# Request routing
+## Request routing
 
 ![](https://raw.githubusercontent.com/strongloop/loopback-next/master/docs/img/request%20routing.png?token=AAcNlE8Eaj2TeAjYAb3OOjVOelophNrRks5Ypy5zwA%3D%3D)
 
@@ -578,14 +556,12 @@ The design time `APIDefinition` is a super-set of the OpenAPI specification. Thi
 **Run Time**
 
 Requests are routed using the API definition's `baseUrl` and the operation's `verb` and `path`. In the diagram above, the `baseUrl` is `/the/notes` and the operation verb and path are `GET /`.
- 
 
-
-# New dev stack
+## New dev stack
 
 For now this is a scratch pad to jot down notes as we are implementing/refactoring 4.x. This will likely evolve into actual documentation. For now its a way to keep track of details, pain points, pros/cons, etc of the new dev stack.
 
-## New Stack
+### New Stack
 
 | Name        | Description                                                   |
 |-------------|---------------------------------------------------------------|
@@ -599,14 +575,14 @@ For now this is a scratch pad to jot down notes as we are implementing/refactori
 | ts-node     | TypeScript execution environment for node (no build required) |
 | typings     | TypeScript Definition Manager                                 |
 
-## Considerations
+### Considerations
 
 Candidate|Description
 ---|---
 https://greenkeeper.io/|Keeping packages up to date
 
 
-### VS Code
+#### VS Code
 
  - On MacOS 10.12 (Sierra) VS Code 1.8 crashes on startup for @ritch, had to install 1.9 (dev preview). [details in this issue](https://github.com/Microsoft/vscode/issues/18521)
  - Committing `.vscode/settings.json` and `.vscode/launch.json` means we can share useful editor settings.
@@ -614,7 +590,7 @@ https://greenkeeper.io/|Keeping packages up to date
   - gherkin syntax highlighting
   - gherkin indent (makes writing gherkin much less painful)
 
-### Cucumber
+#### Cucumber
 
 Basic module test structure:
 
@@ -636,14 +612,14 @@ Basic module test structure:
     /support.ts
 ```
 
-### TypeScript Definitions
+#### TypeScript Definitions
 
 ```
 # just install the @types def package
 npm install --save-dev @types/node
 ```
 
-# Model repository controller
+## Model repository controller
 
 Usage:
 
@@ -679,7 +655,7 @@ class ModelRepositoryController<Repo> {
 }
 ```
 
-# DI
+## DI
 
 
 ```js
@@ -775,7 +751,7 @@ Decorator.decorate(MyController, ...);
 Decorator.decorate()
 ```
 
-# Custom per request context for controllers
+## Custom per request context for controllers
 
 *Just a blueprint to show one of possible implementations.*
 
@@ -835,9 +811,9 @@ class Context implements Bindable {
 }
 ```
 
-# Context design
+## Context design
 
-## Current e2e
+### Current e2e
 ```
 let app = new Context();
 let server = new Server();
@@ -907,7 +883,7 @@ server.on('request', async (req, res) {
 });
 ```
 
-## Prototype
+### Prototype
 
 ```
 let container = new Container();
