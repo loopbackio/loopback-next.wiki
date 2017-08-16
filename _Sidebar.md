@@ -3,7 +3,6 @@
 ### Docs
 - [[Get started]]
 - [[Installation]]
-- [[Take the tutorial]]
 
 ### Concepts
 - [LoopBack v4 vs. v3](Conceptual-differences-between-LoopBack-v3-and-v4)
