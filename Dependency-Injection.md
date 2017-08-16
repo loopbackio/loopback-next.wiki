@@ -26,7 +26,7 @@ Dependency Injection makes the code easier to extend and customize, because the 
 
 ## Flavors of Dependency Injection
 
-LoopBack supports to kinds of dependency injection:
+LoopBack supports two kinds of dependency injection:
 
  1. constructor injection: the dependencies are provided as arguments of the class constructor.
  2. property injection: the dependencies are stored in instance properties after the class was constructed.
