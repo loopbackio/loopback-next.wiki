@@ -4,7 +4,7 @@
 
 **Application**: A container of components. For more information, see [[Application]].
 
-**Component**: A reusable bundle of Bindings, [Controllers](Controller), [Services](Service), [Repositories](Repository), and [Models](Model).  For more information, see [[Component]].
+**Component**: A reusable bundle of Bindings, [[Controllers]], [Services](Service), [Repositories](Repository), and [Models](Model).  For more information, see [[Component]].
 
 **Connector**: An interface that abstracts underlying backend systems (for example, database, web service, and so on). For more information, see [[Connector]].
 
@@ -22,6 +22,6 @@
 
 **Sequence**: A stateless grouping of actions that control how an Application responds to requests.
 
-**Service**: Operations implemented in an external system. For more information, see [[Service]].
+**Service**: Operations implemented in an external system. For more information, see [[Services]].
 
-**Repository**: A type of [[Service]] that represents a collection of data within a DataSource. For more information, see [[Repository]]
+**Repository**: A type of [Service](Services) that represents a collection of data within a DataSource. For more information, see [[Repositories]]
