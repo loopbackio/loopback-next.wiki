@@ -1,3 +1,14 @@
+**Contents**
+
+- [What is a Sequence?](#what-is-a-sequence)
+- [Elements](#elements)
+- [Actions](#actions)
+- [Custom Sequences](#custom-sequences)
+
+See also [[See also [[Sequence (Advanced)]].
+
+## What is a Sequence?
+
 A `Sequence` is a stateless grouping of Actions that allow you to control how an `Application` produces responses for requests.
 
 ```js
