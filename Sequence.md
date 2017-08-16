@@ -5,7 +5,7 @@
 - [Actions](#actions)
 - [Custom Sequences](#custom-sequences)
 
-See also [[See also [[Sequence (Advanced)]].
+See also [[Sequence (Advanced)]].
 
 ## What is a Sequence?
 
