@@ -1,3 +1,7 @@
+- [Overview](#overview)
+- [Documentation Outline](#documentation-outline)
+- [Loose Ends](#loose-ends)
+
 ## Overview
 
 LoopBack.next is currently in alpha release and in process of being documented. Read this brief guide to understand how to contribute to docs or how to consume the documentation.
