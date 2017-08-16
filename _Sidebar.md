@@ -28,6 +28,7 @@
 
 ### Community
 - [[Contributing]]
+- [[Documentation Plan]]
 
 ### References
 - [[Examples]]
