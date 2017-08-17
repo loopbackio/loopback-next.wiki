@@ -52,107 +52,107 @@ export class AccountController {
 When you want to define new CRUD methods for your application, you will need to modify the API Definitions and their corresponding methods in your controller. Here are examples of some basic CRUD methods:
 1. Create API Definition:
 ```javascript
-   '/accounts/create': {
-      post: {
-        'x-operation-name': 'createAccount',
-        parameters: [
-          {
-            name: 'accountInstance',
-            in: 'body',
-            description: 'The account instance to create.',
-            required: true,
-            type: 'object'
-          },
-        ],
-        responses: {
-          200: {
-            schema: {
-              accountInstance: "#/definitions/Account"
-            },
-          },
+'/accounts/create': {
+  post: {
+    'x-operation-name': 'createAccount',
+    parameters: [
+      {
+        name: 'accountInstance',
+        in: 'body',
+        description: 'The account instance to create.',
+        required: true,
+        type: 'object'
+      },
+    ],
+    responses: {
+      200: {
+        schema: {
+          accountInstance: "#/definitions/Account"
         },
       },
+    },
+  },
 }
 ```
 Create Controller method:
 ```javascript
- async createAccount(accountInstance) {
-    return await this.repository.create(accountInstance);
+async createAccount(accountInstance) {
+  return await this.repository.create(accountInstance);
 }
 ```
 2. Find API Definition:
 ```javascript
-   '/accounts': {
-      get: {
-        'x-operation-name': 'getAccount',
-        parameters: [
-          {
-            name: 'filter',
-            in: 'query',
-            description: 'The criteria used to narrow down the number of accounts returned.',
-            required: false,
-            type: 'object'
-          }
-        ],
-        responses: {
-          200: {
-            schema: {
-              type: 'array',
-              items: '#/definitions/Account'
-            },
-          },
+'/accounts': {
+  get: {
+    'x-operation-name': 'getAccount',
+    parameters: [
+      {
+        name: 'filter',
+        in: 'query',
+        description: 'The criteria used to narrow down the number of accounts returned.',
+        required: false,
+        type: 'object'
+      }
+    ],
+    responses: {
+      200: {
+        schema: {
+          type: 'array',
+          items: '#/definitions/Account'
         },
       },
+    },
+  },
 },
 ```
 Find Controller method:
 ```javascript
-  async getAccount(filter) {
-    return await this.repository.find(JSON.parse(filter));
+async getAccount(filter) {
+  return await this.repository.find(JSON.parse(filter));
 }
 ```
 3. Update API Definition:
 ```javascript
-   '/accounts/update': {
-      post: {
-        'x-operation-name': 'updateAccount',
-        parameters: [
-          {
-            name: 'where',
-            in: 'query',
-            description: 'The criteria used to narrow down the number of accounts returned.',
-            required: true,
-            type: 'object'
-          },
-         {
-            name: 'data',
-            in: 'body',
-            description: 'An object of model property name/value pairs',
-            required: true,
-            type: 'object'
-          }
-        ],
-        responses: {
-          200: {
-            schema: {
-              type: 'object',
-              description: 'update information',
-              properties: {
-                count: {
-                  type: 'number',
-                  description: 'number of records updated'
-                }
-              }
-            },
-          },
-        },
+'/accounts/update': {
+  post: {
+    'x-operation-name': 'updateAccount',
+    parameters: [
+      {
+        name: 'where',
+        in: 'query',
+        description: 'The criteria used to narrow down the number of accounts returned.',
+        required: true,
+        type: 'object'
+      },
+      {
+        name: 'data',
+        in: 'body',
+        description: 'An object of model property name/value pairs',
+        required: true,
+        type: 'object'
       }
-},
+    ],
+    responses: {
+      200: {
+        schema: {
+          type: 'object',
+          description: 'update information',
+          properties: {
+            count: {
+              type: 'number',
+              description: 'number of records updated'
+            }
+          }
+        },
+      },
+    },
+  },
+}
 ```
 Update Controller method:
 ```javascript
-  async updateAccount(where, data) {
-    return await this.repository.update(JSON.parse(where), data);
+async updateAccount(where, data) {
+  return await this.repository.update(JSON.parse(where), data);
 }
 ```
 
