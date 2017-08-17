@@ -1,7 +1,7 @@
 ## Persisting Data with Legacy Juggler
 
 ### Installation
-Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` dependency in your application, and import` juggler` from it:
+Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` as a dependency in your application, and import` juggler` from it:
 ```javascript
 import {juggler, DataSourceConstructor} from '@loopback/repository/';
 ```
@@ -9,16 +9,17 @@ You can then install your favourite connector by saving it as part of your appli
 
 ### Datasource Configuration
 You can define a DataSource using legacy Juggler in your LoopBack Next app as follows:
-1. Import `DataSourceConstructor` from `legacy-juggler-bridge` as shown above.
-2. Define a `model` property for your repository of type ModelBase
+1. Import `DataSourceConstructor` from `@loopback/repository` as shown above.
+2. Define a `model` property for your repository
 ```javascript
 export class AccountRepository {
-model: juggler.ModelBase
+  model;
+}
 ```
 3. Create a new instance of `DataSourceConstructor` with your configuration object:
 ```javascript
 export class AccountRepository {
-  model: juggler.ModelBase
+  model;
 
   constructor() {
     const ds = new DataSourceConstructor({
@@ -28,7 +29,7 @@ export class AccountRepository {
       database: 'test',
       password: 'pass',
       user: 'root',
-});
+    });
 ```
 4. Call `createModel` method on your `DataSourceConstructor` instance and assign it to your `model` property:
 ```javascript
