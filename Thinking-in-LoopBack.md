@@ -282,7 +282,7 @@ and the expected output is as `examples`:
               "text/plain": "Hello world Ted."
             }
 ```
-"x-example" is reserved by `Dredd` to set the input parameter.  `examples` object is defined in the OpenAPI standard as a map from `media type` and the content.  In out case here, it's `text/plain`.  As you see, when you change the input value, you will need to change `examples` value as well.
+"x-example" is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `media type` and the content.  In out case here, it's `text/plain`.  As you see, when you change the input value, you will need to change `examples` value as well.
 
 The entire `hello-world` specification looks like the following:
 ```js
@@ -315,18 +315,43 @@ export const controllerSpec =
   }
 }
 ```
-The third piece is the test code.
+The third piece is the test code.  First, we defined the configuration. Key information here is `options.path`. 
+ `http://localhost:3000/openapi.json` is the predefined end point LoopBack.Next uses for the client to access the specification the server is serving for.
+```js
+const dreddConfig = {
+  server: 'http://localhost:3000', // base path to the end points
+  options: {
+    path: ['http://localhost:3000/openapi.json'], // to download our apiSpec
+  }
+};
+```
+Since the specification we created above includes definition of input data and the expected output, the last we do is to initialize the test environment and run the testing as the following as part of test code:
 
-Run the smoke tests and watch them fail with 404 (this is a list of things to implement)
+```js
+  function initEnvironment(config) {
+    app = new HelloWorldApp(); // instantiates the application
+    server = startApp(app); // starts the service on the localhost, port 3000.
+    dredd = new Dredd(config); // initializes Dredd
+  }
 
+  function testApi(done) {
+    dredd.run((err, stats) => {
+      // err is present if anything went wrong and stats is nill
+      error = err;
+      // otherwise stats is an object with useful statistics
+      ctFailures = stats.failures + stats.errors;
+      server.close();
+      done();
+    });
+  }
 
-```shell
-npm test # mocha
-
-  1 passing
- 24 failing
-
-(...)
+  // We use [mocha](https://mochajs.org/) as our test framework:
+  describe('Test end points', () => {
+    it('passed input/output matching test', () => {
+      expect(error).to.be.eql(null);
+      expect(ctFailures).to.be.eql(0);
+    });
+  });
 ```
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
