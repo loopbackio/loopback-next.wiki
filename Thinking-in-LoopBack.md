@@ -2,18 +2,22 @@ LoopBack is the easiest way to build complex and scalable APIs. It is a core com
 
 LoopBack is more than just a framework, it's an ecosystem that encourages developers to follow best practices through predefined standards. Let's walk through the following guidelines by building an API for a catalog of products using LoopBack.
 
-- [Define your API](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#define-your-api)
+- [Define your API](#define-your-api)
 - [Validate your API](#validate-your-api-specification)
 - [Smoke test your API input/output](#smoke-test-your-api-inputoutput)
+- [Define your testing strategy](#define-your-testing-strategy)
+
+To be done:
+
 - [Write acceptance tests for your business logic](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#write-acceptance-tests-for-your-business-logic)
 - [Implement your business logic](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#implement-your-business-logic)
 - [Wire everything together to meet the acceptance criteria](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#wire-everything-together-to-meet-the-acceptance-criteria)
 - [Preparing your API for consumption](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#preparing-your-api-for-consumption)
 - [Closing thoughts](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#closing-thoughts)
 
-## Define your API
+# Define your API
 
-### Start with data
+## Start with data
 Sketch out some example API response data:
 ```js
 const products = [
@@ -51,7 +55,7 @@ This is where it's useful to determine similarities between our Resources (eg. t
  - `/{pluralName}?{query}` - search with a query and the resource plural name
  - `/{name}/{slug}` - get details about the resource
 
-### Using patterns to reduce duplication
+## Using patterns to reduce duplication
 To promote reusability in our API implementation, we can define a resource types with the following patterns:
 ```js
 const SearchableResource = (resource) => ({
@@ -281,6 +285,67 @@ npm test # mocha
 ```
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
+
+# Define your testing strategy
+
+It may be tempting to overlook the importance of a good testing strategy when starting a new project. Initially, as the project is small and we mostly keep adding new code, even badly-written test suite seem to work well. However, as the project grows and matures, inefficiencies in the test suite can severely slow down the progress.
+
+In our experience, an ideal test suite has the following properties:
+
+ - It runs fast. A fast test suite encourages short red-green-refactor cycle, which makes it easier to spot problems, because there have been only few changes made since the last test run that passed. It also shortens deployment times, making it easy to frequently ship small changes, reducing the risk of major breakages.
+
+ - It's reliable. No developer enjoys debugging a failing test only to find out it was poorly written and failures are not related to any problem in the tested code. Flaky tests reduce the trust we have in our tests, up to point where we learn to ignore these failures, which will eventually lead to a situation when a test failed legitimately because of a bug in the application, but we did not notice.
+
+ - It makes it easy to isolate the source of test failures. To fix a failing test, developers need to find the specific place that does not work as expected. When the project contains thousands of lines and the test failure can be caused by any part of the system, then finding the bug is very difficult, time consuming and demotivating.
+
+ - The test implementation is robust and resilient to changes in the tested code. As the project grows and matures, we often need to change existing behaviour. With a brittle test suite, each change may break dozens of tests, for example when we have many end-to-end/UI tests that rely on specificy UI layout. This makes change prohibitely expensive, up to a point where we may start questioning the value of such test suite.
+
+How to create a great test suite? By thinking smaller and favouring fast, focused unit-tests over slow application-wide end-to-end tests.
+
+Let's say we are implementing the "search" endpoint of the Product resource described earlier. We may write the following tests:
+
+ 1. One "acceptance test", where we start the application, make an HTTP request to search for a given product name, and verify that expected products were returned. This verifies that all parts of our application are correctly wired together.
+
+ 2. Few "integration tests" where we invoke `ProductController` API from JavaScript/TypeScript, talk to a real database, and verify that the queries built by the controller work as expected when executed by our database server.
+
+ 3. Many "unit tests" where we test `ProductController` in isolation and verify that the controller handles all different situations, including error paths and edge cases.
+
+Here is how your workflow may look like:
+
+ 1. Write an acceptance test demonstrating the new feature you are going to build. Watch the test fail with a helpful error message. Use this new test as a reminder of what is the scope of your current work. When the new tests passes then you are done.
+
+ 2. Think about the different ways how the new feature can be used and pick one that's most easy to implement. Consider error scenarios and edge cases that you need to handle too. In the example above, where we want to search for products by name, we may start with the case when no product is found.
+
+ 3. Write a unit-test for this case and watch it fail with an expected (and helpful) error message. This is the "red" step in Test Driven Development (TDD).
+
+ 4. Write a minimal implementation need to make your test pass. Building up on our example above, let our search method return an empty array.  This is the "green" step in TDD.
+
+ 5. Review the code you have written so far, apply refactorings to clean up the design. Don't forget to keep your test code clean too! This is the "refactor" step in TDD.
+
+ 6. Repeat the steps 2-5 until your acceptance test starts passing.
+
+When writing new unit tests, watch out for situations where your tests are asserting on how the tested objects interacted with the mocked dependencies, while making implicit assumptions about what is the correct usage of the dependencies. This may indicate that you should add an integration test in addition to a unit test.
+
+For example, when writing a unit test to verify that the search endpoint is building a correct database query, we would usually assert that the controller invoked the model repository method with an expected query. While this gives us confidence about the way the controller is building queries, it does not tell us whether such queries will actually work when they are executed by the database server. An integration test is needed here.
+
+## Further reading:
+
+ - [Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html) by Martin Fowler
+
+ - [The testing pyramid](http://www.agilenutshell.com/episodes/41-testing-pyramid) by Jonathan Rasmusson
+
+ - [Just say no to more end-to-end tests](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html)
+
+ - [100,000 e2e selenium tests? Sounds like a nightmare!](https://watirmelon.blog/2014/05/14/100000-e2e-selenium-tests-sounds-like-a-nightmare/)
+
+ - [Growing Object-Oriented Software Guided by Tests](http://www.growing-object-oriented-software.com/)
+
+
+---
+
+**EVERYTHING BELOW THIS LINE IS TO BE DONE**
+
+---
 
 # Write acceptance tests for your business logic
 
