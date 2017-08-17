@@ -259,9 +259,7 @@ describe('API specification', () => {
 
 # Smoke test your API input/output
 
-Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.
-
-Simple case is implemented in the [hello-world](https://github.com/strongloop/loopback-next-hello-world).  We use [Dredd](https://www.npmjs.com/package/dredd).
+Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd).
 
 There are three small parts: 1. the input data, 2. expected output response, and 3. test code.  1. and 2. can be defined in the specification.  The input data is given as `x-example` as follows:
 ```js
@@ -356,6 +354,8 @@ npm test # mocha
 
   1 passing (67ms)
 ```
+
+Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world).  
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
