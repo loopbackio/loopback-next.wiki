@@ -103,7 +103,7 @@ async createAccount(accountInstance) {
       },
     },
   },
-},
+}
 ```
 Find Controller method:
 ```javascript
