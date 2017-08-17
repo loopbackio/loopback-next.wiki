@@ -64,7 +64,10 @@ const SearchableResource = (resource) => ({
         responses: {
           200: {
             description: "successful response",
-            schema: resource.searchItemSchema
+            schema: {
+              type: "array",
+              items: resource.searchItemSchema
+            }
           }
         }
       }
@@ -77,7 +80,10 @@ const SearchableResource = (resource) => ({
         responses: {
           200: {
             description: "successful response",
-            schema: resource.detailSchema
+            schema: {
+              type: "array",
+              items: resource.detailSchema
+            }
           }
         }
       }
