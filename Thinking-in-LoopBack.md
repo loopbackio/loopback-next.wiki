@@ -270,7 +270,52 @@ npm test # mocha
 
 Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.
 
-**TO BE DONE**: describe how to use Dredd to execute all operations described in the api spec.
+Simple case is implemented in the [hello-world](https://github.com/strongloop/loopback-next-hello-world).  We use [Dredd](https://www.npmjs.com/package/dredd).
+
+There are three small parts: 1. the input data, 2. expected output response, and 3. test code.  1. and 2. can be defined in the specification.  The input data is given as `x-example` as follows:
+```js
+            "x-example": "Ted"
+```
+and the expected output is as `examples`:
+```js
+            "examples": {
+              "text/plain": "Hello world Ted."
+            }
+```
+"x-example" is reserved by `Dredd` to set the input parameter.  `examples` object is defined in the OpenAPI standard as a map from `media type` and the content.  In out case here, it's `text/plain`.  As you see, when you change the input value, you will need to change `examples` value as well.
+
+The entire `hello-world` specification looks like the following:
+```js
+export const controllerSpec =
+{
+  "paths": {
+    "/helloworld": {
+      "get": {
+        "x-operation-name": "helloWorld",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "description": "Your name.",
+            "required": false,
+            "type": "string",
+            "x-example": "Ted"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Returns a hello world with your (optional) name.",
+            "examples": {
+              "text/plain": "Hello world Ted."
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+The third piece is the test code.
 
 Run the smoke tests and watch them fail with 404 (this is a list of things to implement)
 
