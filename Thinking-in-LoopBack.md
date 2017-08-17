@@ -314,7 +314,7 @@ const dreddConfig = {
   }
 };
 ```
-Since the specification we created above includes definition of input data and the expected output, the last we do is to initialize the test environment and run the testing as the following as part of test code:
+Since the specification we created above includes definition of input data and the expected output, let's initialize the test environment and run the test:
 
 ```js
   function initEnvironment(config) {
