@@ -259,7 +259,7 @@ describe('API specification', () => {
 
 # Smoke test your API input/output
 
-Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd).
+Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) for the input/output testing described below.
 
 There are three small parts: 1. the input data, 2. expected output response, and 3. test code.  1. and 2. can be defined in the specification.  The input data is given as `x-example` as follows:
 ```js
