@@ -1,3 +1,11 @@
+- [Setup](#setup)
+  - [With `loopback-cli` -- missing](#with-loopback-cli----missing)
+  - [Without `loopback-cli`](#without-loopback-cli)
+- [Acceptance testing](#acceptance-testing)
+- [Unit testing](#unit-testing)
+- [Integration testing - WIP](#integration-testing---wip)
+- [Conclusion](#conclusion)
+
 ## Setup
 
 ### With `loopback-cli` -- missing
