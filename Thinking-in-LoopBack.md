@@ -257,15 +257,6 @@ describe('API specification', () => {
 });
 ```
 
-Let's try running our first test:
-
-```shell
-npm test # mocha
-
-  1 passing
-
-```
-
 # Smoke test your API input/output
 
 Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.
@@ -347,11 +338,23 @@ Since the specification we created above includes definition of input data and t
 
   // We use [mocha](https://mochajs.org/) as our test framework:
   describe('Test end points', () => {
-    it('passed input/output matching test', () => {
+    it('passes input/output matching test', () => {
       expect(error).to.be.eql(null);
       expect(ctFailures).to.be.eql(0);
     });
   });
+```
+
+Let's try running our first test:
+
+```shell
+npm test # mocha
+
+  Api Spec End Points
+    Test end points
+      ✓ passes input/output matching test
+
+  1 passing (67ms)
 ```
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
