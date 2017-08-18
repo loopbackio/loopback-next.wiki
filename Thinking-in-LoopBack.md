@@ -273,6 +273,8 @@ and the expected output is as `examples`:
 ```
 "x-example" is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In out case here, it's `text/plain`.  As you see, when you change the input value, you will need to change `examples` value as well.
 
+It's handy to have one extra GET command like this example returning `text/plain` solely for smoke test purpose.
+
 The entire `hello-world` specification looks like the following:
 ```js
 export const controllerSpec =
