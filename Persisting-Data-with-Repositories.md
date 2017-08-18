@@ -1,5 +1,8 @@
 ## Persisting Data with Legacy Juggler
 
+### Example Application
+You can look at [the account application as an example.](https://github.com/strongloop/loopback-next-example/tree/master/services/account)
+
 ### Installation
 Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` as a dependency in your application, and import` juggler` from it:
 ```javascript
@@ -161,8 +164,11 @@ Please See [Testing Your Application](https://github.com/strongloop/loopback-nex
 ## Persisting Data without Juggler [Using MySQL database]
 LoopBack Next gives you the flexibility to create your own custom Datasources which utilize your own custom connector for your favourite back end database. You can then fine tune your CRUD methods to your liking.
 
+### Example Application
+You can look at [the account-without-juggler application as an example.](https://github.com/strongloop/loopback-next-example/tree/master/services/account-without-juggler)
+
 ### Steps to create your own concrete DataSource
-1. Implement the `CrudConnector` interface from `@loopback/repository` package. [Here is one way to do it](https://github.com/strongloop/loopback-next-example/blob/validate-repo-without-juggler/services/accountsansjuggler/repositories/account/datasources/mysqlds.ts#L14-#L100)
+1. Implement the `CrudConnector` interface from `@loopback/repository` package. [Here is one way to do it](https://github.com/strongloop/loopback-next-example/blob/master/services/account-without-juggler/repositories/account/datasources/mysqlconn.ts)
 2. Implement the `DataSource` interface from `@loopback/repository`. In order to implement the `DataSource` interface, you would need to give it a name, supply your custom connector class created in Step 1), and instantiate it.
 ```javascript
 export class MySQLDs implements DataSource {
@@ -171,14 +177,14 @@ export class MySQLDs implements DataSource {
   settings: Object
 
   constructor() {
-      this.settings = require('./mysql.json'); //connection configuration
-      this.connector = new MySqlConn(this.settings);
+    this.settings = require('./mysql.json'); //connection configuration
+    this.connector = new MySqlConn(this.settings);
   }
 }
 ```
 3. Extend `CrudRepositoryImpl` class from `@loopback/repository` and supply your custom DataSource and model to it.
 ```javascript
-import { CrudRepositoryImpl } from 'loopback-next/packages/repository';
+import { CrudRepositoryImpl } from '@loopback/repository';
 import { MySQLDs } from './datasources/mysqlds';
 import { Account } from './models/Account';
 
@@ -203,37 +209,39 @@ class AccountMicroservice extends Application {
     const app = this;
     app.controller(AccountController);
     app.bind('repositories.account').toClass(accountRepository);
+  }
 ```
 2. Inject the bound instance into the repository property of your controller. `inject` can be imported from `@loopback/context`.
 ```javascript
 export class AccountController {
   @inject('repositories.account') private repository: newRepository;
+}
 ```
 
 ### Example custom connector CRUD methods
 Here is an example of a `find` function which uses the node-js `mysql` driver to retrieve all the rows that match a particular filter for a model instance.
 ```javascript
-  public find(
-    modelClass: Class<Entity>,
-    filter: Filter,
-    options: Options
-  ): Promise<EntityData[]> {
-    let self = this;
-    let sqlStmt = "SELECT * FROM " + modelClass.name;
-    if (filter.where) {
-      let sql = "?? = ?";
-      let formattedSql = "";
-      for (var key in filter.where) {
-        formattedSql = mysql.format(sql, [key, filter.where[key]]);
-      }
-      sqlStmt += " WHERE " + formattedSql;
+public find(
+  modelClass: Class<Entity>,
+  filter: Filter,
+  options: Options
+): Promise<EntityData[]> {
+  let self = this;
+  let sqlStmt = "SELECT * FROM " + modelClass.name;
+  if (filter.where) {
+    let sql = "?? = ?";
+    let formattedSql = "";
+    for (var key in filter.where) {
+      formattedSql = mysql.format(sql, [key, filter.where[key]]);
     }
-    debug("Find ", sqlStmt);
-    return new Promise<Account[]>(function(resolve, reject) {
-      self.connection.query(sqlStmt, function(err: any, results: Account[]) {
-        if (err !== null) return reject(err);
-        resolve(results);
-      });
-    });
+    sqlStmt += " WHERE " + formattedSql;
   }
+  debug("Find ", sqlStmt);
+  return new Promise<Account[]>(function(resolve, reject) {
+    self.connection.query(sqlStmt, function(err: any, results: Account[]) {
+      if (err !== null) return reject(err);
+      resolve(results);
+    });
+  });
+}
 ```
