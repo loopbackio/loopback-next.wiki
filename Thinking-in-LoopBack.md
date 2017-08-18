@@ -332,7 +332,7 @@ Since the specification we created above includes definition of input data and t
 ```js
   function initEnvironment(config) {
     app = new HelloWorldApp(); // instantiates the application
-    server = startApp(app); // starts the service on the localhost, port 3000.
+    server = startApp(app); // starts the service on the localhost
     dredd = new Dredd(config); // initializes Dredd
   }
 
@@ -359,7 +359,7 @@ Since the specification we created above includes definition of input data and t
 Let's try running our first test:
 
 ```shell
-npm test # mocha
+> npm test
 
   Api Spec End Points
     Test end points
@@ -368,7 +368,7 @@ npm test # mocha
   1 passing (67ms)
 ```
 
-Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world).  
+Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.  
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
