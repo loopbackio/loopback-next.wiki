@@ -276,14 +276,20 @@ and the expected output as `examples`:
               "text/plain": "Hello world Ted."
             }
 ```
-"x-example" is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In out case here, it's `text/plain`.  As you see, when you change the input value, you will need to change `examples` value as well.
+"x-example" is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In our case here, it's `text/plain` MIME type.  As you see, when you change the input value `x-example`, you will need to change `examples` value as well.
 
-It's a good practice to implement one extra GET command like this example returning `text/plain` type data solely for smoke testing purpose.
+It's a good practice to implement one extra GET command solely for smoke testing purpose like this example returning `text/plain` type data.
 
-The entire `hello-world` specification looks like the following:
+The complete `hello-world` specification is the following:
 ```js
 export const controllerSpec =
 {
+  swagger: '2.0',
+  basePath: '/',
+  info: {
+    title: 'LoopBack Application',
+    version: '1.0.0',
+  },
   "paths": {
     "/helloworld": {
       "get": {
