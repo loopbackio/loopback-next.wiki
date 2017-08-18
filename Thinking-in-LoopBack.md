@@ -270,7 +270,7 @@ There are three parts: 1. the input data, 2. expected output response, and 3. te
 ```js
             "x-example": "Ted"
 ```
-and the expected output is as `examples`:
+and the expected output as `examples`:
 ```js
             "examples": {
               "text/plain": "Hello world Ted."
