@@ -40,6 +40,7 @@ This is where we choose how fine or coarse grain our API will be by deciding whi
  - `/products?{query}` - Search for products in the catalog
  - `/product/{slug}` - Get the details for a particular product
  - `/deals?{query}` - Search for deals
+ - `/deal/{slug}` - Get the details for a particular deal
  - `/categories` - List all categories
  - `/category/{slug}` - Get the details for a particular category
  - `/category/{slug}/products?{query}` - Search for products in a particular category
@@ -64,6 +65,7 @@ const SearchableResource = (resource) => ({
       get: {
         'x-operation-name': 'search',
         'x-controller-name': resource.controller,
+        parameters: [{ name: "filter", type: "string", in: "query"}],
         responses: {
           200: {
             description: "successful response",
