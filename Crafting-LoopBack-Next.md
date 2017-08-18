@@ -12,12 +12,21 @@ The current version of LoopBack (2.x & 3.x) is built on the popular Express fram
 
 # Why a new core
 
+- Extensibility
+- Composability
+- Pluggability
+
 # What's in the core
 
 ## Service Registry/Container
 ## Dependency Injection
 ## Component as the packing model for extensions 
 
-# Rebuilding the request processing chain
+# Rebuilding LoopBack on top of the new core
 
 ## Sequence and actions
+
+# Rebuilding a Hello application with LoopBack Next
+## Hello-Extension
+
+## Hello-World
