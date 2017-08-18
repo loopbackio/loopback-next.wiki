@@ -306,7 +306,7 @@ export const controllerSpec =
   }
 }
 ```
-The third piece is the test code.  First, we defined the configuration. Key information here is `options.path`. 
+The third piece is the test code.  Let's define the configuration. There are two required fields: `server` and `options.path`. 
  `http://localhost:3000/openapi.json` is the predefined end point LoopBack.Next uses for the client to access the specification the server is serving for.
 ```js
 const dreddConfig = {
