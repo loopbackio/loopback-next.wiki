@@ -6,6 +6,8 @@ The current version of LoopBack (2.x & 3.x) is built on top of the popular [Expr
 
 Behind the scene, LoopBack uses Express middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including databases, REST APIs, SOAP Web Services and gRPC Microservices. Such outbound interactions can be contained within Express and we had to introduce our own ways to make it happen.
 
+Here are the gaps between what Express supports and what LoopBack needs for its own offering and ecosystem.
+
 - Lack of extensibility
 
 Express does not expose a registry or provide APIs to manage internal services, such as handlers or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
