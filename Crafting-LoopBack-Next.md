@@ -6,7 +6,17 @@ The current version of LoopBack (2.x & 3.x) is built on the popular [Express fra
 
 - Lack of extensibility
 
-Express does not expose a registry or provide APIs to manage internal services, such as handlers or routers.
+Express does not expose a registry or provide APIs to manage internal services, such as handlers or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
+
+LoopBack needs much more extension points and extensions. 
+  - Remote hooks
+  - CRUD operation hooks
+  - Connector hooks
+  - Connectors
+  - Datasources
+  - Models
+  - Middleware
+  - Components
 
 - Lack of composability
 
@@ -14,9 +24,10 @@ For example, `app.use()` is the only way to register a middleware. The order of 
 
 - Lack of declarative support
 
-In Express, everything is done by JavaScript code as it works exactly as the web site claims: `unopinionated, minimalist web framework`. 
+In Express, everything is done by JavaScript code as it works exactly as the web site claims: `Fast, unopinionated, minimalist web framework for Node.js`. On contrast, LoopBack is designed to facilitate API creations and compositions with conventions, patterns as best practices. More types of constructs are introduced.   
 
 - Lack of dependency management
+
 - Lack of configuration management
 
 # Why a new core
