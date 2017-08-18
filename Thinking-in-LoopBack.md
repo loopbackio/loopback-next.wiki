@@ -232,7 +232,7 @@ const slugParam = [
   { name: "slug", type: "string", in: "path", required: true }
 ];
 CategoryResource.paths['/category/{slug}/products'].get.parameters = slugParam;
- 
+
 spec = deepAssign({}, spec, DealResource);
 spec = deepAssign({}, spec, CategoryResource);
 spec = deepAssign({}, spec, ProductResource);
@@ -317,7 +317,7 @@ export const controllerSpec =
   }
 }
 ```
-The third piece is the test code.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`. 
+The third piece is the test code.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
  `http://localhost:3000/openapi.json` is the predefined end point LoopBack.Next uses for the client to access the specification of the service API.
 ```js
 const dreddConfig = {
@@ -368,7 +368,7 @@ Let's try running our first test:
   1 passing (67ms)
 ```
 
-Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.  
+Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
@@ -376,15 +376,32 @@ With your definition, LoopBack is smart enough to give you basic smoke tests for
 
 It may be tempting to overlook the importance of a good testing strategy when starting a new project. Initially, as the project is small and we mostly keep adding new code, even badly-written test suite seem to work well. However, as the project grows and matures, inefficiencies in the test suite can severely slow down the progress.
 
+## The ideal test suite
+
 In our experience, an ideal test suite has the following properties:
 
- - It runs fast. A fast test suite encourages short red-green-refactor cycle, which makes it easier to spot problems, because there have been only few changes made since the last test run that passed. It also shortens deployment times, making it easy to frequently ship small changes, reducing the risk of major breakages.
+ - Speed
+ - Reliability
+ - Isolation of failures
+ - Resilience
 
- - It's reliable. No developer enjoys debugging a failing test only to find out it was poorly written and failures are not related to any problem in the tested code. Flaky tests reduce the trust we have in our tests, up to point where we learn to ignore these failures, which will eventually lead to a situation when a test failed legitimately because of a bug in the application, but we did not notice.
+### Speed
 
- - It makes it easy to isolate the source of test failures. To fix a failing test, developers need to find the specific place that does not work as expected. When the project contains thousands of lines and the test failure can be caused by any part of the system, then finding the bug is very difficult, time consuming and demotivating.
+The test suite should complete quickly. A fast test suite encourages short red-green-refactor cycle, which makes it easier to spot problems, because there have been only few changes made since the last test run that passed. It also shortens deployment times, making it easy to frequently ship small changes, reducing the risk of major breakages.
 
- - The test implementation is robust and resilient to changes in the tested code. As the project grows and matures, we often need to change existing behaviour. With a brittle test suite, each change may break dozens of tests, for example when we have many end-to-end/UI tests that rely on specificy UI layout. This makes change prohibitely expensive, up to a point where we may start questioning the value of such test suite.
+### Reliability
+
+The test suite should be reliable. No developer enjoys debugging a failing test only to find out it was poorly written and failures are not related to any problem in the tested code. Flaky tests reduce the trust we have in our tests, up to point where we learn to ignore these failures, which will eventually lead to a situation when a test failed legitimately because of a bug in the application, but we did not notice.
+
+### Isolation of failures
+
+The test suite should make it easy to isolate the source of test failures. To fix a failing test, developers need to find the specific place that does not work as expected. When the project contains thousands of lines and the test failure can be caused by any part of the system, then finding the bug is very difficult, time consuming and demotivating.
+
+### Resilience
+
+The test implementation should be robust and resilient to changes in the tested code. As the project grows and matures, we often need to change existing behaviour. With a brittle test suite, each change may break dozens of tests, for example when we have many end-to-end/UI tests that rely on specificy UI layout. This makes change prohibitely expensive, up to a point where we may start questioning the value of such test suite.
+
+## How to build a great test suite
 
 How to create a great test suite? By thinking smaller and favouring fast, focused unit-tests over slow application-wide end-to-end tests.
 
@@ -395,6 +412,8 @@ Let's say we are implementing the "search" endpoint of the Product resource desc
  2. Few "integration tests" where we invoke `ProductController` API from JavaScript/TypeScript, talk to a real database, and verify that the queries built by the controller work as expected when executed by our database server.
 
  3. Many "unit tests" where we test `ProductController` in isolation and verify that the controller handles all different situations, including error paths and edge cases.
+
+## Example workflow
 
 Here is how your workflow may look like:
 
@@ -413,6 +432,12 @@ Here is how your workflow may look like:
 When writing new unit tests, watch out for situations where your tests are asserting on how the tested objects interacted with the mocked dependencies, while making implicit assumptions about what is the correct usage of the dependencies. This may indicate that you should add an integration test in addition to a unit test.
 
 For example, when writing a unit test to verify that the search endpoint is building a correct database query, we would usually assert that the controller invoked the model repository method with an expected query. While this gives us confidence about the way the controller is building queries, it does not tell us whether such queries will actually work when they are executed by the database server. An integration test is needed here.
+
+## Summary
+
+- Pay attention to your test code, it's as important as the "real" code you are shipping to production.
+- Prefer fast and focused unit tests over slow app-wide end-to-end tests.
+- Watch out for integration points that are not covered by unit-tests and add integration tests to verify your units work well together.
 
 ## Further reading:
 
