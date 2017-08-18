@@ -64,7 +64,6 @@ const SearchableResource = (resource) => ({
       get: {
         'x-operation-name': 'search',
         'x-controller-name': resource.controller,
-        parameters: [{ name: `${resource.name}`, type: "string", in: "query" }],
         responses: {
           200: {
             description: "successful response",
@@ -80,7 +79,7 @@ const SearchableResource = (resource) => ({
       get: {
         'x-operation-name': 'getDetails',
         'x-controller-name': resource.controller,
-        parameters: [{ name: "slug", type: "string", in: "path" }],
+        parameters: [{ name: "slug", type: "string", in: "path", required: true }],
         responses: {
           200: {
             description: "successful response",
@@ -206,8 +205,7 @@ const ProductResource = SearchableResource({
   searchItemSchema: ProductSearchItemSchema,
   detailSchema: ProductDetailSchema,
   searchPath: '/products',
-  path: '/product',
-  name: 'ProductResource'
+  path: '/product'
 });
 
 const DealResource = SearchableResource({
@@ -215,8 +213,7 @@ const DealResource = SearchableResource({
   searchItemSchema: DealSearchItemSchema,
   detailSchema: DeailescriptionSchema,
   searchPath: '/deals',
-  path: '/deal',
-  name: "DealResource"
+  path: '/deal'
 });
 
 const CategoryResource = SearchableResource({
@@ -224,10 +221,18 @@ const CategoryResource = SearchableResource({
   searchItemSchema: ProductSearchItemSchema,
   detailSchema: {},
   searchPath: '/category/{slug}/products',
-  path: '/category',
-  name: "CategoryResource"
+  path: '/category'
 });
 
+// Since the `searchPath` for CategoryResource contains {slug} placeholder,
+// and is not accounted for by our pattern as the other two resources,
+// let's add the {slug} parameter to its get operation object.
+
+const slugParam = [
+  { name: "slug", type: "string", in: "path", required: true }
+];
+CategoryResource.paths['/category/{slug}/products'].get.parameters = slugParam;
+ 
 spec = deepAssign({}, spec, DealResource);
 spec = deepAssign({}, spec, CategoryResource);
 spec = deepAssign({}, spec, ProductResource);
