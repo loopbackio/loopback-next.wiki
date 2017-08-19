@@ -318,42 +318,54 @@ export const controllerSpec =
 }
 ```
 The third piece is the test code.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
- `http://localhost:3000/openapi.json` is the predefined end point LoopBack.Next uses for the client to access the specification of the service API.
+ `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses to access the specification of the service API.
 ```js
-const dreddConfig = {
-  server: 'http://localhost:3000', // base path to the end points
-  options: {
-    path: ['http://localhost:3000/openapi.json'], // to download our apiSpec
-  }
-};
+    const port = await app.get(CoreBindings.HTTP_PORT);
+    const localhostAndPort = 'http://localhost:' + port;
+    const config = {
+      server: localhostAndPort, // base path to the end points
+      options: {
+        level: 'verbose',
+        silent: true, // false for helpful debugging info
+        path: [localhostAndPort + '/openapi.json'], // to download apiSpec from the service
+      }
+    };
 ```
-Since the specification we created above includes definition of input data and the expected output, let's initialize the test environment and run the test:
-
+Since the specification we created above includes definition of input data and the expected output, we have all the pieces to write the test code:
 ```js
-  function initEnvironment(config) {
-    app = new HelloWorldApp(); // instantiates the application
-    server = startApp(app); // starts the service on the localhost
-    dredd = new Dredd(config); // initializes Dredd
-  }
+describe('Api Spec End Points', () => {
+  let dredd;
+  before(initEnvironment);
 
-  function testApi(done) {
-    dredd.run((err, stats) => {
-      // err is present if anything went wrong and stats is nill
-      error = err;
-      // otherwise stats is an object with useful statistics
-      ctFailures = stats.failures + stats.errors;
-      server.close();
-      done();
-    });
-  }
-
-  // We use [mocha](https://mochajs.org/) as our test framework:
-  describe('Test end points', () => {
-    it('passes input/output matching test', () => {
-      expect(error).to.be.eql(null);
-      expect(ctFailures).to.be.eql(0);
+  describe('input/output test', () => {
+    it('passes match', done => {
+      dredd.run((err, stats) => {
+        expect(err).to.be.eql(null);
+        expect(stats.failures).to.be.eql(0);
+        expect(stats.errors).to.be.eql(0);
+        expect(stats.skipped).to.be.eql(0);
+        done();
+      });
     });
   });
+
+  async function initEnvironment() {
+    const app = new HelloWorldApp();
+    await app.start();
+    const port = await app.get(CoreBindings.HTTP_PORT);
+    const localhostAndPort = 'http://localhost:' + port;
+    const config = {
+      server: localhostAndPort, // base path to the end points
+      options: {
+        level: 'verbose',
+        silent: true, // false for helpful debugging info
+        path: [localhostAndPort + '/openapi.json'], // to download apiSpec from the service
+      }
+    };
+    dredd = new Dredd(config);
+  }
+
+});
 ```
 
 Let's try running our first test:
@@ -362,8 +374,8 @@ Let's try running our first test:
 > npm test
 
   Api Spec End Points
-    Test end points
-      ✓ passes input/output matching test
+    input/output test
+      ✓ passes match (138ms)
 
   1 passing (67ms)
 ```
