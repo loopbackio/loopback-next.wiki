@@ -327,7 +327,7 @@ The third piece is the test code.  We need to create a `Dredd` instance specifyi
       options: {
         level: 'verbose',
         silent: true, // false for helpful debugging info
-        path: [localhostAndPort + '/openapi.json'], // to download apiSpec from the service
+        path: [localhostAndPort + '/openapi.json'],
       }
     };
 ```
