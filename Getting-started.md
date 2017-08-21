@@ -24,7 +24,7 @@ If you want to try it out locally follow the instructions on the [[Installation]
 
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Home) | [Next](https://github.com/strongloop/loopback-next/wiki/Installation)
+[Prev](Home) | [Next](Installation)
 
 ## Outline
 
@@ -61,8 +61,8 @@ If you want to try it out locally follow the instructions on the [[Installation]
 
 **Steps**
 
-- [Installation](#installation)
-- [Scaffolding the application](#scaffolding-the-application)
+- [[Installation]]
+- Scaffolding the application
   - How to use loopback-cli
 - Testing up front
   - Acceptance testing
