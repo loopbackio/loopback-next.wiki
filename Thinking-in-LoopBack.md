@@ -18,7 +18,9 @@ To be done:
 # Define your API
 
 ## Start with data
-Sketch out some example API response data:
+
+When building an API, its usually easiest to start by outlining some example data that consumers of the API will need. This can act as the first rough draft of your API specification for smaller applications / APIs. In this tutorial, we'll start by sketching out some example API response data as simple JavaScript objects:
+
 ```js
 const products = [
   {name: 'Headphones', price: 29.99, category: '/categories/accessories', available: true, deals: ['50% off', 'free shipping']},
@@ -28,7 +30,8 @@ const products = [
 ];
 ```
 
-Using the example above, separate the data into individual proper nouns:
+With our example data defined, we can start to get an idea of how to separate the data into individual proper nouns, which will eventually be defined in different ways. Either as resources, schemas, models, or repositories.
+
 - `CatalogItem` - Each object in the array above
 - `Category` - Has a URL, and more information about the category
 - `Product` - The name, price and other product information
@@ -36,7 +39,10 @@ Using the example above, separate the data into individual proper nouns:
 - `Deals` - Information about promotions on a group of products
 
 ### Outline the API
-This is where we choose how fine or coarse grain our API will be by deciding which proper nouns above will be available as Resources. The easiest way to figure out which Resources are needed is by sketching out the URLs (without verbs) for your API:
+With the proper nouns of our API defined, we can now start to think about what our API will look like.
+
+This is where we choose how fine or coarse grain our API will be. We have to decide which proper nouns above will be available as Resources. The easiest way to figure out which Resources are needed is by sketching out the URLs (without verbs) for your API:
+
  - `/products?{query}` - Search for products in the catalog
  - `/product/{slug}` - Get the details for a particular product
  - `/deals?{query}` - Search for deals
@@ -46,7 +52,8 @@ This is where we choose how fine or coarse grain our API will be by deciding whi
  - `/category/{slug}/products?{query}` - Search for products in a particular category
 
 ### Break down the data into resources
-Given these URLs, you'll need three resources:
+With the URLs, defined, its easy to determine which resources we'll need.
+
  - `ProductResource`
  - `DealResource`
  - `CategoryResource`
@@ -57,10 +64,9 @@ This is where it's useful to determine similarities between our Resources (eg. t
  - `/{name}/{slug}` - get details about the resource
 
 ## Using patterns to reduce duplication
-Determining which patterns our API should be based on is a tricky task. We'll likely want to change it in the future. In order to keep our patterns flexible, we can define these patterns via simple JavaScript functions. For our API, lets start with a `SearchableResource` pattern.
+Determining which patterns our API should be based on is a tricky task. We'll likely want to change it in the future. In order to keep our patterns flexible, we can define these patterns via simple JavaScript functions. For our API, lets start with a `SearchableResource` pattern, since all of our resources will have support the same search and listing operations.
 
 The `SearchableResource` pattern will define all of the semantics for API's resources that support search.
-
 
 ```js
 const SearchableResource = (resource) => ({
