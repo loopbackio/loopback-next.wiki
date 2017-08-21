@@ -1,6 +1,6 @@
 > WORK IN PROGRESS
 
-# Dependency injection
+## Dependency injection
 
 Dependency Injection is a technique where the construction of dependencies of a class or function is separated from its behavior, in order to keep the code loosely coupled. See [[Dependency Injection]] for a longer introduction.
 
@@ -21,7 +21,7 @@ Dependency Injection is a technique where the construction of dependencies of a 
 
 We encourage writing tests from a few perspectives, mainly [black-box testing](https://en.wikipedia.org/wiki/Black-box_testing) (acceptance) and [white-box testing](https://en.wikipedia.org/wiki/White-box_testing) (integration and unit). Tests are usually written using typical patterns such as [`act/arrange/assert`](https://msdn.microsoft.com/en-us/library/hh694602.aspx#Anchor_3) or [`given/when/then`](https://martinfowler.com/bliki/GivenWhenThen.html). While both styles work well, just pick one that you're comfortable with and start writing tests! Let's compare some types of software testing you'll encounter when building LoopBack-next apps:
 
-# Acceptance testing
+## Acceptance testing
 
 - Black-box
 - Can be thought of as an "outside-in" approach (you do not know about the internals of the system, just simply do what you intend to do in a production app and verify the results returned by the system under test)
@@ -42,7 +42,7 @@ request.get('/hello-world').on('response', (response) => {
 
 In this case, we set up all things need to get a server up an running, then make a request to the server, and ensure the response is equal to what we expect. We do not care about how the application returns the response, as long as the response is what we expect (ie. HTTP 200).
 
-# Unit testing
+## Unit testing
 
 - White-box
 - Can be thought of as an "inside-out" approach (you know all about the internals and control all the variables of the system under test)
@@ -66,7 +66,7 @@ expect(myController.helloWorld()).to.equal('Hello world!');
 
 When unit testing, we usually want to test the smallest piece of code possible in isolation. This is to ensure other variables and state changes are not polluting our results. In this case, we are simply ensuring that a controller we created returns `Hello world!` when the controller's `helloWorld()` method is called. In this case, we know all about the internals of the controller and should modify the internal code to match our expectations to get the test to pass.
 
-# Integration testing
+## Integration testing
 
 - White-box
 - Can be thought of an "inside-out" approach that tests compatibility between multiple units.
@@ -99,7 +99,7 @@ expect(home.owner.fullName()).to.equal('John Doe');
 
 As you can see here, we're testing two separate units to make sure that Home and Person classes work together. When a home owner is registered, a new Person should be instantiated and we should be able to get relevant information about the home owner (ie. `home.owner.fullName`). 
 
-# What to use what?
+## What to use what?
 
 The entire process consists of:
 
@@ -116,11 +116,11 @@ The entire process consists of:
 
 The unit tests ensure each individual piece of code in the system works correctly in isolation. The acceptance tests ensure the system works together as a whole to return the correct result. Integration tests can be added on anytime to ensure compatiblity between units.
 
-# How many tests to write?
+## How many tests to write?
 
 The more tests you have, the more confident you can be with your solution. We typically recommend "enough" to ensure the app works the way you expect. A good guideline to follow is the "[Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html)", where you have a lot of unit tests, less integration and even less acceptance (ie. %50 unit, %30 integration, 20% acceptance, etc). You decide the split that works for your situation.
 
-# What next?
+## What next?
 
 Now that you have solid foundation on the basics of software testing, feel free to dive into our comprehensive guide on testing production-grade LoopBack-next applications in [[Testing your application (Advanced)]].
 
@@ -138,7 +138,7 @@ Now that you have solid foundation on the basics of software testing, feel free 
 - We opinionate our practices and standards through @loopback/testlab (a library that make testing LBN apps easy)
 
 
-# Setting up the project and running a basic smoke test
+## Setting up the project and running a basic smoke test
 
 - Create a new project
 - Install a test runner (mocha)
@@ -242,8 +242,11 @@ Run the tests again via `npm test`, you should see:
 
 Give yourself a pat on the back, you've now set up your first test environment and run your first test!
 
+```
+// TODO (superkhau) lb new-project should scaffold most of the above automatically
+```
 
-// TODO(superkhau) lb new-project should scaffold most of the above automatically
+## Making it work with a LoopBack-next Typescript project
 
-# Making it work with a LoopBack-next Typescript project
+TBD
 
