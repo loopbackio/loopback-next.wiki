@@ -48,6 +48,9 @@ class DefaultSequence {
   }
 }
 ```
+
+### Review questions
+
 > NOTE: Below is from [[Documentation-outline-(old)#sequences]]
 
 How to create a basic `Sequence`:
