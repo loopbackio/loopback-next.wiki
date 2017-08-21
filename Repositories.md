@@ -6,4 +6,4 @@ See:
 
 ---
 
-[Prev](Dependency Injection) 
+[Prev](Dependency-Injection) 
