@@ -35,4 +35,5 @@ These are not draft user docs, but may include important project-related informa
 - [[Coding style guide]]
 - [[Meeting notes]]
 - [[Publishing]]
-- [[Sketchpad]] - This has a lot of info, need to review.
+- [[Documentation Plan[]]
+- [[Sketchpad]] - This has a lot of info, need to review.  Is some of this useful for external consumption?
