@@ -1,3 +1,17 @@
+## Prerequisites: JavaScript Flavour
+
+Like other modern JavaScript frameworks (eg. [`Angular 2`](https://angular.io/) and [`React`](https://facebook.github.io/react/)) LoopBack.next has an opinion about what flavour of JavaScript you should be using in your application. Here is the basic recipe.
+
+The starting point of this flavor of JavaScript is [ECMAScript 6](http://www.ecma-international.org/ecma-262/6.0/). It includes some non-standard add-ons:
+
+ - Decorators
+ - `async` / `await`
+ - ES2015-modules
+
+**All examples and snippets in the documentation use this flavor of JavaScript.**
+
+## A simple example
+
 Here is the most basic LoopBack.next application:
 
 ```js
