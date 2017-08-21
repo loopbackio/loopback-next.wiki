@@ -126,9 +126,9 @@ controller
 ### Databases
 - What is a Repository?
 - How to:
-  - Setting up a Repository
-  - Using repositories with controllers
-  - reusing models between services and controllers
+  - Set up a Repository
+  - Use repositories with controllers
+  - Reuse models between services and controllers
 
 ### Calling other APIs and Web Services
 - What is a Service?
