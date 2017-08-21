@@ -12,6 +12,16 @@ We are documenting the project this way because we need a concrete specification
 
 **EXCEPTION:** API documentation, generated from code comments, should always reflect the actual implemented code, regardless of whether it matches the other documentation or the planned final implementation.
 
+## Schedule
+
+Below is in reverse chronological order:
+
+- 9/30 Beta release
+- Final tech review of docs for beta
+- Move docs from wiki to loopback.io
+- Final revisions of wiki content
+- Promote master branch of apidocs.strongloop.com, to publish API docs for beta
+
 ## API Documentation
 
 We will use [TypeDoc](http://typedoc.org/) for API documentation.
