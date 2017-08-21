@@ -48,6 +48,7 @@ class DefaultSequence {
   }
 }
 ```
+> NOTE: Below is from [[Documentation-outline-(old)#sequences]]
 
 How to create a basic `Sequence`:
 - Find controller methods based on routes / API specs.
