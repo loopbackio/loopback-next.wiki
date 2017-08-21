@@ -54,3 +54,4 @@ These are "stub pages with little or no content - need to either delete or compl
 - [[Services]]
 - [[Tools]]
 - [[Images]] (this looks superfluous - confirm)
+- [[Sketchpad]] - This has a lot of info, need to review.  Anything that can be used in docs?
