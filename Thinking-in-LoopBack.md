@@ -203,7 +203,7 @@ let spec = {
 };
 
 const ProductResource = SearchableResource({
-  controller: 'Controller',
+  controller: 'ProductController',
   searchItemSchema: ProductSearchItemSchema,
   detailSchema: ProductDetailSchema,
   searchPath: '/products',
@@ -211,7 +211,7 @@ const ProductResource = SearchableResource({
 });
 
 const DealResource = SearchableResource({
-  controller: 'Controller',
+  controller: 'DealController',
   searchItemSchema: DealSearchItemSchema,
   detailSchema: DeailescriptionSchema,
   searchPath: '/deals',
@@ -219,7 +219,7 @@ const DealResource = SearchableResource({
 });
 
 const CategoryResource = SearchableResource({
-  controller: 'Controller',
+  controller: 'CategoryController',
   searchItemSchema: ProductSearchItemSchema,
   detailSchema: {},
   searchPath: '/category/{slug}/products',
