@@ -1,6 +1,20 @@
 A `Controller` is a class that implements operations defined by application's REST API. It implements an application's business logic and acts as a bridge between the HTTP/REST API and domain/database models.
 A `Controller` operates only on processed input and abstractions of backend services / databases.
 
+> Below is from [[Documentation-outline-(old)#controllers]]
+
+Simplest possible example of a Controller
+- app.controller()
+- a few methods
+- no usage of @api
+
+How to create a basic `Controller` (beyond the hello world)
+- Using DI (@inject)
+- Using annotations (eg. @authenticate)
+- Defining routes via sugar annoations (@get, @post, @all)
+- Errors
+- Using `async` / `await` and `Promise`s
+
 ## Operations
 
 In the previous Operation example, the `greet()` operation was defined as a plain JavaScript function. The example below shows this as a Controller method.
