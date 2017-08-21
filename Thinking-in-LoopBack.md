@@ -57,7 +57,11 @@ This is where it's useful to determine similarities between our Resources (eg. t
  - `/{name}/{slug}` - get details about the resource
 
 ## Using patterns to reduce duplication
-To promote reusability in our API implementation, we can define a resource types with the following patterns:
+Determining which patterns our API should be based on is a tricky task. We'll likely want to change it in the future. In order to keep our patterns flexible, we can define these patterns via simple JavaScript functions. For our API, lets start with a `SearchableResource` pattern.
+
+The `SearchableResource` pattern will define all of the semantics for API's resources that support search.
+
+
 ```js
 const SearchableResource = (resource) => ({
   paths: {
@@ -94,7 +98,7 @@ const SearchableResource = (resource) => ({
 });
 ```
 
-Now that we have a reusable resource we need to define the unique aspects of each actual Resource:
+Given the pattern function above we only need to define what is unique to each resources in the API. In our case, this is the unique `Schemas` for each resource.
 
 ```shell
 npm install --save deep-assign
