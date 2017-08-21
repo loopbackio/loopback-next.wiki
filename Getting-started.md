@@ -48,7 +48,7 @@ If you want to try it out locally follow the instructions on the [[Installation]
   - Link to domain model
 - How to work with the basic building blocks (components) of LoopBack-next
 
-#**Learning objectives**
+**Learning objectives**
 
 - Defining the application requirements
   - Feature files, etc
