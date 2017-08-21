@@ -1,4 +1,4 @@
-## Prerequisites: JavaScript Flavour
+## Prerequisites: JavaScript Flavor
 
 Like other modern JavaScript frameworks (eg. [`Angular 2`](https://angular.io/) and [`React`](https://facebook.github.io/react/)) LoopBack.next has an opinion about what flavour of JavaScript you should be using in your application. Here is the basic recipe.
 
