@@ -133,4 +133,4 @@ Finding:
 - Finding by tag
 ---
 
-[Prev](https://github.com/strongloop/loopback-next/wiki/Controllers) | [Next](https://github.com/strongloop/loopback-next/wiki/Dependency-Injection)
+[Prev](Controllers) | [Next](Dependency-Injection)
