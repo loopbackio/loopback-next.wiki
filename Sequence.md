@@ -9,7 +9,7 @@ See also [[Sequence (Advanced)]].
 
 ## What is a Sequence?
 
-A `Sequence` is a stateless grouping of Actions that allow you to control how an `Application` produces responses for requests.
+A `Sequence` is a stateless grouping of Actions that allow you to control how an `Application` produces responses for requests.  An application has exactly one sequence.
 
 ```js
 app.handler((sequence, request, response) => {
@@ -48,6 +48,13 @@ class DefaultSequence {
   }
 }
 ```
+
+How to create a basic `Sequence`:
+- Find controller methods based on routes / API specs.
+- Parse and validate arguments from the request URL, headers, and body.
+- Invoke controller method.
+- Serialize the result (typically to JSON) and write HTTP response data.
+- Send errors as needed.
 
 ## Elements
 
