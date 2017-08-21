@@ -85,10 +85,7 @@ const SearchableResource = (resource) => ({
         responses: {
           200: {
             description: "successful response",
-            schema: {
-              type: "array",
-              items: resource.detailSchema
-            }
+            schema: items: resource.detailSchema
           }
         }
       }
@@ -264,6 +261,40 @@ describe('API specification', () => {
 });
 ```
 
+## Define empty controllers
+
+Despite the fact that our API specification is a valid OpenAPI document, our new test is failing:
+
+```
+Error: Unknown controller DealController used by "get /deals"
+```
+
+LoopBack's runtime is complaining that the specification is refering to a Controller that is not registered in the application, therefore the app does not have a way how to handle requests to such operations. This problem can be fixed by implementing empty controllers that will serve as placeholders for the future implementation.
+
+Start by creating an empty `DealController` in `src/controllers/deal.controllers.ts`:
+
+```ts
+export class DealController {
+}
+```
+
+The next step is registering our new controller, which is typically done in the constructor of our custom `Application` subclass.
+
+```ts
+import {Application} from '@loopback/core';
+import {DealController} from './controllers/deal.controller';
+
+export class MyApp extends Application {
+  constructor() {
+    // ...
+
+    this.controller(DealController);
+  }
+}
+```
+
+Repeat these two steps for all controllers referenced by your API spec.
+
 # Smoke test your API input/output
 
 Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) for the input/output testing described below.
@@ -384,6 +415,9 @@ Concrete sample code can be found in [the hello-world tutorial](https://github.c
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
+**TODO(bajtos): We need to rework this section.**
+At this point of the narrative, we don't have the endpoints implemented yet and all Dredd tests should fail with an error (e.g. 404 Not Found, or maybe 500 Internal Error).
+
 # Define your testing strategy
 
 It may be tempting to overlook the importance of a good testing strategy when starting a new project. Initially, as the project is small and we mostly keep adding new code, even badly-written test suite seem to work well. However, as the project grows and matures, inefficiencies in the test suite can severely slow down the progress.
@@ -463,12 +497,118 @@ For example, when writing a unit test to verify that the search endpoint is buil
 
  - [Growing Object-Oriented Software Guided by Tests](http://www.growing-object-oriented-software.com/)
 
+# Incrementally implement the features
+
+Let's recapitulate the status of our new project:
+
+ - We have defined our application's API and described it in an OpenAPI Spec document.
+ - We have empty controllers backing our new operations.
+ - Our project has a test verifying the validity of our API spec, this test is passing.
+ - Our test suite includes a smoke test to verify conformance of our implementation
+   with the API spec, these checks are all failing now.
+
+Now it's time to put our testing strategy outlined in the previous section into practice. Pick one of the new API operations, preferably the one that's easiest to implement, and get to work!
+
+We will start with `GET /product/{slug}` in this guide.
+
+## Write an acceptance test
+
+> One "acceptance test", where we start the application, make an HTTP request to search for a given product name, and verify that expected products were returned. This verifies that all parts of our application are correctly wired together.
+
+Create `tests/acceptance/product.acceptance.ts` with the following contents:
+
+```ts
+import {HelloWorldApp} from '../..';
+import {CoreBindings} from '@loopback/core';
+import {expect, supertest} from '@loopback/testlab';
+
+describe('Product (acceptance)', () => {
+  let app: HelloWorldApp;
+  let request: supertest.SuperTest<supertest.Test>;
+
+  before(givenEmptyDatabase);
+  before(givenRunningApp);
+
+  it('retrieves product details', async () => {
+    // arrange
+    const product = await givenProduct({
+      name: 'Ink Pen',
+      slug: 'ink-pen',
+      price: 1,
+      category: 'Stationery',
+      description: 'The ultimate ink-powered pen for daily writing',
+      label: 'popular',
+    });
+
+    // act
+    const response = await request.get('/product/ink-pen')
+
+    // assert
+    expect(response.body).to.deepEqual({
+      id: product.id,
+      name: 'Ink Pen',
+      slug: 'ink-pen',
+      price: 1,
+      category: 'Stationery',
+      available: true,
+      description: 'The ultimate ink-powered pen for daily writing',
+      label: 'popular',
+      endDate: null,
+    });
+  });
+
+  async function givenEmptyDatabase() {
+    // TODO
+  }
+
+  async function givenRunningApp() {
+    app = new HelloWorldApp();
+
+    app.bind(CoreBindings.HTTP_PORT).to(0);
+    await app.start();
+
+    const port: number = await app.get(CoreBindings.HTTP_PORT);
+    request = supertest(`http://127.0.0.1:${port}`);
+  }
+
+  async function givenProduct(data: Object) {
+    // TODO
+    return Object.assign({}, data, {id: 1});
+  }
+});
+```
+
+Notice the are few missing pieces annotated with TODO comment, we will get back to them very soon. Remember, when practicing TDD in small steps,
+the goal is to add as little test code as needed to uncover a missing piece in the production code, and then add just enough production code to
+make our new test pass (while keeping all existing tests passing too).
+
+Run the tests and watch the new test to fail:
+
+```
+  1) Product (acceptance) retrieves product details:
+     Error: expected 200 "OK", got 404 "Not Found"
+```
+
+When you scroll up in the test output, you will see more information about the 404 error:
+
+```
+Unhandled error in GET /product/ink-pen: 404 Error: Controller method not found: ProductController.getDetails
+```
 
 ---
 
 **EVERYTHING BELOW THIS LINE IS TO BE DONE**
 
 ---
+
+what's next:
+ 1. write a unit-test for our new controller, mocking ProductRepository, but using real Product model
+ 2. beef up: another unit-test to verify that when two products exist, we return the correct one
+ 2. we need integration test to verify repository/datasource setup and our database query, write one
+ 3. it turns out we need `givenEmptyDatabase` and `givenProduct` too, let's implement them as shared helpers
+ 4. fix type info in acceptance tests to use real ProductRepository and Product
+ 5. all get-product-details tests should be passing now. time for refactoring!
+ 6. move `giveRunningApp` to a shared helper
 
 # Write acceptance tests for your business logic
 
