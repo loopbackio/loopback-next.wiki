@@ -10,15 +10,13 @@ Until beta release, **the docs will be the "source of truth" or specification fo
 
 We are documenting the project this way because we need a concrete specification for how all the moving parts work together from an end user perspective. Once we move to beta, this approach will certainly change to a more standard: code is the source of truth, documentation reflects the code.
 
-**Caveat: API Docs**
-
-The exception is the in-source API documentation, which should always reflect the code no matter if it matches the other documentation.
+**EXCEPTION:** API documentation, generated from code comments, should always reflect the actual implemented code, regardless of whether it matches the other documentation or the planned final implementation.
 
 ## API Documentation
 
 We will use [TypeDoc](http://typedoc.org/) for API documentation.
 
-General plan is to have app like apidocs.strongloop.com that calls TypeDoc or .ts modules and strong-docs for .js modules.
+For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
 **Temporary API Reference (until we publish to npm/apidocs.strongloop.com)**
 
