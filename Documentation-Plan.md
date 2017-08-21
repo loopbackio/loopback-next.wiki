@@ -45,9 +45,24 @@ The following pages exist in the wiki, but are not in the navigation sidebar.  T
 
 - [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
 
+Pages that need some additional review.  These have some content/questions from the old [doc outline](Documentation-outline-(old)):
+
+- [[Getting-started#outline]] - Do we want to follow any of this or can we just delete it?
+- [[Sequence#review-questions]]
+- Missing a page for decorators(?): [[Documentation-outline-(old)#decorators]] or should this be covered in [[Writing Components]]?
+- [[Controllers#review-questions]]
+- [[Routes#review-questions]]
+- [[Testing-Your-Application#review-questions]]
+
+This content is missing altogether.  Is it still relevant?
+- [[Documentation-outline-(old)#routes]]
+- [[Documentation-outline-(old)#schemas]]
+- [[Documentation-outline-(old)#model]]
+
 These are "stub pages with little or no content - need to either delete or complete:
 - [[API Specification]]
 - [[Application]]
+- [[Calling other APIs and Web Services]]
 - [[Connector]]
 - [[DataSource]]
 - [[Model]]
