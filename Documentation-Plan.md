@@ -1,6 +1,5 @@
 - [Overview](#overview)
 - [API Documentation](#api-documentation)
-- [Documentation Outline](#documentation-outline)
 - [Loose Ends](#loose-ends)
 
 ## Overview
