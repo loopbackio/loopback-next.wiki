@@ -6,6 +6,19 @@
 - [Integration testing - WIP](#integration-testing---wip)
 - [Conclusion](#conclusion)
 
+> Below is from [[Documentation-outline-(old)#testing-your-application]]
+
+How to:
+- test your api
+- test your sequence
+- test your controllers
+- test your repositories
+- test your services
+- validate API specs
+- create mocks
+- create stubs
+- create spys
+
 ## Setup
 
 ### With `loopback-cli` -- missing
