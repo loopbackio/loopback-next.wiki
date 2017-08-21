@@ -1,5 +1,13 @@
 A `Route` is the mapping between your API specification and an Operation (JavaScript implementation). It tells LoopBack which function to `invoke()` given an HTTP request.
 
+> From [[Documentation-outline-(old)#routes]]
+
+How to:
+- Define routes via API Specification (@api)
+- Define arguments via API Specification (@api)
+- Define responses via API Specification (@api)
+- Define schemas/definitions (aka Models) via API Specification (@api) controller
+
 ## Operations
 
 Operations are JavaScript functions that accept Parameters. They can be implemented as plain JavaScript functions or as methods in [[Controllers]].
