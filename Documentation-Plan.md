@@ -41,7 +41,6 @@ For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
 The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, deleted, or included in the docs in some other way.  Most importantly, they should not be forgotten!
 
-- [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
 - [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
 
 These are "stub pages with little or no content - need to either delete or complete:
@@ -55,3 +54,6 @@ These are "stub pages with little or no content - need to either delete or compl
 - [[Tools]]
 - [[Images]] (this looks superfluous - confirm)
 - [[Sketchpad]] - This has a lot of info, need to review.  Anything that can be used in docs?
+
+Rand will fold this into other docs as appropriate:
+- [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
