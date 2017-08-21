@@ -4,13 +4,15 @@
 
 ## Overview
 
-LoopBack.next is currently in alpha release and in process of being documented. Read this brief guide to understand how to contribute to docs or how to consume the documentation.
+LoopBack.next is currently in alpha release and in process of being documented. 
 
 Until beta release, **the docs will be the "source of truth" or specification for LoopBack.next**. If examples in the documentation fail to run it is likely that something is not yet implemented. These items should be marked with **missing** or **not implemented**.
 
-We are documenting the project this way because we need a concrete specification for how all the moving parts work together from an end user perspective. Once we move to beta, this approach will certainly change to a more standard: code is the source of truth, documentation reflects the code.
+We are documenting the project this way because we need a concrete specification for how all the moving parts work together from an end user perspective. 
 
 **EXCEPTION:** API documentation, generated from code comments, should always reflect the actual implemented code, regardless of whether it matches the other documentation or the planned final implementation.
+
+After beta release, this approach will change to a more standard one in which code is the source of truth, and documentation reflects the code.
 
 ## Schedule
 
