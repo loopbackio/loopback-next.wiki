@@ -18,7 +18,7 @@ We will use [TypeDoc](http://typedoc.org/) for API documentation.
 
 For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
-**Temporary API Reference (until we publish to npm/apidocs.strongloop.com)**
+**Temporary API Reference (pre-beta)**
 
 *   [authentication](https://strongloop.github.io/loopback-next-apidocs/pac-auth/index.html)
 *   [context](https://strongloop.github.io/loopback-next-apidocs/pac-context/index.html)
