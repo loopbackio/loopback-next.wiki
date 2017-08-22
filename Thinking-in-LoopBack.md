@@ -415,6 +415,41 @@ describe('Api Spec End Points', () => {
 
 Let's try running our first test:
 
+Does the testing report useful information if it fails?  Let's see what if we change the input `x-example: Ted` to `John` with the same output expectation.  Here is the test result:
+```
+  Api Spec End Points
+    input/output test
+fail: GET /helloworld?name=Ted duration: 21ms
+fail: headers: Header 'content-type' is missing
+body: Real and expected data does not match.
+
+request: 
+method: GET
+uri: /helloworld?name=Ted
+headers: 
+    User-Agent: Dredd/4.3.0 (Darwin 16.7.0; x64)
+    Content-Length: 0
+body: 
+
+expected: 
+headers: 
+    Content-Type: text/plain
+body: 
+Hello world Ted
+statusCode: 200
+
+actual: 
+statusCode: 200
+headers: 
+    date: Tue, 22 Aug 2017 22:36:21 GMT
+    connection: close
+    content-length: 0
+body: 
+
+complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
+complete: Tests took 25ms
+```
+The test report correctly shows that the input was `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `headers: Header 'content-type' is missing` which does not match with the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
 ```shell
 > npm test
 
@@ -424,42 +459,7 @@ complete: 1 passing, 0 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 21ms
       ✓ passes match (121ms)
 ```
-
-Does the testing report useful information if it fails?  Let's see what if we change the input `x-example: Ted` to `John` with the same output expectation.  Here is the test result:
-```
-request: 
-method: GET
-uri: /helloworld?name=John
-headers: 
-    User-Agent: Dredd/4.3.0 (Darwin 16.7.0; x64)
-    Content-Length: 0
-body: 
-
-
-expected: 
-headers: 
-    Content-Type: text/plain
-body: 
-Hello world Ted
-statusCode: 200
-
-
-actual: 
-statusCode: 200
-headers: 
-    content-type: text/plain
-    date: Tue, 22 Aug 2017 20:54:01 GMT
-    connection: close
-    transfer-encoding: chunked
-body: 
-Hello world John
-
-complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
-complete: Tests took 37ms
-```
-
-
-The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John` which does not match with the expectation although the statusCode is 200.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
+Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
 Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far paves the road to "automated controller framework code generation and test-driven development" based on the OpenAPI standard.
 
