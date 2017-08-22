@@ -454,7 +454,7 @@ complete: Tests took 37ms
 
 The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John` which does not match with the expectation although the statusCode is 200.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
-Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far leads us to "controller code framework generation and test-driven development" based on the OpenAPI standard.
+Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far paves the road to "automated controller framework code generation and test-driven development" based on the OpenAPI standard.
 
 
 At this point, we are ready to make these tests pass by coding up your business logic.
