@@ -451,9 +451,9 @@ not implemented yet.
 complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 25ms
 ```
-The test report correctly shows that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.` which does not match the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
+The test report correctly shows that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.` which does not match the expectation although the `statusCode` is `200`.  When the `hello-world` API is implemented, the result would be something like the following:
 ```shell
-> npm test
+$ npm test
 
   Api Spec End Points
     input/output test
@@ -462,8 +462,7 @@ complete: Tests took 21ms
       ✓ passes match (121ms)
 ```
 
-Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far paves the road to "automated controller framework code generation and test-driven development" based on the OpenAPI standard.
-
+Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far paves the road to "automated controller wireframe-code generation and test-driven development" based on the OpenAPI standard.
 
 At this point, we are ready to make these tests pass by coding up your business logic.
 
