@@ -452,7 +452,7 @@ complete: Tests took 37ms
 ```
 
 
-The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John`.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
+The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John` which does not match with the expectation although the statusCode is 200.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
