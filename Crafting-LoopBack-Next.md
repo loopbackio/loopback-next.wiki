@@ -77,9 +77,22 @@ Extensions can be organized and contributed as a whole. We need to have a packag
 
 # Rebuilding LoopBack on top of the new core
 
+With the extensible foundation in place, we start to rebuild the LoopBack REST API experience by "eating your own dog food". 
+
 ## Sequence and actions
 
-# Rebuilding a Hello application with LoopBack Next
+## Controllers
+
+## Repositories
+
+# Example for application developers
+
+Before we go further, let's try to build a 'hello world' application with LoopBack next.
+ 
+## Hello-World
+
+# Example for extension developers
+
+LoopBack next 
 ## Hello-Extension
 
-## Hello-World
