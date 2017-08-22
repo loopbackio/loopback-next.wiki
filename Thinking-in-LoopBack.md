@@ -459,7 +459,6 @@ $ npm test
     input/output test
 complete: 1 passing, 0 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 21ms
-      ✓ passes match (121ms)
 ```
 
 Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far paves the road to "automated controller wireframe-code generation and test-driven development" based on the OpenAPI standard.
