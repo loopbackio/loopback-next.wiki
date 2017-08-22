@@ -361,52 +361,49 @@ export const controllerSpec =
 The third piece is the test code.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
  `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses to access the specification of the service API.
 ```js
-    const port = await app.get(CoreBindings.HTTP_PORT);
-    const localhostAndPort = 'http://localhost:' + port;
-    const config = {
-      server: localhostAndPort, // base path to the end points
-      options: {
-        level: 'verbose',
-        silent: true, // false for helpful debugging info
-        path: [localhostAndPort + '/openapi.json'],
-      }
-    };
-```
-Since the specification we created above includes definition of input data and the expected output, we have all the pieces to write the test code:
-```js
-describe('Api Spec End Points', () => {
-  let dredd;
-  before(initEnvironment);
-
-  describe('input/output test', () => {
-    it('passes match', done => {
-      dredd.run((err, stats) => {
-        expect(err).to.be.eql(null);
-        expect(stats.failures).to.be.eql(0);
-        expect(stats.errors).to.be.eql(0);
-        expect(stats.skipped).to.be.eql(0);
-        done();
-      });
-    });
-  });
-
   async function initEnvironment() {
-    const app = new HelloWorldApp();
+    // By default, the port is set to 3000.
+    const app: Application = new HelloWorldApp();
+    // For testing, we'll let the OS pick an available port by setting
+    // CoreBindings.HTTP_PORT to 0.
+    app.bind(CoreBindings.HTTP_PORT).to(0);
+    // app.start() starts up the HTTP server and binds the acquired port
+    // number to CoreBindings.HTTP_PORT.
     await app.start();
-    const port = await app.get(CoreBindings.HTTP_PORT);
-    const localhostAndPort = 'http://localhost:' + port;
-    const config = {
+    // Get the real port number.
+    const port: number = await app.get(CoreBindings.HTTP_PORT);
+    const localhostAndPort: string = 'http://localhost:' + port;
+    const config: object = {
       server: localhostAndPort, // base path to the end points
       options: {
-        level: 'verbose',
-        silent: true, // false for helpful debugging info
+        level: 'fail', // report 'fail' case only
+        silent: false, // false for helpful debugging info
         path: [localhostAndPort + '/openapi.json'], // to download apiSpec from the service
       }
     };
     dredd = new Dredd(config);
   }
+```
+Since the specification we created above includes definition of input data and the expected output, we have all the pieces to write the test code:
+```js
+describe('Api Spec End Points', () => {
+  let dredd: any;
+  before(initEnvironment);
 
-});
+  describe('input/output test', () => {
+
+    it('passes match', done => {
+      dredd.run((err: Error, stats: object) => {
+        if (err) return done(err);
+        expect(stats).to.containDeep({
+          failures: 0,
+          errors: 0,
+          skipped: 0,
+        });
+        done();
+      });
+    });
+  });
 ```
 
 Let's try running our first test:
@@ -416,12 +413,46 @@ Let's try running our first test:
 
   Api Spec End Points
     input/output test
-      ✓ passes match (138ms)
-
-  1 passing (67ms)
+complete: 1 passing, 0 failing, 0 errors, 0 skipped, 1 total
+complete: Tests took 21ms
+      ✓ passes match (121ms)
 ```
 
-Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
+Does the testing report useful information when it fails?  Let's see what if we change the input `x-example: Ted` to `John` with the same output expectation:
+```
+request: 
+method: GET
+uri: /helloworld?name=John
+headers: 
+    User-Agent: Dredd/4.3.0 (Darwin 16.7.0; x64)
+    Content-Length: 0
+body: 
+
+
+expected: 
+headers: 
+    Content-Type: text/plain
+body: 
+Hello world Ted
+statusCode: 200
+
+
+actual: 
+statusCode: 200
+headers: 
+    content-type: text/plain
+    date: Tue, 22 Aug 2017 20:54:01 GMT
+    connection: close
+    transfer-encoding: chunked
+body: 
+Hello world John
+
+complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
+complete: Tests took 37ms
+```
+
+
+The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John`.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
