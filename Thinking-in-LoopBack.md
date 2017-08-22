@@ -454,10 +454,10 @@ complete: Tests took 37ms
 
 The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John` which does not match with the expectation although the statusCode is 200.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
-Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far leads us toward "controller code framework generation and test-driven development" based on the OpenAPI standard.
+Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far leads us to "controller code framework generation and test-driven development" based on the OpenAPI standard.
 
 
-With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
+At this point, we are ready to make these tests pass by coding up your business logic.
 
 **TODO(bajtos): We need to rework this section.**
 At this point of the narrative, we don't have the endpoints implemented yet and all Dredd tests should fail with an error (e.g. 404 Not Found, or maybe 500 Internal Error).
