@@ -404,6 +404,13 @@ describe('Api Spec End Points', () => {
       });
     });
   });
+
+  async function initEnvironment() {
+    //
+    // see initEnvironment defined above.
+    //
+  });
+})
 ```
 
 Let's try running our first test:
