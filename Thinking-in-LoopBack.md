@@ -307,9 +307,9 @@ Repeat these two steps for all controllers referenced by your API spec.
 
 # Smoke test your API input/output
 
-Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) for the input/output testing described below.
+Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) in the input/output testing described below.
 
-There are three parts: 1. the input data, 2. expected output response, and 3. test code.  1. and 2. are defined in the specification.  The input data is given as `x-example` as follows:
+There are three parts: 1. the input data definition, 2. expected output response definition, and 3. test code.  1. and 2. are included in the specification.  The input data is given as `x-example` as follows:
 ```js
             "x-example": "Ted"
 ```
@@ -453,6 +453,9 @@ complete: Tests took 37ms
 
 
 The report correctly shows that the input was `name=John` and the expected result is `Hello world Ted`, but the actual result was `Hello world John` which does not match with the expectation although the statusCode is 200.  Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
+
+Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far leads us toward "controller code framework generation and test-driven development" based on the OpenAPI standard.
+
 
 With your definition, LoopBack is smart enough to give you basic smoke tests for your API (ensure expected input values are accepted and output values are returned). At this point, we are ready to make these tests pass by coding up your business logic.
 
