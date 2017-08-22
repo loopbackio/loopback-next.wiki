@@ -4,7 +4,7 @@
 
 Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. LoopBack not only can focus on adding values without reinventing the wheel but also benefits from the Express ecosystem, especially around middleware modules from NPM and valuable knowledge/support from the community. 
 
-Behind the scene, LoopBack uses Express middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we had to introduce our own ways.
+Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways.
 
 In a nutshell, Express helped LoopBack quick got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
@@ -17,7 +17,9 @@ Here are the gaps between what Express and LoopBack's need.
 
 - Lack of extensibility
 
-Express does not expose a registry or provide APIs to manage internal services, such as handlers or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
+Express is a routing and middleware web framework that has minimal functionality of its own: An Express application is essentially a series of middleware function calls. See more information at http://expressjs.com/en/guide/using-middleware.html.
+
+Express is only extensibile via middleware.  or  neither exposes a registry nor provides APIs to manage , such as middleware or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
 
 LoopBack needs much more extension points and extensions. 
 
@@ -27,9 +29,11 @@ For example, `app.use()` is the only way to register a middleware. The order of 
 
 - Lack of declarative support
 
-In Express, everything is done by JavaScript code as it works exactly as the web site claims: `Fast, unopinionated, minimalist web framework for Node.js`. On contrast, LoopBack is designed to facilitate API creations and compositions with conventions, patterns as best practices. More types of constructs are introduced.   
+In Express, everything is done by JavaScript code as it works exactly as the web site claims: `Fast, unopinionated, minimalist web framework for Node.js`. On contrast, LoopBack is designed to facilitate API creations and compositions by conventions and patterns as best practices. More types of constructs are introduced.   
 
 - Lack of dependency management
+
+Express doesn't provide any ways to manage dependencies between artifact instances.
 
 - Lack of configuration management
 
@@ -37,11 +41,14 @@ In Express, everything is done by JavaScript code as it works exactly as the web
 
 LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
 
-- Model definitions
+- Model definitions/relations
+- Validation
 - Model configurations
 - Datasources
 - Connectors
 - Components
+- Remoting
+- ACLs
 - Express middleware like actions 
 - Utility functions
 - Built-in models
@@ -68,6 +75,42 @@ It's common that one artifact instance has dependencies on other artifact instan
 - Pluggability
 
 Extensions can be organized and contributed as a whole. We need to have a packaging model so that extension developers can create their own modules as bundles and plug into a LoopBack application.
+
+# Strategies toward LoopBack Next
+
+We decide not to take a big-bang approach to build LoopBack next. Instead, we
+set up a path for multiple stages.
+
+Key principles:
+
+- Imperative first, declarative later
+- Build minimum features and add more later if necessary
+- Developer experience first
+
+1. Rebase and rewrite the core
+
+  - TypeScript - Language advantages 
+  - Async/Await - Async programming model
+  - IoC Container - Key enabler for the framework
+
+2. Build sequence of actions for inbound http processing
+
+  - Introduce sequence as the composition of actions
+  - Typical actions
+
+3. Add top-down REST API creation with OpenAPI spec
+
+4. Introduce controllers
+
+In current versions of LoopBack, models are the center pieces of the whole application. They take multiple responsibilities:
+
+  - Data modeling
+  - Anchor for API related business logic
+  - Persistence or service invocation
+  - Mapping to REST HTTP/JSON endpoints
+
+5. Introduce repositories
+
 
 # What's in the core
 
