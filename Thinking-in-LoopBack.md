@@ -319,7 +319,7 @@ and the expected output as `examples`:
               "text/plain": "Hello world Ted."
             }
 ```
-"x-example" is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In our case here, it's `text/plain` MIME type.  As you see, when you change the input value `x-example`, you will need to change `examples` value as well.
+`x-example` is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In our case here, it's `text/plain` MIME type.  As you see, when you change the input value `x-example`, you will need to change `examples` value as well.
 
 The complete `hello-world` specification is the following:
 ```js
@@ -358,8 +358,8 @@ export const controllerSpec =
   }
 }
 ```
-The third piece is the test code.  Let's initialize the test environment first.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
- `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses for the client to access the specification of the service API.
+The third piece is the test code.  To initialize the test environment, we need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
+ `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses for the client to access the API specification of the service API.
 ```js
   async function initEnvironment() {
     // By default, the port is set to 3000.
@@ -415,11 +415,9 @@ describe('Api Spec End Points', () => {
 
 Let's try running our first test:
 
-```
+```shell
 $ npm test
-> npm run build
-> tsc
-> mocha
+
   Api Spec End Points
     input/output test
 fail: GET /helloworld?name=Ted duration: 26ms
@@ -453,7 +451,7 @@ not implemented yet.
 complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 25ms
 ```
-The test report correctly shows as we defined that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.' which does not match with the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
+The test report correctly shows that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.` which does not match the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
 ```shell
 > npm test
 
