@@ -418,7 +418,7 @@ complete: Tests took 21ms
       ✓ passes match (121ms)
 ```
 
-Does the testing report useful information when it fails?  Let's see what if we change the input `x-example: Ted` to `John` with the same output expectation:
+Does the testing report useful information if it fails?  Let's see what if we change the input `x-example: Ted` to `John` with the same output expectation.  Here is the test result:
 ```
 request: 
 method: GET
