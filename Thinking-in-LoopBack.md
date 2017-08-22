@@ -307,9 +307,9 @@ Repeat these two steps for all controllers referenced by your API spec.
 
 # Smoke test your API input/output
 
-Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) in the input/output testing described below.
+Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) in the input/output testing described below.  We use `hello-world` in this section.  Concrete sample code of `hello-world` can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.  Although the sample code includes a validated API spec and fully functional `hello-world` controller, let's assume the controller is empty, i.e., it returns 'not implemented yet.'
 
-There are three parts: 1. the input data definition, 2. expected output response definition, and 3. test code.  1. and 2. are included in the specification.  The input data is given as `x-example` as follows:
+For out input/output testing, we are going to implement three parts: 1. the input data definition, 2. expected output response definition, and 3. test code.  1. and 2. are included in the specification.  The input data is given as `x-example` as follows:
 ```js
             "x-example": "Ted"
 ```
@@ -463,7 +463,6 @@ complete: 1 passing, 0 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 21ms
       ✓ passes match (121ms)
 ```
-Concrete sample code can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.
 
 Note that it's a powerful proposition to use the API spec not only for API declaration but for test case declaration.  What we discussed so far paves the road to "automated controller framework code generation and test-driven development" based on the OpenAPI standard.
 
