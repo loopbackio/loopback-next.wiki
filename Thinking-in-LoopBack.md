@@ -441,15 +441,17 @@ statusCode: 200
 actual: 
 statusCode: 200
 headers: 
-    date: Tue, 22 Aug 2017 22:36:21 GMT
+    content-type: text/plain
+    date: Tue, 22 Aug 2017 22:47:05 GMT
     connection: close
-    content-length: 0
+    transfer-encoding: chunked
 body: 
+not implemented yet.
 
 complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 25ms
 ```
-The test report correctly shows that the input was `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `headers: Header 'content-type' is missing` which does not match with the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
+The test report correctly shows that the input was `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.' which does not match with the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
 ```shell
 > npm test
 
