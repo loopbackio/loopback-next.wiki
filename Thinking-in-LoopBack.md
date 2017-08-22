@@ -359,7 +359,7 @@ export const controllerSpec =
 }
 ```
 The third piece is the test code.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
- `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses to access the specification of the service API.
+ `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses for the client to access the specification of the service API.
 ```js
   async function initEnvironment() {
     // By default, the port is set to 3000.
