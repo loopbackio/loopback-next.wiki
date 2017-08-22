@@ -57,9 +57,8 @@ This content is missing altogether.  Is it still relevant?
 - [[Documentation-outline-(old)#schemas]]
 - [[Documentation-outline-(old)#model]]
 
-The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, deleted, or included in the docs in some other way.  Most importantly, they should not be forgotten!
+The following are "stub pages with little or no content and they are not in the navigation sidebar.  They should either be deleted, consolidated into other pages, or fleshed out & added to the sidebar:
 
-These are "stub pages with little or no content - need to either delete or complete:
 - [[API Specification]]
 - [[Application]]
 - [[Calling other APIs and Web Services]]
