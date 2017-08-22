@@ -41,8 +41,6 @@ For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
 ## Loose Ends
 
-The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, deleted, or included in the docs in some other way.  Most importantly, they should not be forgotten!
-
 - [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
 
 Pages that need some additional review.  These have some content/questions from the old [doc outline](Documentation-outline-(old)):
@@ -58,6 +56,8 @@ This content is missing altogether.  Is it still relevant?
 - [[Documentation-outline-(old)#routes]]
 - [[Documentation-outline-(old)#schemas]]
 - [[Documentation-outline-(old)#model]]
+
+The following pages exist in the wiki, but are not in the navigation sidebar.  They should either be consolidated with other pages, added to the sidebar, deleted, or included in the docs in some other way.  Most importantly, they should not be forgotten!
 
 These are "stub pages with little or no content - need to either delete or complete:
 - [[API Specification]]
