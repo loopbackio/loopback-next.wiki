@@ -358,7 +358,7 @@ export const controllerSpec =
   }
 }
 ```
-The third piece is the test code.  Let's set up the test environment first.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
+The third piece is the test code.  Let's initialize the test environment first.  We need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
  `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses for the client to access the specification of the service API.
 ```js
   async function initEnvironment() {
