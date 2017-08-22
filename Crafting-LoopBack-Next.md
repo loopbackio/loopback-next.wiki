@@ -72,6 +72,9 @@ Extensions can be organized and contributed as a whole. We need to have a packag
 # What's in the core
 
 ## Service Registry/Container
+
+![loopback-ioc](img/loopback-ioc.png)
+
 ## Dependency Injection
 ## Component as the packing model for extensions 
 
