@@ -415,13 +415,15 @@ describe('Api Spec End Points', () => {
 
 Let's try running our first test:
 
-Does the testing report useful information if it fails?  Let's see what if we change the input `x-example: Ted` to `John` with the same output expectation.  Here is the test result:
 ```
+$ npm test
+> npm run build
+> tsc
+> mocha
   Api Spec End Points
     input/output test
-fail: GET /helloworld?name=Ted duration: 21ms
-fail: headers: Header 'content-type' is missing
-body: Real and expected data does not match.
+fail: GET /helloworld?name=Ted duration: 26ms
+fail: body: Real and expected data does not match.
 
 request: 
 method: GET
@@ -451,7 +453,7 @@ not implemented yet.
 complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 25ms
 ```
-The test report correctly shows that the input was `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.' which does not match with the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
+The test report correctly shows as we defined that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.' which does not match with the expectation although the statusCode is 200.  When the `hello-world` API is implemented, the result would be something like the following:
 ```shell
 > npm test
 
