@@ -57,7 +57,7 @@ This content is missing altogether.  Is it still relevant?
 - [[Documentation-outline-(old)#schemas]]
 - [[Documentation-outline-(old)#model]]
 
-The following are "stub pages with little or no content and they are not in the navigation sidebar.  They should either be deleted, consolidated into other pages, or fleshed out & added to the sidebar:
+The following are "stub pages" with little or no content and they are not in the navigation sidebar.  They should either be deleted, consolidated into other pages, or fleshed out & added to the sidebar:
 
 - [[API Specification]]
 - [[Application]]
