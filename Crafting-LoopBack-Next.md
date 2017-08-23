@@ -1,6 +1,6 @@
 # Background
 
-[LoopBack](http://loopback.io) is an open source Node.js framework built for API and Microservice developers. Its primary goal is to help create APIs from existing services/databases and expose them as endpoints for client applications, such as Web, Mobile, and IoT. LoopBack connects the dots between accepting API requests and interacting with backend resources and establishes itself as the API composition layer to differentiate from other frameworks, such as [Express](https://expressjs.com), [Hapi](https://hapijs.com), and [Sails](http://sailsjs.com). 
+[LoopBack](http://loopback.io) is an open source [Node.js](https://nodejs.org) framework built for API and Microservice developers. Its primary goal is to help create APIs as Microservices from existing services/databases and expose them as endpoints for client applications, such as Web, Mobile, and IoT. LoopBack connects the dots between accepting API requests and interacting with backend resources and establishes itself as the API composition layer to differentiate from other frameworks, such as [Express](https://expressjs.com), [Hapi](https://hapijs.com), and [Sails](http://sailsjs.com). 
 
 Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. LoopBack not only can focus on adding values without reinventing the wheel but also benefits from the Express ecosystem, especially around middleware modules from NPM and valuable knowledge/support from the community. 
 
@@ -8,17 +8,36 @@ Behind the scene, LoopBack uses Express routing and middleware as the plumbing t
 
 In a nutshell, Express helped LoopBack quick got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
+# Why LoopBack Next?
+
+Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
+
+* Catch up with latest and greatest technology advances
+  - ES2016/2017, TypeScript, OpenAPI Spec, Cloud Native, ...
+
+* Promote extensibility to grow the ecosystem
+  - A framework cannot solve all problems out of box. What's critical is to allow itself to be extended or customized to support  
+  - https://github.com/strongloop/loopback-next/issues/512
+
+* Cloud native experience & Microservice movement
+  
+* Remove the complexity and inconsistency across modules
+
+* Separate concerns for better composability
+
+See more information at https://strongloop.com/strongblog/announcing-loopback-next/
+
 # Key ingredients for an ideal foundation for LoopBack
 
 LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
 
-- Model definitions/relations
-- Validation
-- Model configurations
-- Datasources
-- Connectors
-- Components
-- Remoting
+- Model definitions/relations: describes data models and their relations
+- Validation: validates model instances and properties 
+- Model configurations: configures models and attaches them to data sources
+- Datasources: configures connectivity to the backend
+- Connectors: implements interactions with the underlying backend
+- Components: wraps a module
+- Remoting: maps JavaScript methods to REST API operations
 - ACLs
 - Express middleware like actions 
 - Utility functions
@@ -167,3 +186,4 @@ LoopBack next
 # References
 
 - https://strongloop.com/strongblog/announcing-loopback-next/
+- https://github.com/strongloop/loopback-next-hello-world
