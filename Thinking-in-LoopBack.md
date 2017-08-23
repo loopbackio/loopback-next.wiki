@@ -307,7 +307,7 @@ Repeat these two steps for all controllers referenced by your API spec.
 
 # Smoke test your API input/output
 
-Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) in the input/output testing described below.  We use `hello-world` in this section.  Concrete sample code of `hello-world` can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.  Although the sample code includes a validated API spec and fully functional `hello-world` controller, let's assume the controller is empty, i.e., it returns `not implemented yet.`
+Once we confirm the specification of our API is valid, it's time to verify that our application implements the API as we have specified it.  We use [Dredd](https://www.npmjs.com/package/dredd) in the input/output testing described below.  We use `hello-world` in this section.  Concrete sample code of `hello-world` can be found in [the hello-world tutorial](https://github.com/strongloop/loopback-next-hello-world) github.com repository.  Although the sample code includes a validated API spec and fully functional `hello-world` controller, let's assume the controller is completely empty.
 
 For our input/output testing, we are going to create three parts: 1. the input data definition, 2. expected output response definition, and 3. test code.  1. and 2. are included in the specification.  The input data is given as `x-example` as follows:
 ```js
@@ -439,19 +439,17 @@ Hello world Ted
 statusCode: 200
 
 actual: 
-statusCode: 200
+statusCode: 500
 headers: 
-    content-type: text/plain
-    date: Tue, 22 Aug 2017 22:47:05 GMT
+    date: Wed, 23 Aug 2017 00:17:48 GMT
     connection: close
-    transfer-encoding: chunked
+    content-length: 0
 body: 
-not implemented yet.
 
 complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
-complete: Tests took 25ms
+complete: Tests took 27ms
 ```
-The test report correctly shows that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `not implemented yet.` which does not match the expectation although the `statusCode` is `200`.  When the `hello-world` API is implemented, the result would be something like the following:
+The test report correctly shows that the input is `name=Ted` and the expected result is `Hello world Ted`, but the actual result was `statusCode: 500` which does not match the expectation.  When the `hello-world` API is implemented, the result would be something like the following:
 ```shell
 $ npm test
 
