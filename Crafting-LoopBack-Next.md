@@ -95,14 +95,27 @@ Everything can be done by code via `APIs`. This way, the LoopBack team or commun
 
 1. Rebase and rewrite the core
 
-  - TypeScript - Language advantages with optional typing
-  - Async/Await - Async programming model
+  - TypeScript - Language advantages
+    * Provide optional type system for JavaScript.
+    * Provide planned features from future JavaScript editions to current JavaScript engines
+
+  - Promise & Async/Await - Async programming model
+    * 100% promise-based APIs and async/await as first-class async programming style.
+
   - IoC Container - Key enabler for the framework for better visibility and extensibility
+    * Universal registry
+    * Dependency injection
 
-2. Build sequence of actions for inbound http processing
+  - Component - packaging model for extensions  
 
-  - Introduce sequence as the composition of actions
-  - Typical actions
+2. Validate the core design by implementing an HTTP invocation chain
+
+  - Build sequence of actions for inbound http processing
+
+    - Introduce sequence as the composition of actions
+    - Typical actions
+
+  - Authentication as a component
 
 3. Add top-down REST API creation with OpenAPI spec
 
