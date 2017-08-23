@@ -281,7 +281,7 @@ Error: Unknown controller DealController used by "get /deals"
 
 LoopBack's runtime is complaining that the specification is refering to a Controller that is not registered in the application, therefore the app does not have a way how to handle requests to such operations. This problem can be fixed by implementing empty controllers that will serve as placeholders for the future implementation.
 
-Start by creating an empty `DealController` in `src/controllers/deal.controllers.ts`:
+Start by creating an empty `DealController` in `src/controllers/deal-controller.ts`:
 
 ```ts
 export class DealController {
@@ -640,6 +640,58 @@ When you scroll up in the test output, you will see more information about the 4
 Unhandled error in GET /product/ink-pen: 404 Error: Controller method not found: ProductController.getDetails
 ```
 
+## Write a unit-test for the new controller method
+
+Our new acceptance test is failing because there is no `getDetails` method implemented by `ProductController`. Let's start with a unit-test to drive the implementation of this new method.
+
+Create `tests/unit/product-controller.test.ts` with the following contents:
+
+```ts
+import {ProductController} from '../..';
+import {expect} from '@loopback/testlab';
+
+describe('ProductController', () => {
+  describe('getDetails()', () => {
+    it('retrieves details of a given product', async () => {
+      const controller = new ProductController();
+      const details = controller.getDetails('ink-pen');
+      expect(details).to.containDeep({
+        name: 'Ink Pen',
+        slug: 'ink-pen',
+      });
+    });
+  });
+});
+```
+
+This test is clearly not describing a final solution, for example there is no Product model and repository involved. However, it's a good first increment that drives enough of the initial controller implementation.
+
+Run `npm test` and watch the test fail with a helpful error message:
+
+```
+TSError: ⨯ Unable to compile TypeScript
+test/unit/product-controller.test.ts (13,40): Property 'getDetails' does not exist on type 'ProductController'. (2339)
+```
+
+Now it's time to write the first implementation of the `getDetails` method. Modify the file `src/controllers/product-controller.ts` as follows:
+
+
+```ts
+export class ProductController {
+  async getDetails(slug: string) {
+    return {
+      name: 'Ink Pen',
+      slug: 'ink-pen',
+    };
+  }
+}
+```
+
+Run `npm test` to see our new test pass. Notice that the Dredd-powered test of `/product/{slug}` is passing too, and our acceptance test is failing
+with a different error now - the response does not contain all expected product properties.
+
+While it's possible to further iterate by adding more unit tests, a more valuable next step is to write an integration test to verify that our new API is using data from our backing database.
+
 ---
 
 **EVERYTHING BELOW THIS LINE IS TO BE DONE**
@@ -647,13 +699,12 @@ Unhandled error in GET /product/ink-pen: 404 Error: Controller method not found:
 ---
 
 what's next:
- 1. write a unit-test for our new controller, mocking ProductRepository, but using real Product model
- 2. beef up: another unit-test to verify that when two products exist, we return the correct one
- 2. we need integration test to verify repository/datasource setup and our database query, write one
- 3. it turns out we need `givenEmptyDatabase` and `givenProduct` too, let's implement them as shared helpers
- 4. fix type info in acceptance tests to use real ProductRepository and Product
- 5. all get-product-details tests should be passing now. time for refactoring!
- 6. move `giveRunningApp` to a shared helper
+ 1. we need integration test to verify repository/datasource setup and our database query, write one
+ 2. it turns out we need `givenEmptyDatabase` and `givenProduct` too, let's implement them as shared helpers
+ 3. fix type info in acceptance tests to use real ProductRepository and Product
+ 4. all get-product-details tests should be passing now. time for refactoring!
+ 5. move `giveRunningApp` to a shared helper
+ 6. beef up: another unit-test to verify that when two products exist, we return the correct one
 
 # Write acceptance tests for your business logic
 
