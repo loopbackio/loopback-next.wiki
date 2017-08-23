@@ -138,7 +138,10 @@ In current versions of LoopBack, models are the center pieces of the whole appli
 ![loopback-ioc](img/loopback-ioc.png)
 
 ## Dependency Injection
+
 ## Component as the packing model for extensions 
+
+![loopback-component](img/loopback-component.png)
 
 # Rebuilding LoopBack on top of the new core
 
