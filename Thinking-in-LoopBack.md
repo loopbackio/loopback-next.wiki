@@ -623,7 +623,7 @@ describe('Product (acceptance)', () => {
 });
 ```
 
-Notice the are few missing pieces annotated with TODO comment, we will get back to them very soon. Remember, when practicing TDD in small steps,
+Notice there are few missing pieces annotated with TODO comment, we will get back to them very soon. Remember, when practicing TDD in small steps,
 the goal is to add as little test code as needed to uncover a missing piece in the production code, and then add just enough production code to
 make our new test pass (while keeping all existing tests passing too).
 
