@@ -4,14 +4,55 @@
 
 Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. LoopBack not only can focus on adding values without reinventing the wheel but also benefits from the Express ecosystem, especially around middleware modules from NPM and valuable knowledge/support from the community. 
 
-Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways.
+Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways incrementally as they are added to LoopBack.
 
 In a nutshell, Express helped LoopBack quick got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
-# What plumbing LoopBack built beyond Express
+# Key ingredients for an ideal foundation for LoopBack
+
+LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
+
+- Model definitions/relations
+- Validation
+- Model configurations
+- Datasources
+- Connectors
+- Components
+- Remoting
+- ACLs
+- Express middleware like actions 
+- Utility functions
+- Built-in models
+- Remote hooks
+- CRUD operation hooks
+- Connector hooks
+
+Metadata for these artifacts form the knowledge base for LoopBack to glue all the pieces together and build some magic to deal with API use cases.
+
+Representation of such knowledge base is the most critical construct for LoopBack. This knowledge base will bring all internal and external build blocks together by providing a consistent way to contribute and consume.     
+
+- A consistent registry to provide visibility and addressability for all artifacts
+- Extensibility 
+- Ability to compose with dependency resolution 
+
+- Visibility
+
+Each artifact has a unique address and can be accessed via a uri or key. Artifacts can also be visible at different scopes.
+  
+- Extensibility
+
+LoopBack artifacts are managed by types. New artifact types can be introduced. Instances for a given type can be added, removed, or replaced. 
+
+- Composability
+
+It's common that one artifact has dependencies on other artifacts.
+
+- Pluggability
+
+Extensions can be organized and contributed as a whole. We need to have a packaging model so that extension developers can create their own modules as bundles and plug into a LoopBack application.
 
 
-# Gap Analysis
+# Why not Express as the core any more
 
 Here are the gaps between what Express and LoopBack's need.
 
@@ -37,45 +78,6 @@ Express doesn't provide any ways to manage dependencies between artifact instanc
 
 - Lack of configuration management
 
-# Why a new core
-
-LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
-
-- Model definitions/relations
-- Validation
-- Model configurations
-- Datasources
-- Connectors
-- Components
-- Remoting
-- ACLs
-- Express middleware like actions 
-- Utility functions
-- Built-in models
-- Remote hooks
-- CRUD operation hooks
-- Connector hooks
-
-Metadata for these artifacts form the knowledge base for LoopBack to glue all the pieces together and build some magic to deal with API use cases.
-
-Representation of such knowledge base is the most critical construct for LoopBack. This knowledge base will bring all internal and external build blocks together by providing a consistent way to contribute and consume.     
-
-- Visibility
-
-Each artifact instance will have a unique address and can be accessed via a uri.
-  
-- Extensibility
-
-LoopBack artifacts are managed by types. New artifact types can be introduced. Instances for a given type can be added, removed, or replaced. 
-
-- Composability
-
-It's common that one artifact instance has dependencies on other artifact instances.
-
-- Pluggability
-
-Extensions can be organized and contributed as a whole. We need to have a packaging model so that extension developers can create their own modules as bundles and plug into a LoopBack application.
-
 # Strategies toward LoopBack Next
 
 We decide not to take a big-bang approach to build LoopBack next. Instead, we
@@ -84,14 +86,18 @@ set up a path for multiple stages.
 Key principles:
 
 - Imperative first, declarative later
+
+Everything can be done by code via `APIs`. This way, the LoopBack team or community contributors can create user experiences. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
+
+
 - Build minimum features and add more later if necessary
 - Developer experience first
 
 1. Rebase and rewrite the core
 
-  - TypeScript - Language advantages 
+  - TypeScript - Language advantages with optional typing
   - Async/Await - Async programming model
-  - IoC Container - Key enabler for the framework
+  - IoC Container - Key enabler for the framework for better visibility and extensibility
 
 2. Build sequence of actions for inbound http processing
 
@@ -142,3 +148,6 @@ Before we go further, let's try to build a 'hello world' application with LoopBa
 LoopBack next 
 ## Hello-Extension
 
+# References
+
+- https://strongloop.com/strongblog/announcing-loopback-next/
