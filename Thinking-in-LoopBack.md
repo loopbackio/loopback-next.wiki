@@ -463,9 +463,6 @@ Note that it's a powerful proposition to use the API spec not only for API decla
 
 At this point, we are ready to make these tests pass by coding up your business logic.
 
-**TODO(bajtos): We need to rework this section.**
-At this point of the narrative, we don't have the endpoints implemented yet and all Dredd tests should fail with an error (e.g. 404 Not Found, or maybe 500 Internal Error).
-
 # Define your testing strategy
 
 It may be tempting to overlook the importance of a good testing strategy when starting a new project. Initially, as the project is small and we mostly keep adding new code, even badly-written test suite seem to work well. However, as the project grows and matures, inefficiencies in the test suite can severely slow down the progress.
