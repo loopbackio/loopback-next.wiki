@@ -319,7 +319,7 @@ and the expected output as `examples`:
               "text/plain": "Hello world Ted."
             }
 ```
-`x-example` is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In our case here, it's `text/plain` MIME type.  As you see, when you change the input value `x-example`, you will need to change `examples` value as well.
+`x-example` is reserved by `Dredd` to set the input parameter.  [`examples` object](https://swagger.io/specification/#examples-object-92) is defined in the OpenAPI standard as a map from `MIME type` to the content value.  In our case here, it's `text/plain` MIME type.  As you see, they are a pair, i.e. when you change the input value `x-example`, you need to change `examples` value as well.
 
 The complete `hello-world` specification is the following:
 ```js
