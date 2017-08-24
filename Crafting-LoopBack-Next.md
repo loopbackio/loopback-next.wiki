@@ -4,19 +4,19 @@
 
 Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. LoopBack not only can focus on adding values without reinventing the wheel but also benefits from the Express ecosystem, especially around middleware modules from NPM and valuable knowledge/support from the community. 
 
-Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways incrementally as they are added to LoopBack.
-
-In a nutshell, Express helped LoopBack quick got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
+Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways to manage them as they are added to LoopBack. Express helped LoopBack quickly got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
 # Why LoopBack Next?
 
 Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
 
-Users are asking for:
+As LoopBack has been adopted by more and more users, there are growing number of requests for:
 
-- More features 
-- More extensions
+- More features and tooling 
+- More extensions such as connectors, api styles, and authentication schemes
 - More flexibility to use LoopBack as a platform
+
+The team have been brainstorming around how to advance LoopBack so that we can achieve the following goals:
 
 * Catch up with latest and greatest technology advances
   - ES2016/2017, TypeScript, OpenAPI Spec, Cloud Native, ...
@@ -25,89 +25,20 @@ Users are asking for:
   - A framework cannot solve all problems out of box. What's critical is to allow itself to be extended or customized to support  
   - https://github.com/strongloop/loopback-next/issues/512
 
-* Cloud native experience & Microservice movement
+* Cloud native experience for microservices
   
 * Remove the complexity and inconsistency across modules
 
 * Separate concerns for better composability
 
+These leads to the inception of LoopBack Next - a new generation of API creation platform. 
 See more information at https://strongloop.com/strongblog/announcing-loopback-next/
 
 Target users for LoopBack Next:
 
 1. API Developers - use LoopBack to create APIs in Node.js
-2. Extension Developers - contribute extensions to LoopBack
-3. Platform Developers - build platforms/frameworks on top of LoopBack
-
-# Key ingredients for an ideal foundation for LoopBack
-
-LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
-
-- Model definitions/relations: describes data models and their relations
-- Validation: validates model instances and properties 
-- Model configurations: configures models and attaches them to data sources
-- Datasources: configures connectivity to the backend
-- Connectors: implements interactions with the underlying backend
-- Components: wraps a module
-- Remoting: maps JavaScript methods to REST API operations
-- ACLs
-- Express middleware like actions 
-- Utility functions
-- Built-in models
-- Remote hooks
-- CRUD operation hooks
-- Connector hooks
-
-Metadata for these artifacts form the knowledge base for LoopBack to glue all the pieces together and build some magic to deal with API use cases.
-
-Representation of such knowledge base is the most critical construct for LoopBack. This knowledge base will bring all internal and external build blocks together by providing a consistent way to contribute and consume.     
-
-- A consistent registry to provide visibility and addressability for all artifacts
-- Extensibility 
-- Ability to compose with dependency resolution 
-
-- Visibility
-
-Each artifact has a unique address and can be accessed via a uri or key. Artifacts can also be visible at different scopes.
-  
-- Extensibility
-
-LoopBack artifacts are managed by types. New artifact types can be introduced. Instances for a given type can be added, removed, or replaced. 
-
-- Composability
-
-It's common that one artifact has dependencies on other artifacts.
-
-- Pluggability
-
-Extensions can be organized and contributed as a whole. We need to have a packaging model so that extension developers can create their own modules as bundles and plug into a LoopBack application.
-
-
-# Why not Express as the core any more
-
-Here are the gaps between what Express and LoopBack's need.
-
-- Lack of extensibility
-
-Express is a routing and middleware web framework that has minimal functionality of its own: An Express application is essentially a series of middleware function calls. See more information at http://expressjs.com/en/guide/using-middleware.html.
-
-Express is only extensibile via middleware.  or  neither exposes a registry nor provides APIs to manage , such as middleware or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
-
-LoopBack needs much more extension points and extensions. 
-
-- Lack of composability
-
-For example, `app.use()` is the only way to register a middleware. The order of middleware is determined by the order of `app.use`. This simplistic approach works for a single monolithic application where all middleware are known and arranged ahead of time. But it does not support the case that middleware from other components need to be added between existing ones. LoopBack has to introduce phase based extension and hack the Express to allow so.    
-
-- Lack of declarative support
-
-In Express, everything is done by JavaScript code as it works exactly as the web site claims: `Fast, unopinionated, minimalist web framework for Node.js`. On contrast, LoopBack is designed to facilitate API creations and compositions by conventions and patterns as best practices. More types of constructs are introduced.   
-
-- Lack of dependency management
-
-Express doesn't provide any ways to manage dependencies between artifact instances.
-
-- Lack of configuration management
+2. Extension Developers - contribute extensions to LoopBack to augment the framework
+3. Platform Developers - leverage LoopBack as the base to build their value-added offerings
 
 # Strategies toward LoopBack Next
 
@@ -183,15 +114,87 @@ Here are the stages we are marching through toward the final version of LoopBack
 
 ![loopback-stack](img/loopback-stack.png)
 
-# What's in the core
+# A new core foundation 
 
-## Service Registry/Container
+## Key ingredients for an ideal core
+
+LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
+
+- Model definitions/relations: describes data models and their relations
+- Validation: validates model instances and properties 
+- Model configurations: configures models and attaches them to data sources
+- Datasources: configures connectivity to the backend
+- Connectors: implements interactions with the underlying backend
+- Components: wraps a module
+- Remoting: maps JavaScript methods to REST API operations
+- ACLs
+- Express middleware like actions 
+- Utility functions
+- Built-in models
+- Remote hooks
+- CRUD operation hooks
+- Connector hooks
+
+Metadata for these artifacts form the knowledge base for LoopBack to glue all the pieces together and build some magic to deal with API use cases.
+
+Representation of such knowledge base is the most critical construct for LoopBack. This knowledge base will bring all internal and external build blocks together by providing a consistent way to contribute and consume.     
+
+- A consistent registry to provide visibility and addressability for all artifacts
+- Extensibility 
+- Ability to compose with dependency resolution 
+
+- Visibility
+
+Each artifact has a unique address and can be accessed via a uri or key. Artifacts can also be visible at different scopes.
+  
+- Extensibility
+
+LoopBack artifacts are managed by types. New artifact types can be introduced. Instances for a given type can be added, removed, or replaced. 
+
+- Composability
+
+It's common that one artifact has dependencies on other artifacts.
+
+- Pluggability
+
+Extensions can be organized and contributed as a whole. We need to have a packaging model so that extension developers can create their own modules as bundles and plug into a LoopBack application.
+
+
+## Why not Express as the core any more
+
+Here are the gaps between what Express and LoopBack's need.
+
+- Lack of extensibility
+
+Express is a routing and middleware web framework that has minimal functionality of its own: An Express application is essentially a series of middleware function calls. See more information at http://expressjs.com/en/guide/using-middleware.html.
+
+Express is only extensibile via middleware.  or  neither exposes a registry nor provides APIs to manage , such as middleware or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
+
+LoopBack needs much more extension points and extensions. 
+
+- Lack of composability
+
+For example, `app.use()` is the only way to register a middleware. The order of middleware is determined by the order of `app.use`. This simplistic approach works for a single monolithic application where all middleware are known and arranged ahead of time. But it does not support the case that middleware from other components need to be added between existing ones. LoopBack has to introduce phase based extension and hack the Express to allow so.    
+
+- Lack of declarative support
+
+In Express, everything is done by JavaScript code as it works exactly as the web site claims: `Fast, unopinionated, minimalist web framework for Node.js`. On contrast, LoopBack is designed to facilitate API creations and compositions by conventions and patterns as best practices. More types of constructs are introduced.   
+
+- Lack of dependency management
+
+Express doesn't provide any ways to manage dependencies between artifact instances.
+
+- Lack of configuration management
+
+## Deep diving into the building blocks
+
+### Service Registry/Container
 
 ![loopback-ioc](img/loopback-ioc.png)
 
-## Dependency Injection
+### Dependency Injection
 
-## Component as the packing model for extensions 
+### Component as the packing model for extensions 
 
 ![loopback-component](img/loopback-component.png)
 
