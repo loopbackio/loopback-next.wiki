@@ -175,6 +175,14 @@ Here are the stages we are marching through toward the final version of LoopBack
 
   - Rewrite connectors
 
+4. Declarative metadata and bootstrapping
+
+5. Enable cloud native experience  
+
+6. Tooling (CLI & UI)
+
+![loopback-stack](img/loopback-stack.png)
+
 # What's in the core
 
 ## Service Registry/Container
