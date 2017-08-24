@@ -359,7 +359,7 @@ export const controllerSpec =
 }
 ```
 The third piece is the test code.  To initialize the test environment, we need to create a `Dredd` instance specifying the configuration. There are two required fields in the configuration object: `server` and `options.path`.
- `localhostAndPort + \'/openapi.json\'` is the predefined end point LoopBack.Next uses for the client to access the API specification of the service API.
+ `localhostAndPort + \'/swagger.json\'` is the predefined end point LoopBack.Next uses for the client to access the API specification of the service API.
 ```js
   async function initEnvironment() {
     // By default, the port is set to 3000.
@@ -378,7 +378,7 @@ The third piece is the test code.  To initialize the test environment, we need t
       options: {
         level: 'fail', // report 'fail' case only
         silent: false, // false for helpful debugging info
-        path: [localhostAndPort + '/openapi.json'], // to download apiSpec from the service
+        path: [localhostAndPort + '/swagger.json'], // to download apiSpec from the service
       }
     };
     dredd = new Dredd(config);
