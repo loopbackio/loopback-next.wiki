@@ -12,6 +12,12 @@ In a nutshell, Express helped LoopBack quick got off the ground and grew with go
 
 Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
 
+Users are asking for:
+
+- More features 
+- More extensions
+- More flexibility to use LoopBack as a platform
+
 * Catch up with latest and greatest technology advances
   - ES2016/2017, TypeScript, OpenAPI Spec, Cloud Native, ...
 
@@ -26,6 +32,12 @@ Going through many years of development and multiple releases, we have learned a
 * Separate concerns for better composability
 
 See more information at https://strongloop.com/strongblog/announcing-loopback-next/
+
+Target users for LoopBack Next:
+
+1. API Developers - use LoopBack to create APIs in Node.js
+2. Extension Developers - contribute extensions to LoopBack
+3. Platform Developers - build platforms/frameworks on top of LoopBack
 
 # Key ingredients for an ideal foundation for LoopBack
 
@@ -99,8 +111,7 @@ Express doesn't provide any ways to manage dependencies between artifact instanc
 
 # Strategies toward LoopBack Next
 
-We decide not to take a big-bang approach to build LoopBack next. Instead, we
-set up a path for multiple stages.
+We decide not to take a big-bang approach to build LoopBack next. Instead, we are doing it incrementally in multiple stages with smaller steps.
 
 Key principles:
 
@@ -108,9 +119,14 @@ Key principles:
 
 Everything can be done by code via `APIs`. This way, the LoopBack team or community contributors can create user experiences. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
 
-
 - Build minimum features and add more later if necessary
+
+
 - Developer experience first
+
+Always put on LoopBack. 
+
+Here are the stages we are marching through toward the final version of LoopBack Next.
 
 1. Rebase and rewrite the core
 
@@ -129,26 +145,35 @@ Everything can be done by code via `APIs`. This way, the LoopBack team or commun
 
 2. Validate the core design by implementing an HTTP invocation chain
 
+  - Add top-down REST API creation with OpenAPI spec
+
   - Build sequence of actions for inbound http processing
 
     - Introduce sequence as the composition of actions
     - Typical actions
 
+  - Introduce controllers as entry points for API related business logic
+
+    In current versions of LoopBack, models are the center pieces of the whole application. They take multiple responsibilities:
+
+    - Data modeling
+    - Anchor for API related business logic
+    - Persistence or service invocation
+    - Mapping to REST HTTP/JSON endpoints
+
   - Authentication as a component
 
-3. Add top-down REST API creation with OpenAPI spec
+3. Rebuild our integration and composition capabilities 
 
-4. Introduce controllers
+  - Introduce repositories
 
-In current versions of LoopBack, models are the center pieces of the whole application. They take multiple responsibilities:
+  - Provide a reference implementation of CRUD and KV flavors of repository interfaces using the legacy juggler and connectors
 
-  - Data modeling
-  - Anchor for API related business logic
-  - Persistence or service invocation
-  - Mapping to REST HTTP/JSON endpoints
+  - Refactor/rewrite the juggler into separate modules
 
-5. Introduce repositories
+  - Define interfaces for connectors
 
+  - Rewrite connectors
 
 # What's in the core
 
