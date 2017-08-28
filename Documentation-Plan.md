@@ -18,13 +18,11 @@ After beta release, this approach will change to a more standard one in which co
 
 Below is a _rough_ schedule of events:
 
-- 9/1?: Promote master branch of apidocs.strongloop.com, to publish API docs for beta
-- 9/7-9/15: Final tech review of docs for beta
-- 9/15: Move docs from wiki to loopback.io; Continue editing and improving docs loopback.io repo.
-- 9/30 Beta release
-
-- Final revisions of wiki content
-
+- 9/2 ?: Promote master branch of apidocs.strongloop.com, to publish API docs for beta
+- 9/7-9/15: - Final revisions of wiki content
+- 9/16: Move docs from wiki to loopback.io; Continue editing and improving docs loopback.io repo.
+- 9/23 - 27: Final tech review for beta
+- 9/31: Beta release
 
 ## API Documentation
 
