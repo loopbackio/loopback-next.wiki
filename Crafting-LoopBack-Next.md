@@ -1,22 +1,22 @@
 # Background
 
-[LoopBack](http://loopback.io) is an open source [Node.js](https://nodejs.org) framework built for API and Microservice developers. Its primary goal is to help create APIs as Microservices from existing services/databases and expose them as endpoints for client applications, such as Web, Mobile, and IoT. LoopBack connects the dots between accepting API requests and interacting with backend resources and establishes itself as the API composition layer to differentiate from other frameworks, such as [Express](https://expressjs.com), [Hapi](https://hapijs.com), and [Sails](http://sailsjs.com). 
+[LoopBack](http://loopback.io) is an open source [Node.js](https://nodejs.org) framework built for API and Microservice developers. Its primary goal is to help create APIs as Microservices from existing services/databases and expose them as endpoints for client applications, such as Web, Mobile, and IoT. LoopBack connects the dots between accepting API requests and interacting with backend resources. By facilitating developers to implement API logic with out of box integration capabilities, LoopBack establishes itself as the API composition layer to differentiate from other frameworks, such as [Express](https://expressjs.com), [Hapi](https://hapijs.com), and [Sails](http://sailsjs.com). 
 
-Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. LoopBack not only can focus on adding values without reinventing the wheel but also benefits from the Express ecosystem, especially around middleware modules from NPM and valuable knowledge/support from the community. 
+Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. Standing on the shoulders of Express, LoopBack can focus on adding values for better API creation experience without reinventing the wheel. It has been benefiting from the Express ecosystem, especially around ready-to-use middleware modules from NPM as well as valuable knowledge and support by the community. 
 
 Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways to manage them as they are added to LoopBack. Express helped LoopBack quickly got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
-Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack as a project as well as a community. We have done some homework by triaging existing github issues, reaching out to community members, ... 
+Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
+
+# Why LoopBack Next?
+
+Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework by triaging existing github issues, reaching out to community members, ... 
 
 - What are the critical pain points? Can we address them incrementally without a bold move to rebuild a new foundation?
 - What are the most requested features? Is it possible to add such features with the current design?
 - What are latest and greatest development in our space? What value will they bring in if we start to adopt them for LoopBack?
 - How to scale the development and maintenance of LoopBack?
 - How to further grow the community and enrich its ecosystem?
-
-# Why LoopBack Next?
-
-Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
 
 As LoopBack has been adopted by more and more users, there are growing number of requests for:
 
