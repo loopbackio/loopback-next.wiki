@@ -6,6 +6,14 @@ Up to version 3.x, LoopBack is built on top of the popular [Express framework](h
 
 Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC Microservices. Such artifacts can not be managed by Express and we have to introduce our own ways to manage them as they are added to LoopBack. Express helped LoopBack quickly got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
+Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack as a project as well as a community. We have done some homework by triaging existing github issues, reaching out to community members, ... 
+
+- What are the critical pain points? Can we address them incrementally without a bold move to rebuild a new foundation?
+- What are the most requested features? Is it possible to add such features with the current design?
+- What are latest and greatest development in our space? What value will they bring in if we start to adopt them for LoopBack?
+- How to scale the development and maintenance of LoopBack?
+- How to further grow the community and enrich its ecosystem?
+
 # Why LoopBack Next?
 
 Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
@@ -43,6 +51,7 @@ Target users for LoopBack Next:
 # Strategies toward LoopBack Next
 
 We decide not to take a big-bang approach to build LoopBack next. Instead, we are doing it incrementally in multiple stages with smaller steps.
+Pursuing architectural simplicity and extensibility is the main 
 
 Key principles:
 
@@ -50,8 +59,10 @@ Key principles:
 
 Everything can be done by code via `APIs`. This way, the LoopBack team or community contributors can create user experiences. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
 
-- Build minimum features and add more later if necessary
+Code + Decorators + JSON/YAML (or other forms)
 
+- Build minimum features and add more later if necessary
+Apply YAGNI – You Aint’t Gonna Need It is an often-contentious topic that argues for designing and building for what is needed now, not for what you think you may need in the future. 
 
 - Developer experience first
 
@@ -118,6 +129,14 @@ Here are the stages we are marching through toward the final version of LoopBack
 
 ## Key ingredients for an ideal core
 
+LoopBack itself is very modular. For example, a typical LoopBack application's dependency graph will have the following npm modules:
+
+- loopback
+- strong-remoting
+- loopback-datasource-juggler
+- loopback-connector-*
+- loopback-component-explorer
+
 LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
 
 - Model definitions/relations: describes data models and their relations
@@ -160,7 +179,7 @@ It's common that one artifact has dependencies on other artifacts.
 Extensions can be organized and contributed as a whole. We need to have a packaging model so that extension developers can create their own modules as bundles and plug into a LoopBack application.
 
 
-## Why not Express as the core any more
+## Why not Express
 
 Here are the gaps between what Express and LoopBack's need.
 
@@ -223,3 +242,4 @@ LoopBack next
 
 - https://strongloop.com/strongblog/announcing-loopback-next/
 - https://github.com/strongloop/loopback-next-hello-world
+- https://www.infoq.com/articles/driving-architectural-simplicity
