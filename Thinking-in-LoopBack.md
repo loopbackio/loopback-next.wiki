@@ -803,7 +803,7 @@ LoopBack is rather agnostic when it comes to accessing databases, you can choose
 
     **TODO(bajtos) Find out how to re-use ProductBaseSchema for the model definition**
 
-   2. Define a datasource representing a single source of data, typically a database. In this text, we will be using in-memory storage. In real applications, just replace `memory` connector with the connector for your database (`postgresql`, `mongodb`, etc.).
+ 2. Define a datasource representing a single source of data, typically a database. In this text, we will be using in-memory storage. In real applications, just replace `memory` connector with the connector for your database (`postgresql`, `mongodb`, etc.).
 
     Create `src/datasources/db.datasource.ts` with the following content:
 
@@ -815,7 +815,7 @@ LoopBack is rather agnostic when it comes to accessing databases, you can choose
     });
     ```
 
-   3. Define `ProductRepository` in `src/repositories/product.repository.ts`
+ 3. Define `ProductRepository` in `src/repositories/product.repository.ts`
 
     ```ts
     import {DefaultCrudRepository, DataSourceType} from '@loopback/repository';
