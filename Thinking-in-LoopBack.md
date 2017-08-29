@@ -221,14 +221,14 @@ const ProductResource = SearchableResource({
 const DealResource = SearchableResource({
   controller: 'DealController',
   searchItemSchema: DealSearchItemSchema,
-  detailSchema: DeailescriptionSchema,
+  detailSchema: DetailDescriptionSchema,
   searchPath: '/deals',
   path: '/deal'
 });
 
 const CategoryResource = SearchableResource({
   controller: 'CategoryController',
-  searchItemSchema: ProductSearchItemSchema,
+  searchItemSchema: CategorySearchItemSchema,
   detailSchema: {},
   searchPath: '/category/{slug}/products',
   path: '/category'
