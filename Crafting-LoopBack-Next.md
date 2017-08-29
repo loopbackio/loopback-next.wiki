@@ -8,11 +8,18 @@ With LoopBack, developers can create and expose APIs just like cooking your own 
 
 ![loopback-overview](img/loopback-overview.png)
 
-Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack also provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC microservices. Such artifacts can not be managed by Express and we have to introduce our own ways to manage them as they are added to LoopBack. Express helped LoopBack quickly got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
-
-Going through many years of development and multiple releases, we have learned a lot from what we have done and great feedback from the community. Many good parts of LoopBack have been well received by our users and [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. 
+Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC microservices. The ability to glue inbound communication and outbound integration makes LoopBack a very powerful framework for API developers. 
 
 # Why LoopBack Next?
+
+Going through many years of development and multiple releases, LoopBack has grown significantly in features and users. Many good parts of LoopBack have been well received. As an indication, [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. We the core team have also learned a lot, not only from what we have done, but also great feedback from the community. 
+
+Like any other framework, we start to experience the growing pains, especially around the following:
+
+1. The code base becomes more complicated over time and the learning curve for new developers is getting deeper and deeper
+2. Technical debts are accumulating, such as inconsistency across different modules and feature flags for different behaviors
+3. It's not easy to add new features or fix bugs as we start to reach the limit of the current architecture  
+4. It's not easy to extend the framework without requesting core team to add more and more extension points.
 
 Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework by triaging existing github issues, reaching out to community members, ... 
 
@@ -140,6 +147,8 @@ LoopBack itself is very modular. For example, a typical LoopBack application's d
 - loopback-datasource-juggler
 - loopback-connector-*
 - loopback-component-explorer
+
+Management of these artifacts is a key part of LoopBack but it's beyond the scope of Express and we have to introduce our own ways to manage them as they are added to LoopBack. Express helped LoopBack quickly got off the ground and grew with good success. But LoopBack needs a more flexible foundation to further build out its capabilities and ecosystem.
 
 LoopBack manages more and more artifacts across different modules. The following are a list of built-in types of artifacts that LoopBack support out of box:
 
