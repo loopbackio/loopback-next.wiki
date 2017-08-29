@@ -7,11 +7,12 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 - [Smoke test your API input/output](#smoke-test-your-api-inputoutput)
 - [Define your testing strategy](#define-your-testing-strategy)
 
+In progress:
+
+- [Incrementally implement the features](#incrementally-implement-the-features)
+
 To be done:
 
-- [Write acceptance tests for your business logic](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#write-acceptance-tests-for-your-business-logic)
-- [Implement your business logic](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#implement-your-business-logic)
-- [Wire everything together to meet the acceptance criteria](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#wire-everything-together-to-meet-the-acceptance-criteria)
 - [Preparing your API for consumption](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#preparing-your-api-for-consumption)
 - [Closing thoughts](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#closing-thoughts)
 
@@ -423,28 +424,28 @@ $ npm test
 fail: GET /helloworld?name=Ted duration: 26ms
 fail: body: Real and expected data does not match.
 
-request: 
+request:
 method: GET
 uri: /helloworld?name=Ted
-headers: 
+headers:
     User-Agent: Dredd/4.3.0 (Darwin 16.7.0; x64)
     Content-Length: 0
-body: 
+body:
 
-expected: 
-headers: 
+expected:
+headers:
     Content-Type: text/plain
-body: 
+body:
 Hello world Ted
 statusCode: 200
 
-actual: 
+actual:
 statusCode: 500
-headers: 
+headers:
     date: Wed, 23 Aug 2017 00:17:48 GMT
     connection: close
     content-length: 0
-body: 
+body:
 
 complete: 0 passing, 1 failing, 0 errors, 0 skipped, 1 total
 complete: Tests took 27ms
@@ -583,6 +584,8 @@ describe('Product (acceptance)', () => {
       category: 'Stationery',
       description: 'The ultimate ink-powered pen for daily writing',
       label: 'popular',
+      available: true,
+      endDate: null,
     });
 
     // act
@@ -692,6 +695,248 @@ with a different error now - the response does not contain all expected product 
 
 While it's possible to further iterate by adding more unit tests, a more valuable next step is to write an integration test to verify that our new API is using data from our backing database.
 
+## Write an integration test for the new controller method
+
+Create `tests/integration/product-controller.integration.ts` with the following contents:
+
+```ts
+import {ProductController} from '../..';
+import {expect} from '@loopback/testlab';
+
+describe('ProductController (integration)', () => {
+  beforeEach(givenEmptyDatabase);
+
+  describe('getDetails()', () => {
+    it('retrieves details of the given product', async () => {
+      const inkPen = await givenProduct({
+        name: 'Ink Pen',
+        slug: 'ink-pen',
+      });
+
+      const pencil = await givenProduct({
+        name: 'Pencil',
+        slug: 'pencil',
+      });
+
+      const controller = new ProductController();
+
+      const details = await controller.getDetails('pencil');
+
+      expect(details).to.eql(pencil);
+    });
+  });
+
+  async function givenEmptyDatabase() {
+    // TODO
+  }
+
+  async function givenProduct(data: Object) {
+    // TODO
+    return Object.assign({}, data, {id: 1});
+  }
+});
+```
+
+Run `npm test` to see the new test fail.
+
+```
+AssertionError: expected Object { name: 'Ink Pen', slug: 'ink-pen' } to equal Object { name: 'Pencil', slug: 'pencil', id: 1 } (at name, Ahas 'Ink Pen' and B has 'Pencil')
++ expected - actual
+
+   {
+  -  "name": "Ink Pen"
+  -  "slug": "ink-pen"
+  +  "id": 1
+  +  "name": "Pencil"
+  +  "slug": "pencil"
+   }
+```
+
+Let's take a closer look at our new test. In order to make it fail with the current implementation, we need to find a different scenario compared to what is covered by our unit test. We could simply change the data, but that would add only little value to our test suite. Instead, we took this opportunity to cover another requirement of "get product details" operation - it should return the details of the product that matches the "slug" parameter passed in the arguments.
+
+The next step in front of us is bigger than is usual in incremental TDD workflow. We need to connect to our database and define classes to work with the data.
+
+
+## Define Product model, repository and data-source
+
+LoopBack is rather agnostic when it comes to accessing databases, you can choose any package from the npm module ecosystem. On the other hand, we also want LoopBack users to have a recommended solution that's covered by our support. Welcome to `@loopback/repository`, a TypeScript facade for the existing `loopback-datasource-juggler` implementation from LoopBack 3.x.
+
+ 1. Define `Product` model in `src/models/product.model.ts`
+
+    ```ts
+    import {Entity, model, property} from '@loopback/repository';
+
+    @model()
+    export class Product extends Entity {
+      @property({
+        description: 'The unique identifier for a product',
+        type: 'number',
+        id: true,
+      })
+      id: number;
+
+      @property({type: 'string'})
+      name: string;
+
+      @property({type: 'string'})
+      slug: string;
+
+      @property({type: 'boolean'})
+      available: boolean;
+
+      @property({type: 'string'})
+      category: string;
+
+      @property({type: 'string'})
+      description: string;
+
+      @property({type: 'string'})
+      label: string;
+
+      @property({type: 'number'})
+      price: number;
+
+      @property({type: 'date'})
+      endDate: Date;
+    }
+    ```
+
+    **TODO(bajtos) Find out how to re-use ProductBaseSchema for the model definition**
+
+   2. Define a datasource representing a single source of data, typically a database. In this text, we will be using in-memory storage. In real applications, just replace `memory` connector with the connector for your database (`postgresql`, `mongodb`, etc.).
+
+    Create `src/datasources/db.datasource.ts` with the following content:
+
+    ```ts
+    import {juggler, DataSourceConstructor} from '@loopback/repository';
+
+    export const db = new DataSourceConstructor({
+      connector: 'memory',
+    });
+    ```
+
+   3. Define `ProductRepository` in `src/repositories/product.repository.ts`
+
+    ```ts
+    import {DefaultCrudRepository, DataSourceType} from '@loopback/repository';
+    import {Product} from '../models/product.model';
+    import {db} from '../datasources/db.datasource';
+
+    export class ProductRepository extends DefaultCrudRepository<
+      Product,
+      typeof Product.prototype.id
+    > {
+      constructor() {
+        super(Product, db);
+      }
+    }
+    ```
+
+## Update test helpers and the controller use real model and repository
+
+Rework `givenEmptyDatabase` and `givenProduct` as follows:
+
+```ts
+async function givenEmptyDatabase() {
+  await new ProductRepository().deleteAll();
+}
+
+async function givenProduct(data: Partial<Product>) {
+  return await new ProductRepository().create(data);
+}
+```
+
+Rework `ProductController` as follows:
+
+```
+import {ProductRepository} from '../repositories/product.repository';
+import {Product} from '../models/product.model';
+
+export class ProductController {
+  repository: ProductRepository = new ProductRepository();
+
+  async getDetails(slug: string): Promise<Product> {
+    const found = await this.repository.find({where: {slug}});
+    // TODO: handle "not found" case
+    return found[0];
+  }
+}
+```
+
+Run the tests again and observe few facts that may surprise you.
+
+ 1. The acceptance test is failing: the response contains some expected properties (slug, name),
+   but is missing most of other properties.
+
+ 2. The unit test is passing, despite the fact that it's not setting up any data at all!
+
+Let's take a look at the acceptance test first. A quick review of the source code should tell us what's the problem - the test is relying on `givenEmptyDatabase` and `givenProduct` helpers, but these helpers are not fully implemented yet. Let's fix that reusing the helpers from our integration test - move the helpers to `test/helpers/database.helpers.ts` and update both the acceptance and the integration tests to import the helpers from there.
+
+Now back to our first unit test. It may be a puzzle to figure out why the test is passing, although the answer is simple: our integration and acceptance tests are setting up data in the database, the unit test does not clear the database (because it should not use it at all!) and accidentally happen
+to expect the same data as one of the other tests.
+
+## Decouple Controller from Repository
+
+This shows us a flaw in our current design of the ProductController - it's difficult to test it in isolation. Let's fix that by making the dependency on `ModelRepository` explicit and allow controller users to provide a custom implementation.
+
+```ts
+class ProductController {
+  constructor(public repository: ProductRepository) {}
+
+  // ...
+}
+```
+
+_A note for people familiar with pure test-driven development: If we wanted to follow pure test-driven development, then we would define a minimal repository interface describing only the methods actually used by our controller. This will allow us to discover the best repository API that serves the need of our controller. However, we don't want to design a new repository API, we want to re-use the repository implementation provided by LoopBack. Therefore using the actual Repository class/interface is the right approach._
+
+In traditional OOP languages like Java or C#, in order to allow the unit tests to provide a custom implementation of the repository API, the controller needs to depend on an interface describing the API, and the repository implementation needs to implement this interface. The situation is easier in JavaScript and TypeScript. Thanks to the dynamic nature of the language, it's possible to mock/stub entire classes. The [(sinon]http://sinonjs.org/), which comes bundled in `@loopback/testlab`, makes this very easy.
+
+Here is the updated unit test leveraging dependency injection:
+
+```ts
+import {ProductController, ProductRepository} from '../..';
+import {expect, sinon} from '@loopback/testlab';
+
+describe('ProductController', () => {
+  let repository: ProductRepository;
+  beforeEach(givenStubbedRepository);
+
+  describe('getDetails()', () => {
+    it('retrieves details of a product', async () => {
+      const controller = new ProductController(repository);
+      const findStub = repository.find as sinon.SinonStub;
+      findStub.resolves([
+        {
+          id: 1,
+          name: 'Ink Pen',
+          slug: 'ink-pen',
+        },
+      ]);
+
+      const details = await controller.getDetails('ink-pen');
+
+      expect(details).to.containDeep({
+        name: 'Ink Pen',
+        slug: 'ink-pen',
+      });
+      expect(findStub).to.be.calledWithMatch({where: {slug: 'ink-pen'}});
+    });
+  });
+
+  function givenStubbedRepository() {
+    repository = sinon.createStubInstance(ProductRepository);
+  }
+});
+```
+
+The new unit test is passing now, but our integration and acceptance tests are broken again!
+
+ 1. Fix the integration test by changing how the controller is created - inject `new ProductRepository()` into the repository argument.
+
+ 2. Fix the acceptance test by annotating `ProductController`'s `repository` argument with `@inject('repositories.Product')`
+    and binding the `ProductRepository` in the main application file where we are also binding controllers.
+
+
 ---
 
 **EVERYTHING BELOW THIS LINE IS TO BE DONE**
@@ -699,135 +944,12 @@ While it's possible to further iterate by adding more unit tests, a more valuabl
 ---
 
 what's next:
- 1. we need integration test to verify repository/datasource setup and our database query, write one
- 2. it turns out we need `givenEmptyDatabase` and `givenProduct` too, let's implement them as shared helpers
- 3. fix type info in acceptance tests to use real ProductRepository and Product
- 4. all get-product-details tests should be passing now. time for refactoring!
- 5. move `giveRunningApp` to a shared helper
- 6. beef up: another unit-test to verify that when two products exist, we return the correct one
+ - find out why is the Dredd test failing now
+ - beef up: another unit-test to verify that when two products exist, we return the correct one
 
-# Write acceptance tests for your business logic
-
-- Writing acceptance tests
- - for each smoke test you need an acceptance test
-
-# Implement your business logic
-
-- Implement controllers and unit tests (Test your controller in isolation) - mocking or stubbing the return values
-  - Write a failing unit test for a controller
-  - Create the Controller for the unit tests with hard coded return values until the unit tests and related smoke tests pass
-  - (introduce spy/stubbing/mocking)
-- Implement hard coded repos and services
-  - Write a failing unit test for repos/services
-  - Create the repos/services for the unit tests with hard coded return values until the unit tests pass
-
-
-> Open up `test/acceptance/generated/searchable-resource.js` to see how the tests will be run.
-
-Let's take care of the first failing resource in our tests. Let's start by creating a Product controller:
-
-```js
-import {Service} from '@loopback/service';
-import {Repository} from '@loopback/repository';
-import {DATASOURCE_CONFIG} from './config';
-
-class ProductController {
-  constructor() { // DI Service and Repository and DataSource
-    this.productSearchService = new Service({
-      url: 'http://search.acme.com/search'
-    });
-    this.products = new Repository('products', new DataSource(DATASOURCE_CONFIG));
-  }
-  async search(query) {
-    const formattedQuery = formatQuery(query);
-    const results = await this.productSearchService.search(formattedQuery);
-    return results.map({
-      productId, price, category, available
-    } => {{
-      id: productId, price, category, available
-    }});
-  }
-  getDetails(slug) {
-    const product = this.products.findOne({where: {slug: slug}});
-    return {id: product.productId, ...product};
-  }
-}
-```
-
-## Introducing dependency injection
-
-Notice how our Controller knows how to build the product `Service` and `Repository`?
-This makes our Controller harder to test in isolation. Instead we can inject these dependencies.
-
-## Mocking Controller dependencies
-
-Before we wire up this Controller, let's test it in isolation via some unit testing. Let's start by testing the constructor:
-
-```js
-import expect from '@loopback/testing';
-import ProductController from '../../controllers/product';
-
-describe('ProductController', () => {
-  let ProductController;
-
-  describe('constructor', () => {
-    it('registers provided dependencies correctly', () => {
-      class Service {}
-      const mockService = new Service(); // mock service
-      class Repository {}
-      const mockRepo = new Repository(); // mock repo
-      ProductController = new ProductController(mockService, mockRepository);
-      expect(ProductController.services.length).to.equal(2);
-      expect(ProductController.services[0].name).to.equal(Service);
-      expect(ProductController.services[0].name).to.equal(Repository);
-    });
-  });
-
-  describe('search', () => {
-    before(createProducts);
-
-    it('returns the correct result for the given string', async () => {
-      const query = {where: {name: 'Air freshener'}};
-      const results = await productController.search(query);
-      expect(results.length).to.equal(4);
-    });
-
-    function createProducts() {
-      // use fake repo above and register some product instances
-    }
-  });
-
-  describe('getDetails', () => {
-    before(createProduct);
-
-    it('returns the correct product for the given slug', () => {
-      const slug = '/air-fresheners';
-      const results = productController.getDetails(slug);
-      expect(results.length).to.equal(1);
-    });
-
-    function createFakeProduct() {}
-  });
-});
-```
-
-## Mocking with dependency injection
- - now we need a mock app
- - providers for the dependencies above
 
 # TODO
- - scaffold your app and configure it
- - organize operations into controllers
- - write failing controller unit tests
- - make them pass by implementing controller methods
  - customize your sequence to add app wide functionality
-
-# Wire everything together to meet the acceptance criteria
-- Replace hardcoded return values using services / repos (integration test)
-    - Services (with connector) for third party
-    - Test Service in isolation via unit test
-    - Repositories (with DS and connectors)
-    - run smoke tests
 
 # Preparing your API for consumption
 - Documentation
