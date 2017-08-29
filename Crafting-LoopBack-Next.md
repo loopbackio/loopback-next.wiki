@@ -14,14 +14,14 @@ Behind the scene, LoopBack uses Express routing and middleware as the plumbing t
 
 Going through many years of development and multiple releases, LoopBack has grown significantly in features and users. Many good parts of LoopBack have been well received. As an indication, [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. We the core team have also learned a lot, not only from what we have done, but also great feedback from the community. 
 
-Like any other framework, we start to experience the growing pains, especially around the following:
+Like any other framework, we start to experience the growing pains, especially around the following observations:
 
-1. The code base becomes more complicated over time and the learning curve for new developers is getting deeper and deeper
-2. Technical debts are accumulating, such as inconsistency across different modules and feature flags for different behaviors
-3. It's not easy to add new features or fix bugs as we start to reach the limit of the current architecture  
-4. It's not easy to extend the framework without requesting core team to add more and more extension points.
+1. The code base becomes more complicated over time and the learning curve for new developers is getting deeper and deeper.
+2. Technical debts are accumulating, such as inconsistency across different modules and feature flags for different behaviors.
+3. It is becoming more difficult to add new features or fix bugs as some areas start to reach the limit of the current design.  
+4. It's not very easy to extend the framework without requesting the core team to change the code in LoopBack modules.
 
-Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework by triaging existing github issues, reaching out to community members, ... 
+Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework, such as triaging existing github issues, reaching out to community members and downstream products, and evaluating relevant frameworks and technologies. The team is trying to find answers to the following questions to decide what's next for LoopBack.  
 
 - What are the critical pain points? Can we address them incrementally without a bold move to rebuild a new foundation?
 - What are the most requested features? Is it possible to add such features with the current design?
@@ -35,7 +35,7 @@ As LoopBack has been adopted by more and more users, there are growing number of
 - More extensions such as connectors, api styles, and authentication schemes
 - More flexibility to use LoopBack as a platform
 
-The team have been brainstorming around how to advance LoopBack so that we can achieve the following goals:
+The consensus is to take a bold move and rebuild LoopBack with the following objectives:
 
 * Catch up with latest and greatest technology advances
   - ES2016/2017, TypeScript, OpenAPI Spec, Cloud Native, ...
