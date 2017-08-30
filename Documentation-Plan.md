@@ -58,11 +58,12 @@ The rest should be already covered by [[Thinking in LoopBack]]
 
 - [[Sequence#review-questions]]
 
-  _(bajtos) "How to create a basic Sequence" is already described in the code snippet above the questions - the code shows the default sequence which does exactly the steps described in the questions._
+_(bajtos) "How to create a basic Sequence" is already described in the code snippet above the questions - the code shows the default sequence which does exactly the steps described in the questions._
 
 - Missing a page for decorators(?): [[Documentation-outline-(old)#decorators]] or should this be covered in [[Writing Components]]?
 
-  _(bajtos) IMO we need to types of content for decorators: one targeting people using existing decorators to build their apps, another targeting people writing components. [[Writing components]] should be covering the second group, we need a new page to cover the first (and larger!) group. Story created: https://github.com/strongloop/loopback-next/issues/552_
+  _(bajtos) IMO we need to types of content for decorators: one targeting people using existing decorators to build their apps, another targeting people writing components. [[Writing components]] should cover the second group, we need a new page to cover the first (and larger!) group._ 
+Story created: https://github.com/strongloop/loopback-next/issues/552
 
 - [[Controllers#review-questions]]
 
@@ -95,9 +96,6 @@ The following are "stub pages" with little or no content and they are not in the
 - [[Model]]
 
   _(bajtos) See https://github.com/strongloop/loopback-next/issues/555_
-
-- [[Sketchpad]] 
-_(bajtos) This contains notes from our online discussions, most information is outdated by now. I think we should simply remove this page._
 
 Rand will fold this into other docs as appropriate:
 - [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
