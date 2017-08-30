@@ -41,17 +41,11 @@ For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
 ## Loose Ends
 
-- [[Persisting Data with Repositories]] - Can this be consolidated with [[Repositories]]?
-
-  _(bajtos): Yes please!_
+- [[Persisting Data with Repositories]] - Consolidate with [[Repositories]]
 
 ### Pages that need additional review
 
-These have some content/questions from the old [doc outline](Documentation-outline-(old)):
-
-- [[Testing-Your-Application#review-questions]]
-
-  _(bajtos) Uh oh, I need to review this page and update it to match the new content described in [[Thinking in LoopBack]]. Story created: https://github.com/strongloop/loopback-next/issues/553_
+- [[Testing-Your-Application#review-questions]] - Bajtos to review this page and update it to match the new content described in [[Thinking in LoopBack]]. Story in [#553](https://github.com/strongloop/loopback-next/issues/553).
 
 ### Missing content
 
