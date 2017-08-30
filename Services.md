@@ -1,1 +1,0 @@
-Operations implemented in an external system.
