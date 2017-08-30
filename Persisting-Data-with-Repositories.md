@@ -1,12 +1,27 @@
-# Example Application
+**Contents**  
+
+- [Example Application](#example-application)
+- [Installation](#installation)
+- [Configure datasources](#configure-datasources)
+- [Define models](#define-models)
+- [Define repositories](#define-repositories)
+  - [Controller Configuration](#controller-configuration)
+  - [Defining CRUD methods for your application](#defining-crud-methods-for-your-application)
+- [Persisting Data without Juggler [Using MySQL database]](#persisting-data-without-juggler-using-mysql-database)
+  - [Example Application](#example-application-1)
+  - [Steps to create your own concrete DataSource](#steps-to-create-your-own-concrete-datasource)
+  - [Controller configuration (wire up your new DataSource to your controller)](#controller-configuration-wire-up-your-new-datasource-to-your-controller)
+  - [Example custom connector CRUD methods](#example-custom-connector-crud-methods)
+
+## Example Application
 You can look at [the account application as an example.](https://github.com/strongloop/loopback-next-example/tree/master/services/account)
 
-# Installation
+## Installation
 Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` as a dependency in your application.
 
 You can then install your favourite connector by saving it as part of your application dependencies.
 
-# Configure datasources
+## Configure datasources
 
 You can define a DataSource using legacy Juggler in your LoopBack Next app as follows:
 
@@ -23,8 +38,7 @@ export const db = new DataSourceConstructor({
 });
 ```
 
-
-# Define models
+## Define models
 
 Models are defined as regular JavaScript classes. If you want your model to be persisted in a database, your model must have an `id` property and inherit from `Entity` base class.
 
@@ -64,7 +78,7 @@ export class Product extends Entity {
 }
 ```
 
-# Define repositories
+## Define repositories
 
 Use `DefaultCrudRepository` class to create a repository leveraging the legacy juggler bridge and binding your Entity-based class with a datasource you have configured earlier.
 
@@ -113,6 +127,7 @@ export class AccountController {
 ```
 
 ### Defining CRUD methods for your application
+
 When you want to define new CRUD methods for your application, you will need to modify the API Definitions and their corresponding methods in your controller. Here are examples of some basic CRUD methods:
 1. Create API Definition:
 ```javascript
