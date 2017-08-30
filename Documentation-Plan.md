@@ -47,12 +47,11 @@ For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
 ### Missing content
 
-The following are "stub pages" with little or no content and they are not in the navigation sidebar.  They should either be deleted, consolidated into other pages, or fleshed out & added to the sidebar:
+The following are "stub pages" that need more info:
 
 - [[Calling other APIs and Web Services]] - Services are out of scope of the initial beta release. There are two related GH issues/stories: 
   - [522](https://github.com/strongloop/loopback-next/issues/522)
   - [451](https://github.com/strongloop/loopback-next/issues/451)
-
 - [[Model]] - see [555](https://github.com/strongloop/loopback-next/issues/555)
 
 Rand will fold this into other docs as appropriate:
