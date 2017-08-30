@@ -17,7 +17,7 @@
 ### Guides
 - [[Using Components]]
 - [[Writing Components]]
-- [[Services]]
+- [[Calling other APIs and Web Services]]
 - [[Persisting Data with Repositories]]
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
