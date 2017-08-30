@@ -1,1 +1,0 @@
-An interface that abstracts underlying backend systems (ie. database, webservice, etc).
