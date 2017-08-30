@@ -49,4 +49,4 @@ Some of the examples use ES6 syntax. We encourage you to get familiar with ES6 c
 
 ### LoopBack 3 vs LoopBack 4
 
-See [[LoopBack-3-vs-LoopBack-4]].
+See [[Conceptual differences between LoopBack v3 and v4]].
