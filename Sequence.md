@@ -49,17 +49,6 @@ class DefaultSequence {
 }
 ```
 
-### Review questions
-
-> NOTE: Below is from [[Documentation-outline-(old)#sequences]]
-
-How to create a basic `Sequence`:
-- Find controller methods based on routes / API specs.
-- Parse and validate arguments from the request URL, headers, and body.
-- Invoke controller method.
-- Serialize the result (typically to JSON) and write HTTP response data.
-- Send errors as needed.
-
 ## Elements
 
 In the example above, `route`, `params`, and `result` are all Elements. When building sequences, you use LoopBack Elements to respond to a request:
