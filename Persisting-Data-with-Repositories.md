@@ -1,53 +1,114 @@
-## Persisting Data with Legacy Juggler
-
-### Example Application
+# Example Application
 You can look at [the account application as an example.](https://github.com/strongloop/loopback-next-example/tree/master/services/account)
 
-### Installation
-Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` as a dependency in your application, and import` juggler` from it:
-```javascript
-import {juggler, DataSourceConstructor} from '@loopback/repository/';
-```
-You can then install your favourite connector by saving it as part of your application dependencies. 
+# Installation
+Legacy juggler support has been enabled in `loopback-next` and can be imported from the `@loopback/repository` package. In order to do this, save `@loopback/repository` as a dependency in your application.
 
-### Datasource Configuration
+You can then install your favourite connector by saving it as part of your application dependencies.
+
+# Configure datasources
+
 You can define a DataSource using legacy Juggler in your LoopBack Next app as follows:
-1. Import `DataSourceConstructor` from `@loopback/repository` as shown above.
-2. Define a `model` property for your repository
-```javascript
-export class AccountRepository {
-  model;
+
+```js
+import {juggler, DataSourceConstructor} from '@loopback/repository';
+
+export const db = new DataSourceConstructor({
+  connector: 'mysql',
+  host: 'localhost',
+  port: 3306,
+  database: 'test',
+  password: 'pass',
+  user: 'root',
+});
+```
+
+
+# Define models
+
+Models are defined as regular JavaScript classes. If you want your model to be persisted in a database, your model must have an `id` property and inherit from `Entity` base class.
+
+TypeScript version:
+
+```ts
+import {Entity, model, property} from '@loopback/repository';
+
+@model()
+export class Product extends Entity {
+  @property({type: 'number', id: true})
+  id: number;
+
+  @property({type: 'string', required: true})
+  name: string;
 }
 ```
-3. Create a new instance of `DataSourceConstructor` with your configuration object:
-```javascript
-export class AccountRepository {
-  model;
 
-  constructor() {
-    const ds = new DataSourceConstructor({
-      connector: 'mysql',
-      host: 'localhost',
-      port: 3306,
-      database: 'test',
-      password: 'pass',
-      user: 'root',
-    });
+JavaScript version:
+
+```js
+import {
+  Entity,
+  model,
+  property,
+  ModelDefinition
+} from '@loopback/repository';
+
+export class Product extends Entity {
+  static definition = new ModelDefinition({
+    name: 'Product',
+    properties: {
+      id: {type: 'number', id: true},
+      name: {type: 'string', required: true},
+    }
+  });
+}
 ```
-4. Call `createModel` method on your `DataSourceConstructor` instance and assign it to your `model` property:
-```javascript
-this.model = ds.createModel('Account', modelDefinition.properties, {});
+
+# Define repositories
+
+Use `DefaultCrudRepository` class to create a repository leveraging the legacy juggler bridge and binding your Entity-based class with a datasource you have configured earlier.
+
+TypeScript version:
+
+```ts
+import {DefaultCrudRepository} from '@loopback/repository';
+import {Product} from '../models/product.model';
+import {db} from '../datasources/db.datasource';
+
+export class ProductRepository extends DefaultCrudRepository<
+  Product,
+  typeof Product.prototype.id
+> {
+  constructor() {
+    super(Product, db);
+  }
+}
+```
+
+JavaScript version:
+
+```ts
+import {DefaultCrudRepository} from '@loopback/repository';
+import {Product} from '../models/product.model';
+import {db} from '../datasources/db.datasource';
+
+export class ProductRepository extends DefaultCrudRepository {
+  constructor() {
+    super(Product, db);
+  }
+}
 ```
 
 ### Controller Configuration
-Once your DataSource is defined for your repository, all the CRUD methods you call in your repository will use Juggler and your connector's methods unless you overwrite them. In your controller, you will need to define a repository property and create a new instance of the repository you configured your DataSource for in the constructor of your controller class as follows:
-```javascript
-export class AccountController {
-  repository: AccountRepository;
 
-  constructor() {
-    this.repository = new AccountRepository();
-  }
+Once your DataSource is defined for your repository, all the CRUD methods you call in your repository will use Juggler and your connector's methods unless you overwrite them. In your controller, you will need to define a repository property and create a new instance of the repository you configured your DataSource for in the constructor of your controller class as follows:
+
+```js
+export class AccountController {
+  constructor(
+    @inject('repositories.Product')
+    public repository: ProductRepository
+  ) {}
 }
 ```
 

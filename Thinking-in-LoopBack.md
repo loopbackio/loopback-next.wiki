@@ -818,6 +818,8 @@ LoopBack is rather agnostic when it comes to accessing databases, you can choose
     }
     ```
 
+See [[Peristing Data with Repositories]] for more details on this topic.
+
 ## Update test helpers and the controller use real model and repository
 
 Rework `givenEmptyDatabase` and `givenProduct` as follows:
@@ -846,7 +848,7 @@ Notice that `givenProduct` is filling in required properties with sensible defau
 
 Now that our tests are setting up the test data correctly, it's time to rework `ProductController` to make the tests pass again.
 
-```
+```ts
 import {ProductRepository} from '../repositories/product.repository';
 import {Product} from '../models/product.model';
 
