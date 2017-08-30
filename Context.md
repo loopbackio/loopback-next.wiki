@@ -1,4 +1,13 @@
-What is Context?
+**Contents**  
+
+- [What is Context?](#what-is-context)
+- [Application-level context (global)](#application-level-context-global)
+- [Request-level context (request)](#request-level-context-request)
+- [Storing and retrieving items from a Context](#storing-and-retrieving-items-from-a-context)
+- [Dependency injection](#dependency-injection)
+- [Context metadata and sugar decorators](#context-metadata-and-sugar-decorators)
+
+## What is Context?
 
 - An abstraction of all state and dependencies in your application.
 - Context is what LB uses to "manage" everything.
@@ -13,7 +22,7 @@ Why is it important to you?
 
 LoopBack supports two types of context: Application-level and Request-level
 
-### Application level context (global)
+## Application-level context (global)
 
 - stores all the initial and modified app state throughout the entire life of the app (while the process is alive)
 - Generally configured when the application is created (though other things may modify things in the context while alive/running)
@@ -29,7 +38,7 @@ app.sequence(MySequence);
 
 In this case, you are using our sequence sugar/helper to register a new default sequence. The important point to note is `MySequence` is actually registered into the Application Context (`app` is a [[Context]]).
 
-### Request level context (request)
+## Request-level context (request)
 
 - dynamically created for each incoming server request
 - extends the application level context (to give you access to application level dependencies during the request/response lifecycle)
@@ -52,7 +61,7 @@ class MySequence extends DefaultSequence {
 
 ## Storing and retrieving items from a Context
 
-Items in the Context are indexed via a key and bound to a [[ContextValue]]. A [[ContextKey]] is simply a string value and is used to look up whatever you store along with the key. For example:
+Items in the Context are indexed via a key and bound to a `ContextValue`. A `ContextKey` is simply a string value and is used to look up whatever you store along with the key. For example:
 
 ```js
 // app level
@@ -65,7 +74,7 @@ In this case, we bind the 'world' string ContextValue to the 'hello' ContextKey.
 
 The process of registering a ContextValue into the Context is known as [[Binding]]. Sequence level bindings work the same way (shown 2 examples before).
 
-## Dependency Injection
+## Dependency injection
 
 - many configs are adding to the Context during app instantiation/boot time by you/developer
 - when things are registered, the Context provides a way to use your deps during runtime
@@ -113,24 +122,6 @@ class HelloController {
 
 These "sugar" decorators allow you to quickly build up your application without having to code up all the additional logic by simply giving LoopBack hints (in the form of metadata) to your intent.
 
-## From old article
-
-> This is from an old wiki article on Context. Anything worth keeping here?
-
-Organizing bindings:
-
-- Tagged bindings
-  - what are they
-  - fetching and retrieving via tags
-
-Finding:
-
-- Get
-- GetSync
-- Get Binding
-- Glob support
-- Finding by key (find)
-- Finding by tag
 ---
 
 [Prev](Controllers) | [Next](Dependency-Injection)
