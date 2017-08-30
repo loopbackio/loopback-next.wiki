@@ -41,8 +41,6 @@ For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
 ## Loose Ends
 
-- [[Persisting Data with Repositories]] - Consolidate with [[Repositories]]
-
 ### Pages that need additional review
 
 - [[Testing-Your-Application#review-questions]] - Bajtos to review this page and update it to match the new content described in [[Thinking in LoopBack]]. Story in [#553](https://github.com/strongloop/loopback-next/issues/553).
