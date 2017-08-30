@@ -1,0 +1,1 @@
+> This will describe how to use existing decorators to build apps per [#552](https://github.com/strongloop/loopback-next/issues/552)
