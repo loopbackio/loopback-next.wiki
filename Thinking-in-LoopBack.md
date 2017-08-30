@@ -818,7 +818,7 @@ LoopBack is rather agnostic when it comes to accessing databases, you can choose
     }
     ```
 
-See [[Peristing Data with Repositories]] for more details on this topic.
+See [[Persisting Data with Repositories]] for more details on this topic.
 
 ## Update test helpers and the controller use real model and repository
 
