@@ -53,17 +53,15 @@ These have some content/questions from the old [doc outline](Documentation-outli
 
   _(bajtos) Uh oh, I need to review this page and update it to match the new content described in [[Thinking in LoopBack]]. Story created: https://github.com/strongloop/loopback-next/issues/553_
 
-This content is missing altogether:
+### Missing content
 
 The following are "stub pages" with little or no content and they are not in the navigation sidebar.  They should either be deleted, consolidated into other pages, or fleshed out & added to the sidebar:
 
-- [[Calling other APIs and Web Services]]
+- [[Calling other APIs and Web Services]] - Services are out of scope of the initial beta release. There are two related GH issues/stories: 
+  - [522](https://github.com/strongloop/loopback-next/issues/522)
+  - [451](https://github.com/strongloop/loopback-next/issues/451)
 
-  _(bajtos) This is similar to "Services" page, I am not sure what are the differences and whether we should keep both pages around or merge them. Anyhow, services are out of scope of the initial beta release. There are two related GH issues/stories: https://github.com/strongloop/loopback-next/issues/522 and https://github.com/strongloop/loopback-next/issues/451_
-
-- [[Model]]
-
-  _(bajtos) See https://github.com/strongloop/loopback-next/issues/555_
+- [[Model]] - see [555](https://github.com/strongloop/loopback-next/issues/555)
 
 Rand will fold this into other docs as appropriate:
 - [[Introduction to LoopBack Next development]] (original draft of Tetsuo's blog)
