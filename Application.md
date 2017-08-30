@@ -1,1 +1,0 @@
-A container for Bindings, Controllers, Repositories, and Models.
