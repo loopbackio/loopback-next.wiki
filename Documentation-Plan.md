@@ -45,47 +45,15 @@ For beta release, we will publish API docs on http://apidocs.strongloop.com.
 
   _(bajtos): Yes please!_
 
-Pages that need some additional review.  These have some content/questions from the old [doc outline](Documentation-outline-(old)):
+### Pages that need additional review
 
-- [[Getting-started#outline]] - Do we want to follow any of this or can we just delete it?
-
-> (bajtos) I think the following items are not covered yet: 
-  - How to install the command line utility
-  - Using the utility to scaffold the skeleton app
-  - Running the app (node ., npm start)
-
-The rest should be already covered by [[Thinking in LoopBack]]
-
-- [[Sequence#review-questions]]
-
-_(bajtos) "How to create a basic Sequence" is already described in the code snippet above the questions - the code shows the default sequence which does exactly the steps described in the questions._
-
-- Missing a page for decorators(?): [[Documentation-outline-(old)#decorators]] or should this be covered in [[Writing Components]]?
-
-  _(bajtos) IMO we need to types of content for decorators: one targeting people using existing decorators to build their apps, another targeting people writing components. [[Writing components]] should cover the second group, we need a new page to cover the first (and larger!) group._ 
-Story created: https://github.com/strongloop/loopback-next/issues/552
-
-- [[Controllers#review-questions]]
-
-  _(bajtos) I believe our content is covering all items from the outline, with the exception of error handling. Created https://github.com/strongloop/loopback-next/issues/551_
-
-- [[Routes#review-questions]]
-
-  _(bajtos) "Define schemas/definitions (aka Models) via API Specification (@api) controller" may be mising, but I think this should be covered by Controllers and it should be ok leave it out for now._
+These have some content/questions from the old [doc outline](Documentation-outline-(old)):
 
 - [[Testing-Your-Application#review-questions]]
 
-  _(bajtos) Uh oh, I need to review this page and update it to match the new content described in Thinking in LoopBack. Story created: https://github.com/strongloop/loopback-next/issues/553_
+  _(bajtos) Uh oh, I need to review this page and update it to match the new content described in [[Thinking in LoopBack]]. Story created: https://github.com/strongloop/loopback-next/issues/553_
 
-This content is missing altogether.  Is it still relevant?
-
-- [[Documentation-outline-(old)#schemas]]
-
-  _(bajtos) created a task: https://github.com/strongloop/loopback-next/issues/554_
-
-- [[Documentation-outline-(old)#model]]
-
-  _(bajtos) I think this is partially covered by Repository page and the rest is P2 for the initial beta release, but I created a GH issue anyways: https://github.com/strongloop/loopback-next/issues/555_
+This content is missing altogether:
 
 The following are "stub pages" with little or no content and they are not in the navigation sidebar.  They should either be deleted, consolidated into other pages, or fleshed out & added to the sidebar:
 
