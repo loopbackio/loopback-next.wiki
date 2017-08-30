@@ -6,15 +6,13 @@ LoopBack is more than just a framework, it's an ecosystem that encourages develo
 - [Validate your API](#validate-your-api-specification)
 - [Smoke test your API input/output](#smoke-test-your-api-inputoutput)
 - [Define your testing strategy](#define-your-testing-strategy)
-
-In progress:
-
 - [Incrementally implement the features](#incrementally-implement-the-features)
 
 To be done:
 
-- [Preparing your API for consumption](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#preparing-your-api-for-consumption)
-- [Closing thoughts](https://github.com/strongloop/loopback-next/wiki/Thinking-in-LoopBack#closing-thoughts)
+- [Custom Sequence](#custom-sequence)
+- [Preparing your API for consumption](#preparing-your-api-for-consumption)
+- [Closing thoughts](#closing-thoughts)
 
 # Define your API
 
@@ -775,29 +773,17 @@ LoopBack is rather agnostic when it comes to accessing databases, you can choose
       })
       id: number;
 
-      @property({type: 'string'})
+      @property({type: 'string', required: true})
       name: string;
 
-      @property({type: 'string'})
+      @property({type: 'string', required: true})
       slug: string;
 
-      @property({type: 'boolean'})
-      available: boolean;
-
-      @property({type: 'string'})
-      category: string;
-
-      @property({type: 'string'})
-      description: string;
-
-      @property({type: 'string'})
-      label: string;
-
-      @property({type: 'number'})
+      @property({type: 'number', required: true})
       price: number;
 
-      @property({type: 'date'})
-      endDate: Date;
+      // Add the remaining properties yourself:
+      // description, available, category, label, endData
     }
     ```
 
@@ -842,11 +828,23 @@ async function givenEmptyDatabase() {
 }
 
 async function givenProduct(data: Partial<Product>) {
-  return await new ProductRepository().create(data);
+  return await new ProductRepository().create(Object.assign({
+    name: 'a-product-name',
+    slug: 'a-product-slug',
+    price: 1,
+    description: 'a-product-description',
+    available: true,
+  }, data));
 }
 ```
 
-Rework `ProductController` as follows:
+Notice that `givenProduct` is filling in required properties with sensible defaults. This is allow tests to provide only a small subset of properties that are strictly required by the tested scenario. This is important for multiple reasons:
+
+ 1. It makes tests easier to understand, because it's immediately clear what model properties are relevant to the test. If the test was setting all required properties, it would be difficult to tell whether some of those properties may be actually relevant to the tested scenario.
+
+ 2. It makes tests easier to maintain. As our data model evolves, we will eventually need to add more required properties. If the tests were building product instances manually, we would have to fix all tests to set the new required property. With a shared helper, there is only a single place where to add a value for the new required property.
+
+Now that our tests are setting up the test data correctly, it's time to rework `ProductController` to make the tests pass again.
 
 ```
 import {ProductRepository} from '../repositories/product.repository';
@@ -868,9 +866,13 @@ Run the tests again and observe few facts that may surprise you.
  1. The acceptance test is failing: the response contains some expected properties (slug, name),
    but is missing most of other properties.
 
- 2. The unit test is passing, despite the fact that it's not setting up any data at all!
+ 2. The API smoke test is failing with a cryptic error.
+
+ 3. The unit test is passing, despite the fact that it's not setting up any data at all!
 
 Let's take a look at the acceptance test first. A quick review of the source code should tell us what's the problem - the test is relying on `givenEmptyDatabase` and `givenProduct` helpers, but these helpers are not fully implemented yet. Let's fix that reusing the helpers from our integration test - move the helpers to `test/helpers/database.helpers.ts` and update both the acceptance and the integration tests to import the helpers from there.
+
+To find out why the API smoke test is failing, you can start the application via `node .` and request the tested endpoint for example using `curl`. You will see that the server responds with 200 OK and an empty response body. This is because our `getDetails` implementation returns `undefined` when no product matching the slug was found. This can be fixed by adding a `before` hook to the smoke test. The hook should populate the database with the test data assumed by the examples in the Swagger specification by leveraging existing helpers `givenEmptyDatabase` and `givenProduct`.
 
 Now back to our first unit test. It may be a puzzle to figure out why the test is passing, although the answer is simple: our integration and acceptance tests are setting up data in the database, the unit test does not clear the database (because it should not use it at all!) and accidentally happen
 to expect the same data as one of the other tests.
@@ -936,6 +938,46 @@ The new unit test is passing now, but our integration and acceptance tests are b
  2. Fix the acceptance test by annotating `ProductController`'s `repository` argument with `@inject('repositories.Product')`
     and binding the `ProductRepository` in the main application file where we are also binding controllers.
 
+## Handle product not found
+
+When we wrote the first implementation of `getDetails`, we assumed the slug always refer to an existing product, which obviously is not always true. Let's fix our controller to correctly handle this error situation.
+
+Start with a failing unit test:
+
+```ts
+it('returns 404 Not Found for unknown slug', async () => {
+  const controller = new ProductController(repository);
+  const findStub = repository.find as sinon.SinonStub;
+  findStub.resolves([]);
+
+  try {
+    await controller.getDetails('unknown-slug');
+    throw new Error('getDetails should have thrown and error');
+  } catch (err) {
+    expect(err).to.have.property('statusCode', 404);
+    expect(err.message).to.match(/not found/i);
+  }
+});
+```
+
+Then fix `getDetails` implementation:
+
+```ts
+// ...
+import {HttpErrors} from '@loopback/core';
+
+export class ProductController {
+  // ...
+
+  async getDetails(slug: string): Promise<Product> {
+    const found = await this.repository.find({where: {slug}});
+    if (!found.length) {
+      throw new HttpErrors.NotFound(`Slug not found: ${slug}`);
+    }
+    return found[0];
+  }
+}
+```
 
 ---
 
@@ -943,12 +985,8 @@ The new unit test is passing now, but our integration and acceptance tests are b
 
 ---
 
-what's next:
- - find out why is the Dredd test failing now
- - beef up: another unit-test to verify that when two products exist, we return the correct one
+# Custom sequence
 
-
-# TODO
  - customize your sequence to add app wide functionality
 
 # Preparing your API for consumption
