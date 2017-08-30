@@ -22,7 +22,23 @@ Like any other framework, we start to experience the growing pains too, especial
 
 3. It is becoming more difficult to add new features or fix bugs as some areas start to reach the limit of the current design.  
 
-4. It's not very easy to extend the framework without requesting the core team to change the code in LoopBack modules. The current version of LoopBack has ad-hoc extensibility at various layers of the end-to-end flow. For example, you can add Express middleware, remote hooks, CRUD operation hooks, and connector hooks. 
+4. It's not very easy to extend the framework without requesting the core team to change the code in LoopBack modules. The current version of LoopBack has ad-hoc extensibility at various layers of the end-to-end flow. 
+
+Some examples of extension points:
+
+- Hooks/inteceptors
+  - Express middleware
+  - remote hooks
+  - CRUD operation hooks
+  - connector hooks
+
+- Identity and token management
+
+- Authorization (ACL)
+
+- Storage component for various local/cloud object storage systems
+- Push component for IOS and Android push notifications
+- Passport component for various authentication strtegies
 
 5. More projects start to use LoopBack as the underlying platform. Such use cases require more knowledge of LoopBack internals and more flexibility and dynamicity to leverage LoopBack to manage and compose artifacts using a metadata driven approach. Some good examples are:
 
