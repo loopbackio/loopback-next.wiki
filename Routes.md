@@ -1,3 +1,12 @@
+**Contents**  
+
+- [Overview](#overview)
+- [Operations](#operations)
+- [Parameters](#parameters)
+- [Creating Routes](#creating-routes)
+- [Declaring Routes with API Specifications](#declaring-routes-with-api-specifications)
+- [Invoking Operations using Routes](#invoking-operations-using-routes)
+
 ## Overview
 
 A `Route` is the mapping between your API specification and an Operation (JavaScript implementation). It tells LoopBack which function to `invoke()` given an HTTP request.
