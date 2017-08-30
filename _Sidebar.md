@@ -18,7 +18,6 @@
 - [[Using Components]]
 - [[Writing Components]]
 - [[Calling other APIs and Web Services]]
-- [[Persisting Data with Repositories]]
 - [[Calling other APIs and Web Services]]
 - [[Testing Your Application]]
 - [[Sequence (Advanced)]]
