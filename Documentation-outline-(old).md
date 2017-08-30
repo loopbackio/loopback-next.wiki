@@ -56,16 +56,6 @@
   - Serialize the result (typically to JSON) and write HTTP response data
   - Sending errors
 
-### Decorators
-- What is a decorator
-  - A decorator allows you annonate your classes with metadata.
-  - simple example `@authenticate`
-- How to use decorators (what are the features)
-  - Define routes (@api)
-  - Define access controls
-  - Compose and customize decorators
-- Note: you have to use babel or typescript for decorator support
-
 ### Using Components
 - What is a component?
   - Its a library of LoopBack classes, functions, and decorators
