@@ -14,12 +14,24 @@ Behind the scene, LoopBack uses Express routing and middleware as the plumbing t
 
 Going through many years of development and multiple releases, LoopBack has grown significantly in features and users. Many good parts of LoopBack have been well received. As an indication, [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. We the core team have also learned a lot, not only from what we have done, but also great feedback from the community. 
 
-Like any other framework, we start to experience the growing pains, especially around the following observations:
+Like any other framework, we start to experience the growing pains too, especially around the following observations:
 
-1. The code base becomes more complicated over time and the learning curve for new developers is getting deeper and deeper.
-2. Technical debts are accumulating, such as inconsistency across different modules and feature flags for different behaviors.
+1. The code base becomes more complicated over time with more modules and more functionality. The learning curve for contributors is getting steep. One of the things to blame is JavaScript itself, which is weakly-typed and lack of constructs such as interfaces to explicitly define contracts between code.
+
+2. Technical debts are accumulating, such as inconsistency across modules and feature flags for different behaviors. For example, we use different registries for different types of artifacts, such as remoting metadata, models, datasources. To allow custom logic to intercept requests/responses at various layers, we also introduced different ways, such as middleware, remote hooks, CRUD operation hooks, and connector hooks. The number of feature flags is increasing to denote different behaviors.
+
 3. It is becoming more difficult to add new features or fix bugs as some areas start to reach the limit of the current design.  
-4. It's not very easy to extend the framework without requesting the core team to change the code in LoopBack modules.
+
+4. It's not very easy to extend the framework without requesting the core team to change the code in LoopBack modules. The current version of LoopBack has ad-hoc extensibility at various layers of the end-to-end flow. For example, you can add Express middleware, remote hooks, CRUD operation hooks, and connector hooks. 
+
+5. More projects start to use LoopBack as the underlying platform. Such use cases require more knowledge of LoopBack internals and more flexibility and dynamicity to leverage LoopBack to manage and compose artifacts using a metadata driven approach. Some good examples are:
+
+  - Multi-tenancy
+  - Metadata APIs to manage/activate model definitions and datasources
+  - New interaction patterns for connectors, such as event stream or real time messaging based
+  - Extensions for model definitions
+
+- Different api styles
 
 Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework, such as triaging existing github issues, reaching out to community members and downstream products, and evaluating relevant frameworks and technologies. The team is trying to find answers to the following questions to decide what's next for LoopBack.  
 
@@ -28,12 +40,6 @@ Since the release of 3.x, the team have been brainstorming around how to sustain
 - What are latest and greatest development in our space? What value will they bring in if we start to adopt them for LoopBack?
 - How to scale the development and maintenance of LoopBack?
 - How to further grow the community and enrich its ecosystem?
-
-As LoopBack has been adopted by more and more users, there are growing number of requests for:
-
-- More features and tooling 
-- More extensions such as connectors, api styles, and authentication schemes
-- More flexibility to use LoopBack as a platform
 
 The consensus is to take a bold move and rebuild LoopBack with the following objectives:
 
@@ -256,3 +262,6 @@ LoopBack next
 - https://strongloop.com/strongblog/announcing-loopback-next/
 - https://github.com/strongloop/loopback-next-hello-world
 - https://www.infoq.com/articles/driving-architectural-simplicity
+- https://strongloop.com/strongblog/creating-a-multi-tenant-connector-microservice-using-loopback/
+- https://strongloop.com/strongblog/loopback-as-an-event-publisher/
+- https://strongloop.com/strongblog/loopback-as-a-service-using-openwhisk/
