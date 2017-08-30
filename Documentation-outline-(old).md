@@ -92,22 +92,6 @@
     - Errors
     - Using `async` / `await` and `Promise`s
 
-### Routes
-- What is an API Specification?
-  - Defines the routes your application can handle
-  - How to:
-    - Defining routes via API Specification (@api)
-    - Defining arguments via API Specification (@api)
-    - Defining responses via API Specification (@api)
-    - Defining schemas/definitions (aka Models) via API Specification (@api)
-controller
-
-### Schemas
-- What is a Schema?
-- How to:
-  - Define a schema for a route response
-  - Define a model with a schema
-
 ### Model
 - What is a model?
   - Simple example of a model
