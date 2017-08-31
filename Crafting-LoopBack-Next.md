@@ -2,43 +2,52 @@
 
 [LoopBack](http://loopback.io) is an open source [Node.js](https://nodejs.org) framework built for API developers. Its primary goal is to help create APIs as microservices from existing services/databases and expose them as endpoints for client applications, such as Web, Mobile, and IoT. LoopBack connects the dots between accepting API requests and interacting with backend resources. By facilitating developers to implement API logic with out of box integration capabilities, LoopBack establishes itself as the API composition layer to differentiate from other frameworks, such as [Express](https://expressjs.com), [Hapi](https://hapijs.com), and [Sails](http://sailsjs.com). 
 
-Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made three and half years ago when LookBack was born. Standing on the shoulders of Express, LoopBack can focus on adding values for better API creation experience without reinventing the wheel. It also has been benefiting from the Express ecosystem, especially around ready-to-use middleware modules from NPM as well as valuable knowledge and support by the community. 
+Up to version 3.x, LoopBack is built on top of the popular [Express framework](https://expressjs.com). In retrospect, that was the right and wise decision we made four years ago when LookBack was born. Standing on the shoulders of Express, LoopBack can focus on adding values for better API creation experience without reinventing the wheel. It also has been benefiting from the Express ecosystem, especially around ready-to-use middleware modules from NPM as well as valuable knowledge and support by the community. 
 
 With LoopBack, developers can create and expose APIs just like cooking your own dishes by following recipes and adding ingredients. LoopBack introduces a set of core concepts to represent the key aspects of API implementation. Descriptions for such building blocks can be found at http://loopback.io/doc/en/lb3/LoopBack-core-concepts.html. To create APIs out of existing databases or services, developers can simply scaffold a LoopBack application, then add necessary JSON declarations and Node.js code to get your APIs up and running in a few minutes. 
 
+Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC microservices. The ability to glue inbound communication and outbound integration makes LoopBack a very powerful framework for API developers. The diagram below illustrates how LoopBack fits into a typical end-to-end API processing flow.
+
 ![loopback-overview](img/loopback-overview.png)
 
-Behind the scene, LoopBack uses Express routing and middleware as the plumbing to build its flavor of request/response pipeline for API use cases, such as authentication, authorization, and routing. Beyond the inbound HTTP processing, LoopBack provides integration facilities such as models, datasources and connectors to allow API logic to interact with various backend systems, including but not limited to, databases, REST APIs, SOAP Web Services and gRPC microservices. The ability to glue inbound communication and outbound integration makes LoopBack a very powerful framework for API developers. 
+With many years of development and multiple releases, LoopBack has grown significantly in features and users. Many good parts of LoopBack are well received. As an indication, [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. We the core team have also learned a lot from what we have done as well as great feedback from the community. 
 
 # Why LoopBack Next?
 
-Going through many years of development and multiple releases, LoopBack has grown significantly in features and users. Many good parts of LoopBack have been well received. As an indication, [many extensions](https://github.com/pasindud/awesome-loopback) have been developed by our community members. We the core team have also learned a lot, not only from what we have done, but also great feedback from the community. 
+Like any other framework, we start to experience the growing pains with LoopBack too, especially around the following observations:
 
-Like any other framework, we start to experience the growing pains too, especially around the following observations:
+1. The code base becomes more complicated over time with more modules and more functionality. We would like to have more maintainers and contributors to help out. But the learning curve is getting steep. One of the things to blame is JavaScript itself, which is weakly-typed and lack of constructs such as interfaces to explicitly define contracts between code. There is quite a bit hidden knowledge that is not explicit or obvious for new comers.
 
-1. The code base becomes more complicated over time with more modules and more functionality. The learning curve for contributors is getting steep. One of the things to blame is JavaScript itself, which is weakly-typed and lack of constructs such as interfaces to explicitly define contracts between code.
+2. Technical debts are accumulating, such as inconsistent designs across modules and feature flags for different behaviors. Here are a few examples:
+  - Multiple registries are introduced by various modules to manage different types of artifacts, such as remoting metadata, models, datasources, and middleware. 
+  - Different flavors are used to allow custom logic to intercept requests/responses at various layers, such as middleware, remote hooks, CRUD operation hooks, and connector hooks.
+  - More and more feature flags are added over time to keep backward compatibility while allowing users to opt in new behaviors.
 
-2. Technical debts are accumulating, such as inconsistency across modules and feature flags for different behaviors. For example, we use different registries for different types of artifacts, such as remoting metadata, models, datasources. To allow custom logic to intercept requests/responses at various layers, we also introduced different ways, such as middleware, remote hooks, CRUD operation hooks, and connector hooks. The number of feature flags is increasing to denote different behaviors.
+3. It is becoming more difficult to add new features or fix bugs as some areas start to reach the limit of the current design. 
+  - The loopback-datasource-juggler module is a kitchen sink for many things, including data modeling, validation, persistence, service integration, ORM.
+  - Models are overloaded with multiple responsibilities, including data representation, persistence, and mapping to REST. Models are tied to datasources and it's not easy to reuse the same model definition against different datasources.
 
-3. It is becoming more difficult to add new features or fix bugs as some areas start to reach the limit of the current design.  
+4. It's not very easy to extend the framework without requesting the core team to make code changes in LoopBack modules. The current version of LoopBack has ad-hoc extensibility at various layers. Here are some examples of extension points:
 
-4. It's not very easy to extend the framework without requesting the core team to change the code in LoopBack modules. The current version of LoopBack has ad-hoc extensibility at various layers of the end-to-end flow. 
-
-Some examples of extension points:
-
-- Hooks/inteceptors
+- Hooks/interceptors
   - Express middleware
   - remote hooks
   - CRUD operation hooks
   - connector hooks
 
-- Identity and token management
-
-- Authorization (ACL)
+- Security integration
+  - Identity and token management
+  - Authentication schemes 
+    - Passport component for various authentication strategies
+  - Authorization (ACL)
 
 - Storage component for various local/cloud object storage systems
 - Push component for IOS and Android push notifications
-- Passport component for various authentication strtegies
+
+- Different api styles
+  - jsonapi.org
+  - gRPC
+  - GraphQL
 
 5. More projects start to use LoopBack as the underlying platform. Such use cases require more knowledge of LoopBack internals and more flexibility and dynamicity to leverage LoopBack to manage and compose artifacts using a metadata driven approach. Some good examples are:
 
@@ -46,8 +55,6 @@ Some examples of extension points:
   - Metadata APIs to manage/activate model definitions and datasources
   - New interaction patterns for connectors, such as event stream or real time messaging based
   - Extensions for model definitions
-
-- Different api styles
 
 Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework, such as triaging existing github issues, reaching out to community members and downstream products, and evaluating relevant frameworks and technologies. The team is trying to find answers to the following questions to decide what's next for LoopBack.  
 
