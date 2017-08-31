@@ -46,7 +46,7 @@ This is where we choose how fine or coarse grain our API will be. We have to dec
  - `/product/{slug}` - Get the details for a particular product
  - `/deals?{query}` - Search for deals
  - `/deal/{slug}` - Get the details for a particular deal
- - `/categories` - List all categories
+ - `/categories?{query}` - Search for categories
  - `/category/{slug}` - Get the details for a particular category
  - `/category/{slug}/products?{query}` - Search for products in a particular category
 
@@ -57,7 +57,7 @@ With the URLs, defined, its easy to determine which resources we'll need.
  - `DealResource`
  - `CategoryResource`
 
-This is where it's useful to determine similarities between our Resources (eg. the `ProductResource` and `DealResource` both have the same URL structure):
+This is where it's useful to determine similarities between our Resources (eg. the `ProductResource`, `DealResource`, and `CategoryResource` all have the same URL structure, with the exception of `/category/{slug}/products?{query}` path on `CategoryResource`):
 
  - `/{pluralName}?{query}` - search with a query and the resource plural name
  - `/{name}/{slug}` - get details about the resource
@@ -106,28 +106,25 @@ const SearchableResource = (resource) => ({
 Given the pattern function above we only need to define what is unique to each resources in the API. In our case, this is the unique `Schemas` for each resource.
 
 ```shell
-npm install --save deep-assign
+npm install --save lodash
 ```
 
 ```js
-import deepAssign = require('deep-assign');
+const _ = require('lodash');
 const BaseSchema = {
   type: "object",
   "properties": {
     "id": {
-      "description": "The unique identifier for a product",
+      "description": "The unique identifier.",
       "type": "integer"
     },
     "name": {
-      "type": "string"
-    },
-    "slug": {
       "type": "string"
     }
   }
 };
 
-const ProductBaseSchema = deepAssign({}, BaseSchema, {
+const ProductBaseSchema = _.merge({}, BaseSchema, {
   "properties": {
     "price": {
       "type": "number",
@@ -137,7 +134,7 @@ const ProductBaseSchema = deepAssign({}, BaseSchema, {
   }
 });
 
-const ProductSearchItemSchema = deepAssign({}, ProductBaseSchema, {
+const ProductSearchItemSchema = _.merge({}, ProductBaseSchema, {
   "properties": {
     "category": {
       "description": "the category",
@@ -149,7 +146,7 @@ const ProductSearchItemSchema = deepAssign({}, ProductBaseSchema, {
   }
 });
 
-const ProductDetailSchema = deepAssign({}, ProductBaseSchema, {
+const ProductDetailSchema = _.merge({}, ProductBaseSchema, {
   "properties": {
     "description": {
       "description": "the product description",
@@ -158,7 +155,7 @@ const ProductDetailSchema = deepAssign({}, ProductBaseSchema, {
   }
 });
 
-const DealSearchItemSchema = deepAssign({}, BaseSchema, {
+const DealSearchItemSchema = _.merge({}, BaseSchema, {
   "properties": {
     "label": {
       "type": "string",
@@ -169,7 +166,7 @@ const DealSearchItemSchema = deepAssign({}, BaseSchema, {
   }
 });
 
-const DealDetailSchema = deepAssign({}, BaseSchema, {
+const DealDetailSchema = _.merge({}, BaseSchema, {
   "properties": {
     "label": {
       "type": "string",
@@ -180,7 +177,7 @@ const DealDetailSchema = deepAssign({}, BaseSchema, {
   }
 });
 
-const CategoryListItemSchema = deepAssign({}, BaseSchema, {
+const CategorySearchItemSchema = _.merge({}, BaseSchema, {
   "properties": {
     "shortDescription": {
       "type": "string"
@@ -188,7 +185,7 @@ const CategoryListItemSchema = deepAssign({}, BaseSchema, {
   }
 });
 
-const CategoryDetailSchema = deepAssign({}, BaseSchema, {
+const CategoryDetailSchema = _.merge({}, BaseSchema, {
   "properties": {
     "featuredProducts": {
       "type": "array",
@@ -219,31 +216,79 @@ const ProductResource = SearchableResource({
 const DealResource = SearchableResource({
   controller: 'DealController',
   searchItemSchema: DealSearchItemSchema,
-  detailSchema: DetailDescriptionSchema,
+  detailSchema: DealDetailSchema,
   searchPath: '/deals',
   path: '/deal'
 });
 
-const CategoryResource = SearchableResource({
+let CategoryResource = SearchableResource({
   controller: 'CategoryController',
   searchItemSchema: CategorySearchItemSchema,
-  detailSchema: {},
-  searchPath: '/category/{slug}/products',
+  detailSchema: CategoryDetailSchema,
+  searchPath: '/categories',
   path: '/category'
 });
 
-// Since the `searchPath` for CategoryResource contains {slug} placeholder,
-// and is not accounted for by our pattern as the other two resources,
-// let's add the {slug} parameter to its get operation object.
+// let's define the `/category/{slug}/products?{query}` path manually
+const getProductsInCategory = {
+  paths: {
+    "/category/{categorySlug}/products?{productQuery}": {
+      get: {
+        "x-operation-name": "getDetails",
+        "x-controller-name": "CategoryController",
+        parameters: [
+          { name: "categorySlug", type: "string", in: "path", required: true },
+          {
+            name: "productQuery",
+            type: "string",
+            in: "path",
+            required: true
+          }
+        ],
+        responses: {
+          "200": {
+            description: "successful response",
+            schema: {
+              type: "array",
+              items: {
+                type: "object",
+                properties: {
+                  id: {
+                    description: "The unique identifier for a product",
+                    type: "integer"
+                  },
+                  name: { type: "string" },
+                  price: {
+                    type: "number",
+                    minimum: 0,
+                    exclusiveMinimum: true
+                  },
+                  category: {
+                    description: "the category",
+                    type: "string"
+                  },
+                  available: { type: "boolean" },
+                  description: {
+                    description: "the product description",
+                    type: "string"
+                  },
+                  label: { type: "string" },
+                  endDate: { type: "string", format: "date" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+};
 
-const slugParam = [
-  { name: "slug", type: "string", in: "path", required: true }
-];
-CategoryResource.paths['/category/{slug}/products'].get.parameters = slugParam;
+CategoryResource = _.merge({}, getProductsInCategory, CategoryResource);
 
-spec = deepAssign({}, spec, DealResource);
-spec = deepAssign({}, spec, CategoryResource);
-spec = deepAssign({}, spec, ProductResource);
+spec = _.merge({}, spec, DealResource);
+spec = _.merge({}, spec, CategoryResource);
+spec = _.merge({}, spec, ProductResource);
 ```
 
 The `spec` object above is a fully defined OpenAPI specification that LoopBack
