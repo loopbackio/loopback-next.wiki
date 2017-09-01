@@ -81,18 +81,19 @@ Pursuing architectural simplicity and extensibility is the main
 
 Key principles:
 
-- Imperative first, declarative later
+1. Imperative first, declarative later
 
-Everything can be done by code via `APIs`. This way, the LoopBack team or community contributors can create user experiences. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
+> Everything can be done by code via `APIs`. This way, the LoopBack team or community contributors can create user experiences. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
 
-Code + Decorators + JSON/YAML (or other forms)
+> Code + Decorators + JSON/YAML (or other forms)
 
-- Build minimum features and add more later if necessary
-Apply YAGNI – You Aint’t Gonna Need It is an often-contentious topic that argues for designing and building for what is needed now, not for what you think you may need in the future. 
+2. Build minimum features and add more later if necessary
 
-- Developer experience first
+> Apply YAGNI – You Aint’t Gonna Need It is an often-contentious topic that argues for designing and building for what is needed now, not for what you think you may need in the future. 
 
-Always keep in mind that LoopBack are built for developers by developers. Our first priority is to make API developers' life easier. When we design APIs and user interfaces such as CLI or UI, we want to make sure they are intuitive to our users and natural to their thought process.  
+3. Developer experience first
+
+> Always keep in mind that LoopBack are built for developers by developers. Our first priority is to make API developers' life easier. When we design APIs and user interfaces such as CLI or UI, we want to make sure they are intuitive to our users and natural to their thought process.  
 
 Here are the stages we are marching through toward the final version of LoopBack Next.
 
