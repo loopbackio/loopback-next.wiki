@@ -19,25 +19,24 @@ Like any other framework, we start to experience the growing pains with LoopBack
 1. The code base becomes more complicated over time with more modules and more functionality. We would like to have more maintainers and contributors to help out. But the learning curve is getting steep. One of the things to blame is JavaScript itself, which is weakly-typed and lack of constructs such as interfaces to explicitly define contracts between code. There is quite a bit hidden knowledge that is not explicit or obvious for new comers.
 
 2. Technical debts are accumulating, such as inconsistent designs across modules and feature flags for different behaviors. Here are a few examples:
-  - Multiple registries are introduced by various modules to manage different types of artifacts, such as remoting metadata, models, datasources, and middleware. 
-  - Different flavors are used to allow custom logic to intercept requests/responses at various layers, such as middleware, remote hooks, CRUD operation hooks, and connector hooks.
-  - More and more feature flags are added over time to keep backward compatibility while allowing users to opt in new behaviors.
+    - Multiple registries are introduced by various modules to manage different types of artifacts, such as remoting metadata, models, datasources, and middleware. 
+    - Different flavors are used to allow custom logic to intercept requests/responses at various layers, such as middleware, remote hooks, CRUD operation hooks, and connector hooks.
+    - More and more feature flags are added over time to keep backward compatibility while allowing users to opt in new behaviors.
 
 3. It is becoming more difficult to add new features or fix bugs as some areas start to reach the limit of the current design. 
-  - The loopback-datasource-juggler module is a kitchen sink for many things, such as typing, data modeling, validation, aggregation, persistence, and service integration.
-  - Models are overloaded with multiple responsibilities, such as data representation, persistence, and mapping to REST. Models are tied to datasources and it's not easy to reuse the same model definition against different datasources.
+    - The loopback-datasource-juggler module is a kitchen sink for many things, such as typing, data modeling, validation, aggregation, persistence, and service integration.
+    - Models are overloaded with multiple responsibilities, such as data representation, persistence, and mapping to REST. Models are tied to datasources and it's not easy to reuse the same model definition against different datasources.
 
 4. It's not very easy to extend the framework without requesting the core team to make code changes in LoopBack modules. The current version of LoopBack has ad-hoc extensibility at various layers. Extension points are not consistently defined. For example,
-  - Use Express to register middleware
-  - Use remoting hooks to intercept remote method invocations
-  - Use CRUD hooks to add logic around CRUD operations
+    - Use Express to register middleware
+    - Use remoting hooks to intercept remote method invocations
+    - Use CRUD hooks to add logic around CRUD operations
 
 5. More projects start to use LoopBack as the underlying platform. Such use cases require more knowledge of LoopBack internals and more flexibility and dynamicity to leverage LoopBack to manage and compose artifacts using a metadata driven approach. Some good examples are:
-
-  - Multi-tenancy
-  - Metadata APIs to manage/activate model definitions and datasources
-  - New interaction patterns for connectors, such as event stream or real time messaging based
-  - Extensions for model definitions
+    - Multi-tenancy
+    - Metadata APIs to manage/activate model definitions and datasources
+    - New interaction patterns for connectors, such as event stream or real time messaging based
+    - Extensions for model definitions
 
 Since the release of 3.x, the team have been brainstorming around how to sustain and advance LoopBack. We have done a lot of homework, such as triaging existing github issues, reaching out to community members and downstream products, and evaluating relevant frameworks and technologies. The team is trying to find answers to the following questions to decide what's next for LoopBack.  
 
@@ -98,51 +97,50 @@ Always keep in mind that LoopBack are built for developers by developers. Our fi
 Here are the stages we are marching through toward the final version of LoopBack Next.
 
 1. Rebase and rewrite the core
+    - TypeScript - Language advantages
+      * Provide optional type system for JavaScript.
+      * Provide planned features from future JavaScript editions to current JavaScript engines
 
-  - TypeScript - Language advantages
-    * Provide optional type system for JavaScript.
-    * Provide planned features from future JavaScript editions to current JavaScript engines
+    - Promise & Async/Await - Async programming model
+      * 100% promise-based APIs and async/await as first-class async programming style.
 
-  - Promise & Async/Await - Async programming model
-    * 100% promise-based APIs and async/await as first-class async programming style.
+    - IoC Container - Key enabler for the framework for better visibility and extensibility
+      * Universal registry
+      * Dependency injection
 
-  - IoC Container - Key enabler for the framework for better visibility and extensibility
-    * Universal registry
-    * Dependency injection
-
-  - Component - packaging model for extensions  
+    - Component - packaging model for extensions  
 
 2. Validate the core design by implementing an HTTP invocation chain
 
-  - Add top-down REST API creation with OpenAPI spec
+    - Add top-down REST API creation with OpenAPI spec
 
-  - Build sequence of actions for inbound http processing
+    - Build sequence of actions for inbound http processing
 
-    - Introduce sequence as the composition of actions
-    - Typical actions
+      - Introduce sequence as the composition of actions
+      - Typical actions
 
-  - Introduce controllers as entry points for API related business logic
+    - Introduce controllers as entry points for API related business logic
 
     In current versions of LoopBack, models are the center pieces of the whole application. They take multiple responsibilities:
 
-    - Data modeling
-    - Anchor for API related business logic
-    - Persistence or service invocation
-    - Mapping to REST HTTP/JSON endpoints
+        - Data modeling
+        - Anchor for API related business logic
+        - Persistence or service invocation
+        - Mapping to REST HTTP/JSON endpoints
 
-  - Authentication as a component
+    - Authentication as a component
 
 3. Rebuild our integration and composition capabilities 
 
-  - Introduce repositories
+    - Introduce repositories
 
-  - Provide a reference implementation of CRUD and KV flavors of repository interfaces using the legacy juggler and connectors
+    - Provide a reference implementation of CRUD and KV flavors of repository interfaces using the legacy juggler and connectors
 
-  - Refactor/rewrite the juggler into separate modules
+    - Refactor/rewrite the juggler into separate modules
 
-  - Define interfaces for connectors
+    - Define interfaces for connectors
 
-  - Rewrite connectors
+    - Rewrite connectors
 
 4. Declarative metadata and bootstrapping
 
