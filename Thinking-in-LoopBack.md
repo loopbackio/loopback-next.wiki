@@ -1042,7 +1042,37 @@ export class ProductController {
 - more?
 
 # Closing thoughts
-- Congrats, you now have an API that is fully tested (conclusion)
-  - takeaways
-  - where to go from here
-  - tell us what you think at ...
+
+Congratulations! You now have successfully created and tested an API with LoopBack Next. We hope you enjoy the test-drive. Your feedback matters and please share your thoughts with us.
+
+We would like to remind you that this is just the beginning of the full LoopBack Next Experience. The first beta release lays out the new foundation of LoopBack for extension developers. It also demonstrates a path to create REST APIs from OpenAPI specs together with Controllers and Repositories. More and more features will be added in the coming weeks and months. Here is a sneak peek of what's coming: 
+
+- More extension points and extensions
+  - https://github.com/strongloop/loopback-next/issues/512
+
+- Authorization component
+  - https://github.com/strongloop/loopback-next/issues/538
+
+- Fully-fledged API explorer
+  - https://github.com/strongloop/loopback-next/issues/559
+
+- Complete repository/service story for backend interactions
+  - https://github.com/strongloop/loopback-next/issues/419
+  - https://github.com/strongloop/loopback-next/issues/537
+  - https://github.com/strongloop/loopback-next/issues/522
+
+- Declarative support for various constructs
+  - https://github.com/strongloop/loopback-next/issues/441
+  - https://github.com/strongloop/loopback-next/issues/461
+
+- Alignment of microservices and cloud native experience
+  - https://github.com/strongloop/loopback-next/issues/442
+  - https://github.com/strongloop/loopback-next/issues/25
+
+- Tooling
+  - https://github.com/strongloop/loopback-next/issues/361
+
+- Plain JavaScript
+  - https://github.com/strongloop/loopback-next/issues/560
+
+The train is moving and welcome on board. Your participation and contribution will make LoopBack Next an even more powerful framework and greater community/ecosystem. The team is very excited about the new journey. We look forward to working with you on more ideas, more pull requests, and more extension modules. Let's make LoopBack Next rock together.
