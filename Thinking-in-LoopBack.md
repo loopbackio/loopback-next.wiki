@@ -63,236 +63,252 @@ This is where it's useful to determine similarities between our Resources (eg. t
  - `/{name}/{slug}` - get details about the resource
 
 ## Using patterns to reduce duplication
-Determining which patterns our API should be based on is a tricky task. We'll likely want to change it in the future. In order to keep our patterns flexible, we can define these patterns via simple JavaScript functions. For our API, lets start with a `SearchableResource` pattern, since all of our resources will have support the same search and listing operations.
+Determining which patterns our API should be based on is a tricky task. We'll likely want to change it in the future. In order to keep our patterns flexible, we can define these patterns via simple TypeScript functions (but you can do this in JavaScript as well). For our API, lets start with a `SearchableResource` pattern, since all of our resources will have support the same search and listing operations.
 
-The `SearchableResource` pattern will define all of the semantics for API's resources that support search.
+The `SearchableResource` pattern will define all of the semantics for an OpenAPI fragment that supports search.
 
-```js
-const SearchableResource = (resource) => ({
+```ts
+// apidefs/templates/searchable-resource.ts
+export let searchableResource = (resource: any, type: string) => ({
   paths: {
-    [`/${resource.searchPath}`]: { // pattern
+    [`/${resource.path}`]: { // pattern
       get: {
-        'x-operation-name': 'search',
-        'x-controller-name': resource.controller,
-        parameters: [{ name: "filter", type: "string", in: "query"}],
-        responses: {
+        "parameters": [{
+          in: "query",
+          name: "filter",
+          type: "string",
+        }],
+        "responses": {
           200: {
-            description: "successful response",
+            description: resource.description ||
+              `Result set of type ${type} returned.`,
             schema: {
+              $ref: `#/definitions/${type}`,
               type: "array",
-              items: resource.searchItemSchema
-            }
-          }
-        }
-      }
+            },
+          },
+        },
+        "x-controller-name": resource.controller,
+        "x-operation-name": "search",
+      },
     },
     [`/${resource.path}/{slug}`]: { // pattern
       get: {
-        'x-operation-name': 'getDetails',
-        'x-controller-name': resource.controller,
-        parameters: [{ name: "slug", type: "string", in: "path", required: true }],
-        responses: {
+        "parameters": [
+          {
+            in: "path",
+            name: "slug",
+            required: true,
+            type: "string",
+          },
+        ],
+        "responses": {
           200: {
-            description: "successful response",
-            schema: items: resource.detailSchema
-          }
-        }
-      }
-    }
-  }
+            description: resource.description ||
+              `Result of type ${type} returned.`,
+            schema: {
+              $ref: `#/definitions/${type}`,
+            },
+          },
+        },
+        "x-controller-name": resource.controller,
+        "x-operation-name": "getDetails",
+      },
+    },
+  },
 });
 ```
 
-Given the pattern function above we only need to define what is unique to each resources in the API. In our case, this is the unique `Schemas` for each resource.
+Here's another example for creating a POST template, called `CreatableResource`.
+```ts
+// apidefs/templates/creatable-resource.ts
+export let creatableResource = (resource: any, type: string) => ({
+  paths: {
+    [`/${resource.path}`]: { // pattern
+      post: {
+        "parameters": [
+          {
+            in: "body",
+            name: "body",
+            required: true,
+            schema: {
+                $ref: `#/definitions/${type}`,
+            },
+          },
+        ],
+        "responses": {
+          201: {
+            description: resource.description
+              || `The ${type} instance was created.`,
+            schema: {
+                $ref: `#/definitions/${type}`,
+            },
+          },
+        },
+        "x-controller-name": resource.controller,
+        "x-operation-name": "create",
+      },
+    },
+  },
+});
+```
+
+Lastly, we'll create a helper function for generating our type definitions in
+OpenAPI.
+
+```ts
+// apidefs/templates/type-definition.ts
+import { DefinitionsObject } from "@loopback/openapi-spec";
+
+export let TypeDefinition = (type: any): DefinitionsObject => ({
+  definitions: {
+    [`${type.name}`]: {
+        properties: type.definition,
+    },
+  },
+});
+```
+
+Given the pattern function above, we can now create the OpenAPI fragment that
+represents the `ProductController` portion of the full specification.
+In this example, we use [lodash](https://lodash.com/) to help with merging
+our generated definitions together.
 
 ```shell
+# Don't forget to install it!
 npm install --save lodash
 ```
 
-```js
-const _ = require('lodash');
-const BaseSchema = {
-  type: "object",
-  "properties": {
-    "id": {
-      "description": "The unique identifier.",
-      "type": "integer"
-    },
-    "name": {
-      "type": "string"
-    }
-  }
-};
+```ts
+// apidefs/product.api.ts
+import * as _ from "lodash";
 
-const ProductBaseSchema = _.merge({}, BaseSchema, {
-  "properties": {
-    "price": {
-      "type": "number",
-      "minimum": 0,
-      "exclusiveMinimum": true
-    }
-  }
-});
+// We'll also assume you have created your "base" schema elsewhere.
+// If there are no common properties between all of your endpoint objects,
+// then you can ignore this.
+import BaseSchema from "../BaseSchema";
+// Don't forget to export your template functions under a common file!
+import { SearchableResource, CreatableResource, TypeDefinition } from "./templates";
+let ProductAPI: ControllerSpec = {};
 
-const ProductSearchItemSchema = _.merge({}, ProductBaseSchema, {
-  "properties": {
-    "category": {
-      "description": "the category",
-      "type": "string"
-    },
-    "available": {
-      "type": "boolean"
-    }
+const ProductDefinition = {};
+// Build type definition using base schema + additional properties.
+_.merge(ProductDefinition, BaseSchema, TypeDefinition({
+  price: {
+    type: "number",
+    minimum: 0,
+    exclusiveMinimum: true,
   }
-});
+}));
 
-const ProductDetailSchema = _.merge({}, ProductBaseSchema, {
-  "properties": {
-    "description": {
-      "description": "the product description",
-      "type": "string"
-    }
-  }
-});
+const ProductGetResource = SearchableResource({
+  controller: "ProductController",
+  operation: "search",
+  path: "products",
+}, "Product");
 
-const DealSearchItemSchema = _.merge({}, BaseSchema, {
-  "properties": {
-    "label": {
-      "type": "string",
-    },
-    "endDate": {
-      "type": "date"
-    }
-  }
-});
+const ProductCreateResource = CreatableResource({
+  controller: "ProductController",
+  operation: "create",
+  path: "products",
+}, "Product");
+// Rinse and repeat for PUT, PATCH, DELETE, etc...
 
-const DealDetailSchema = _.merge({}, BaseSchema, {
-  "properties": {
-    "label": {
-      "type": "string",
-    },
-    "endDate": {
-      "type": "date"
-    }
-  }
-});
+// Merge all of the objects together.
+// This will mix the product definition into the "definitions" property of the
+// OpenAPI spec, and the resources will be mixed into the "paths" property.
+_.merge(ProductAPI, ProductDefinition, ProductGetResource,
+  ProductCreateResource);
 
-const CategorySearchItemSchema = _.merge({}, BaseSchema, {
-  "properties": {
-    "shortDescription": {
-      "type": "string"
-    }
-  }
-});
-
-const CategoryDetailSchema = _.merge({}, BaseSchema, {
-  "properties": {
-    "featuredProducts": {
-      "type": "array",
-      "items": ProductBaseSchema.properties.id
-    }
-  }
-});
+// And export it!
+export default ProductAPI;
 ```
 
-## Putting together the pieces
+# Connect the OpenAPI Fragments to your Controllers
 
-Now that we have our patterns and the unique schemas defined, we can put together
-the API Specification in outline form.
+By separating each of our individual "Model"-level API exports, we can link
+them to their corresponding controllers throughout the application.
 
-```js
-let spec = {
-  basePath: '/api'
-};
+```ts
+// controllers/product-controller.ts
+import { api } from "@loopback/core";
+import ProductApi from "../apidefs/product.api";
 
-const ProductResource = SearchableResource({
-  controller: 'ProductController',
-  searchItemSchema: ProductSearchItemSchema,
-  detailSchema: ProductDetailSchema,
-  searchPath: '/products',
-  path: '/product'
-});
+// This decorator binds the Product API to the controller,
+// which will establish routing to the specified functions below.
+@api(ProductApi)
+export class ProductController {
 
-const DealResource = SearchableResource({
-  controller: 'DealController',
-  searchItemSchema: DealSearchItemSchema,
-  detailSchema: DealDetailSchema,
-  searchPath: '/deals',
-  path: '/deal'
-});
-
-let CategoryResource = SearchableResource({
-  controller: 'CategoryController',
-  searchItemSchema: CategorySearchItemSchema,
-  detailSchema: CategoryDetailSchema,
-  searchPath: '/categories',
-  path: '/category'
-});
-
-// let's define the `/category/{slug}/products?{query}` path manually
-const getProductsInCategory = {
-  paths: {
-    "/category/{categorySlug}/products?{productQuery}": {
-      get: {
-        "x-operation-name": "getDetails",
-        "x-controller-name": "CategoryController",
-        parameters: [
-          { name: "categorySlug", type: "string", in: "path", required: true },
-          {
-            name: "productQuery",
-            type: "string",
-            in: "path",
-            required: true
-          }
-        ],
-        responses: {
-          "200": {
-            description: "successful response",
-            schema: {
-              type: "array",
-              items: {
-                type: "object",
-                properties: {
-                  id: {
-                    description: "The unique identifier for a product",
-                    type: "integer"
-                  },
-                  name: { type: "string" },
-                  price: {
-                    type: "number",
-                    minimum: 0,
-                    exclusiveMinimum: true
-                  },
-                  category: {
-                    description: "the category",
-                    type: "string"
-                  },
-                  available: { type: "boolean" },
-                  description: {
-                    description: "the product description",
-                    type: "string"
-                  },
-                  label: { type: "string" },
-                  endDate: { type: "string", format: "date" }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
+  // Note that the function names here match the strings in the "operation" 
+  // property you provided to the SearchableResource call in the previous
+  // example.
+  public search() {
+    // your logic here
   }
-};
 
-CategoryResource = _.merge({}, getProductsInCategory, CategoryResource);
-
-spec = _.merge({}, spec, DealResource);
-spec = _.merge({}, spec, CategoryResource);
-spec = _.merge({}, spec, ProductResource);
+  // Same goes for this function!
+  public create(id: number, name: string, price: number) {
+    // your logic here
+  }
+  
+  // etc...
+}
 ```
 
-The `spec` object above is a fully defined OpenAPI specification that LoopBack
-can now use to build Routes to our Controllers.
+## Putting The Final API Together 
+
+Now that we've built the OpenAPI fragments we need for each of our controllers,
+we can put them all together to produce the final OpenAPI spec.
+
+```ts
+// apidefs/swagger.ts
+import { ProductAPI, DealAPI, CategoryAPI } from "../apidefs";
+import * as OpenApiSpec from "@loopback/openapi-spec";
+import * as _ from "lodash";
+
+
+// Import your API fragments here
+
+export let spec = OpenApiSpec.createEmptyApiSpec();
+spec.info = {
+  title: "Your API",
+  version: "1.0",
+};
+spec.swagger = "2.0";
+spec.basePath = "/";
+
+_.merge(spec, ProductAPI);
+_.merge(spec, DealAPI);
+_.merge(spec, CategoryAPI);
+
+export default spec;
+```
+
+You can then bind the full spec to your application.
+
+```ts
+// application.ts
+// This should be the export from the previous example.
+import spec from "../apidefs/swagger";
+import { Application } from "@loopback/core";
+import { ProductController, DealController, CategoryController } from "./controllers";
+export class YourMicroservice extends Application {
+
+  constructor() {
+    super();
+    const app = this;
+    // inject your spec here!
+    app.api(spec);
+
+    app.controller(ProductController);
+    app.controller(DealController);
+    app.controller(CategoryController);
+
+    app.bind("http.port").to(3001);
+  }
+  // etc...
+}
+```
 
 # Validate your API specification
 
@@ -314,40 +330,6 @@ describe('API specification', () => {
   });
 });
 ```
-
-## Define empty controllers
-
-Despite the fact that our API specification is a valid OpenAPI document, our new test is failing:
-
-```
-Error: Unknown controller DealController used by "get /deals"
-```
-
-LoopBack's runtime is complaining that the specification is refering to a Controller that is not registered in the application, therefore the app does not have a way how to handle requests to such operations. This problem can be fixed by implementing empty controllers that will serve as placeholders for the future implementation.
-
-Start by creating an empty `DealController` in `src/controllers/deal-controller.ts`:
-
-```ts
-export class DealController {
-}
-```
-
-The next step is registering our new controller, which is typically done in the constructor of our custom `Application` subclass.
-
-```ts
-import {Application} from '@loopback/core';
-import {DealController} from './controllers/deal.controller';
-
-export class MyApp extends Application {
-  constructor() {
-    // ...
-
-    this.controller(DealController);
-  }
-}
-```
-
-Repeat these two steps for all controllers referenced by your API spec.
 
 # Smoke test your API input/output
 
