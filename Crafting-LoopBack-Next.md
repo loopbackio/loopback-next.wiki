@@ -49,51 +49,48 @@ Since the release of 3.x, the team have been brainstorming around how to sustain
 
 # Objectives for LoopBack Next
 
-The team realize that LoopBack now have gained a spectrum of users beyond Node.js application developers. 
+The team realize that LoopBack has gained traction among a spectrum of users beyond Node.js application developers. 
 
 1. API Developers - use LoopBack to create APIs in Node.js
 2. LoopBack Maintainers and Contributors - build and maintain modules by the LoopBack project 
 2. Extension Developers - contribute extensions to LoopBack to augment the framework
 3. Platform Developers - leverage LoopBack as the base to build their value-added offerings
 
-The consensus is to take a bold move and rebuild LoopBack with the following objectives:
+The consensus from the core LoopBack team is to take a bold move and rebuild LoopBack with the following objectives:
 
-* Catch up with latest and greatest technology advances
-  - ES2016/2017, TypeScript, OpenAPI Spec, Cloud Native, ...
+1. Catch up with latest and greatest technology advances
+  - ES2016/2017, TypeScript, OpenAPI Spec, GraphQL, ...
 
-* Promote extensibility to grow the ecosystem
-  - A framework cannot solve all problems out of box. What's critical is to allow itself to be extended or customized to support  
+2. Promote extensibility to grow the ecosystem
+  - A framework cannot solve all problems out of box. What's important is to allow itself to be extended or customized. 
   - https://github.com/strongloop/loopback-next/issues/512
 
-* Cloud native experience for microservices
+3. Align with cloud native experience for microservices
   
-* Remove the complexity and inconsistency across modules
+4. Remove the complexity and inconsistency across modules
 
-* Separate concerns for better composability
+5. Separate concerns for better composability
 
 These leads to the inception of LoopBack Next - a new generation of API creation platform. 
 See more information at https://strongloop.com/strongblog/announcing-loopback-next/
 
 # Strategies toward LoopBack Next
 
-We decide not to take a big-bang approach to build LoopBack next. Instead, we are doing it incrementally in multiple stages with smaller steps.
-Pursuing architectural simplicity and extensibility is the main 
-
-Key principles:
+We decide not to take a big-bang approach to build LoopBack next. Instead, we are doing it incrementally in multiple stages with smaller steps following the principles that allow us to pursue architectural simplicity and extensibility.
 
 1. Imperative first, declarative later
 
-   Everything can be done by code via `APIs`. This way, the LoopBack team or community contributors can create user experiences. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
+   Everything can be done by code via `APIs`. The LoopBack team or community contributors can then create varieties of user experiences with such APIs. For example, with APIs to define models, we allow applications to declare models in JSON or YAML files so that they can be discovered and loaded. An extension can parse other forms of model definition, such as JSON schemas, ES6 classes with decorators, schemas in OpenAPI spec, or even XML schemas into LoopBack model definitions.
 
-   Code + Decorators + JSON/YAML (or other forms)
+   We can also leverage programming constructs such as [decorators](https://www.typescriptlang.org/docs/handbook/decorators.html) allow developers to supply metadata in code. Furthermore, LoopBack artifacts can be declared in JSON or YAML files, which will be handy for users to generate and manipulate them by hand or tooling. 
 
 2. Build minimum features and add more later if necessary
 
-    Apply YAGNI – You Aint’t Gonna Need It is an often-contentious topic that argues for designing and building for what is needed now, not for what you think you may need in the future. 
+   Apply YAGNI (You Aint’t Gonna Need). Design and build for what is needed now, not for what you think you may need in the future. There are many different perspectives in API creation and people ask for a lot of features. Starting with MVP allow us to reach the root of the issues without being derailed by noises and build the absolutely necessary features as the core building blocks.  
 
 3. Developer experience first
 
-    Always keep in mind that LoopBack are built for developers by developers. Our first priority is to make API developers' life easier. When we design APIs and user interfaces such as CLI or UI, we want to make sure they are intuitive to our users and natural to their thought process.  
+   Always keep in mind that LoopBack are built for developers by developers. Our first priority is to make API developers' life easier. When we design APIs and user interfaces such as CLI or UI, we want to make sure they are intuitive to our users and natural to their thought process.  
 
 Here are the stages we are marching through toward the final version of LoopBack Next.
 
