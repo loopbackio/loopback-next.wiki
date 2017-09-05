@@ -47,8 +47,6 @@ Since the release of 3.x, the team have been brainstorming around how to sustain
 - How to scale the development and maintenance of LoopBack? How do we allow larger development teams to collaborate on creating APIs using LoopBack?
 - How to further grow the community and expand its ecosystem? What can we do to bring more users and contributors to LoopBack?
 
-# Objectives for LoopBack Next
-
 The team realize that LoopBack has gained traction among a spectrum of users beyond Node.js application developers. 
 
 1. API Developers - use LoopBack to create APIs in Node.js
@@ -56,23 +54,27 @@ The team realize that LoopBack has gained traction among a spectrum of users bey
 2. Extension Developers - contribute extensions to LoopBack to augment the framework
 3. Platform Developers - leverage LoopBack as the base to build their value-added offerings
 
-The consensus from the core LoopBack team is to take a bold move and rebuild LoopBack with the following objectives:
+![loopback-ecosystem](img/loopback-ecosystem.png)
+
+The consensus from the core team is to take a bold move and rebuild LoopBack to meet the needs of all above. The decision leads to the inception of LoopBack Next - a new generation of API creation platform. 
+See more information at https://strongloop.com/strongblog/announcing-loopback-next/
+
+# Objectives for LoopBack Next
+
+LoopBack Next is designated to meet the following objectives which will further evolve the framework for even better API creation experiences. 
 
 1. Catch up with latest and greatest technology advances
-  - ES2016/2017, TypeScript, OpenAPI Spec, GraphQL, ...
+   - ES2016/2017, TypeScript, OpenAPI Spec, GraphQL, ...
 
 2. Promote extensibility to grow the ecosystem
-  - A framework cannot solve all problems out of box. What's important is to allow itself to be extended or customized. 
-  - https://github.com/strongloop/loopback-next/issues/512
+   - A framework cannot solve all problems out of box. What's important is to allow itself to be extended or customized. 
+   - https://github.com/strongloop/loopback-next/issues/512
 
 3. Align with cloud native experience for microservices
   
 4. Remove the complexity and inconsistency across modules
 
 5. Separate concerns for better composability
-
-These leads to the inception of LoopBack Next - a new generation of API creation platform. 
-See more information at https://strongloop.com/strongblog/announcing-loopback-next/
 
 # Strategies toward LoopBack Next
 
