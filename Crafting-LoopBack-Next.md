@@ -66,17 +66,22 @@ See more information at https://strongloop.com/strongblog/announcing-loopback-ne
 LoopBack Next is designated to meet the following objectives which will further evolve the framework for even better API creation experiences. 
 
 1. Catch up with latest and greatest technology advances
-   - ES2016/2017, TypeScript, OpenAPI Spec, GraphQL, ...
+   - ES2016/2017, TypeScript
+   - OpenAPI Spec, GraphQL, ...
 
 2. Promote extensibility to grow the ecosystem
    - A framework cannot solve all problems out of box. What's important is to allow itself to be extended or customized. 
    - https://github.com/strongloop/loopback-next/issues/512
 
 3. Align with cloud native experience for microservices
+   - Adopt cloud native microservices by adopting initiatives such as [Cloud Native Computing Foundation](https://www.cncf.io/)
+   - Make LoopBack a first-class citizen of the microservices ecosystem
   
 4. Remove the complexity and inconsistency across modules
+   - Pay down the technical debts
 
 5. Separate concerns for better composability
+   - 
 
 # Strategies toward LoopBack Next
 
@@ -96,7 +101,9 @@ We decide not to take a big-bang approach to build LoopBack next. Instead, we ar
 
    Always keep in mind that LoopBack are built for developers by developers. Our first priority is to make API developers' life easier. When we design APIs and user interfaces such as CLI or UI, we want to make sure they are intuitive to our users and natural to their thought process.  
 
-Here are the stages we are marching through toward the final version of LoopBack Next.
+Here are the stages we are marching through toward the final version of LoopBack Next as illustrated below.
+
+![loopback-stack](img/loopback-stack.png)
 
 1. Rebase and rewrite the core
     - TypeScript - Language advantages
@@ -113,16 +120,12 @@ Here are the stages we are marching through toward the final version of LoopBack
     - Component - packaging model for extensions  
 
 2. Validate the core design by implementing an HTTP invocation chain
-
     - Add top-down REST API creation with OpenAPI spec
-
     - Build sequence of actions for inbound http processing
-
       - Introduce sequence as the composition of actions
       - Typical actions
 
     - Introduce controllers as entry points for API related business logic
-
       In current versions of LoopBack, models are the center pieces of the whole application. They take multiple responsibilities:
 
         - Data modeling
@@ -135,22 +138,24 @@ Here are the stages we are marching through toward the final version of LoopBack
 3. Rebuild our integration and composition capabilities 
 
     - Introduce repositories
-
     - Provide a reference implementation of CRUD and KV flavors of repository interfaces using the legacy juggler and connectors
-
     - Refactor/rewrite the juggler into separate modules
-
     - Define interfaces for connectors
-
     - Rewrite connectors
 
 4. Declarative metadata and bootstrapping
 
-5. Enable cloud native experience  
+5. Enable cloud native experience
+    - Allow controllers to be exposed as gRPC services
+    - Allow interaction with other gRPC services
+    - Integration with microservices deployment infrastructure such as Docker and Kubernetes
+    - Integration with service mesh  
 
 6. Tooling (CLI & UI)
+    - Add CLIand UI  tools to:
+      - Scaffold LoopBack Next applications
+      - Manage artifacts such as sequences, actions, controllers, repositories, services, datasources and models  
 
-![loopback-stack](img/loopback-stack.png)
 
 # A new core foundation 
 
@@ -230,29 +235,24 @@ Representation of such knowledge base is the most critical construct for LoopBac
 
 ## Why not Express
 
-Here are the gaps between what Express and LoopBack's need.
+Do we need to build our own core foundation? Can we continue to use Express? Our conclusion is no. Here are the gaps between what Express and LoopBack's need.
 
 - Lack of extensibility
 
 Express is a routing and middleware web framework that has minimal functionality of its own: An Express application is essentially a series of middleware function calls. See more information at http://expressjs.com/en/guide/using-middleware.html.
 
-Express is only extensibile via middleware.  or  neither exposes a registry nor provides APIs to manage , such as middleware or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. 
-
-LoopBack needs much more extension points and extensions. 
+Express is only extensibile via middleware.  It neither exposes a registry nor provides APIs to manage artifacts such as middleware or routers. For its purpose, Express only deals with middleware-like extensions that intercept http requests/responses. LoopBack needs much more extension points and extensions. 
 
 - Lack of composability
 
 For example, `app.use()` is the only way to register a middleware. The order of middleware is determined by the order of `app.use`. This simplistic approach works for a single monolithic application where all middleware are known and arranged ahead of time. But it does not support the case that middleware from other components need to be added between existing ones. LoopBack has to introduce phase based extension and hack the Express to allow so.    
 
+Express doesn't provide any ways to manage dependencies between artifact instances either.
+
 - Lack of declarative support
 
 In Express, everything is done by JavaScript code as it works exactly as the web site claims: `Fast, unopinionated, minimalist web framework for Node.js`. On contrast, LoopBack is designed to facilitate API creations and compositions by conventions and patterns as best practices. More types of constructs are introduced.   
 
-- Lack of dependency management
-
-Express doesn't provide any ways to manage dependencies between artifact instances.
-
-- Lack of configuration management
 
 ## Deep diving into the building blocks
 
@@ -262,7 +262,7 @@ Express doesn't provide any ways to manage dependencies between artifact instanc
 
 ### Dependency Injection
 
-### Component as the packing model for extensions 
+### Component as the packaging model for extensions 
 
 ![loopback-component](img/loopback-component.png)
 
