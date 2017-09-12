@@ -1,3 +1,6 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
+
 **Action**: JavaScript functions that only accept or return Elements. Since the input of one action (an Element) is the output of another action (Element) they are easily composed. 
 
 **API specification**: An [OpenAPI](https://www.openapis.org) document (in YAML or JSON format) that describes a REST API.  It specifies the metadata (verbs, paths, headers, and so on) a client needs to make a valid request to the API. For more information, see [[API specification]].
