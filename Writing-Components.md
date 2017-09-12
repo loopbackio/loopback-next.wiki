@@ -1,3 +1,5 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 > Cover "What is a decorator?"
 
 As explained in [Using Components](https://github.com/strongloop/loopback-next/wiki/Using-Components), a typical LoopBack component is an npm package exporting a Component class.
