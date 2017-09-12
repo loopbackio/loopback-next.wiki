@@ -1,3 +1,5 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 Since [Dependency Injection](https://github.com/strongloop/loopback-next/wiki/Dependency-Injection) was introduced in LoopBack-Next, here some things to keep in mind when using it with regards to binding keys.
 
 Different packages and components for LoopBack-Next may have some binding already defined. You can change the default behaviour by overriding the default binding, but you must ensure the interface of the new Binding is the same as the default (but behaviour can be different).
