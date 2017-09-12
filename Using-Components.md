@@ -1,3 +1,5 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 Components are an important part of LoopBack Next. We are keeping the core small and easy to extend, making it easy for independent developers to contribute additional features to LoopBack. Components are the vehicle for bringing more goodness to your applications.
 
 A typical LoopBack component is an [npm](https://www.npmjs.com/) package exporting a Component class which can be added to your application.
