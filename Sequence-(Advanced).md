@@ -1,3 +1,5 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 ## Custom Routing
 
 Custom `Sequence`s allow you to control exactly how requests are routed to endpoints such as `Controller` methods, plain JavaScript functions, express applications, etc. 
