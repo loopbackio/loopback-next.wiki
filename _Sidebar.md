@@ -5,7 +5,6 @@
 ### Community
 - [[Contributing]]
 - [[Feature proposals]]
-- [[Documentation Plan]]
 
 ### [[Project Docs]]
 - [[Principles]]
