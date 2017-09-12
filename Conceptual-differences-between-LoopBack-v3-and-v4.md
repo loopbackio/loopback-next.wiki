@@ -1,4 +1,4 @@
-> WIP!
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
 
 In Loopback (2.x/3.x), models were responsible for both accessing data in other systems (databases, SOAP services, etc.) and providing the application's external REST API. This made it easy to quickly build a REST interface for an existing database, but difficult to customize the REST API and fine-tune it to the needs of application clients.
 
