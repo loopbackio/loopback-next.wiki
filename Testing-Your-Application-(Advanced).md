@@ -1,4 +1,5 @@
-> WORK IN PROGRESS
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 
 ## Dependency injection
 
