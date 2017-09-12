@@ -1,3 +1,5 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 > the following items are not covered yet: 
 >  - How to install the command line utility
 >  - Using the utility to scaffold the skeleton app
