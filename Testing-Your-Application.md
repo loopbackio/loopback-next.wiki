@@ -1,3 +1,5 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
 - [Setup](#setup)
   - [With `loopback-cli` -- missing](#with-loopback-cli----missing)
   - [Without `loopback-cli`](#without-loopback-cli)
