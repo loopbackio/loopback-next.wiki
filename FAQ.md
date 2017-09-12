@@ -1,3 +1,6 @@
+## DO NOT EDIT: Moved to [loopback.io](http://loopback.io/doc/en/lb4) as of 12 Sept 2017
+
+
 ### What’s the vision behind LoopBack.next?
 - Make it even easier to build apps that require complex integrations
 - Enabling an ecosystem of extensions
