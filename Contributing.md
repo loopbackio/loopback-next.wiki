@@ -78,7 +78,7 @@ A succinct description of the change written in present-imperative tense. Paragr
 
 Examples of present-imperative tense:
 - 'Fix bug' instead of 'Fixed bug' or 'Fixes bug'
-- 'Change' instead of 'Changed' or 'Chagnes'
+- 'Change' instead of 'Changed' or 'Changes'
 
 #### Footer
 The footer should contain any information about Breaking Changes and is also the place to [reference GitHub issues that this commit Closes](https://help.github.com/articles/closing-issues-using-keywords/).
