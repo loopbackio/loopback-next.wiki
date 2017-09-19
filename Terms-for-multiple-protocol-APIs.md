@@ -8,8 +8,29 @@ Three APIs:
 
 # Parties involved
 
-## Transport layer
+## Transports
 
-- 0.0.0.0 https:473
-- 127.0.0.1 http2:50051
-- 127.0.0.1 http:8080
+- http
+- https
+- http2
+- tcp
+- ws
+- wss
+
+## Protocols
+
+- REST
+- jsonrpc
+- gRPC
+- thrift
+- mqtt
+
+## Bindings
+
+- REST/HTTPS https://0.0.0.0:473
+- gRPC 127.0.0.1 http2://127.0.0.1:50051
+- REST/HTTP http://127.0.01:8080
+- mqtt: tcp://localhost:1883
+- mqtts: ssl://localhost:8883
+- mqttws: ws://localhost:1884
+- mqtwss: wss://localhost:8884
