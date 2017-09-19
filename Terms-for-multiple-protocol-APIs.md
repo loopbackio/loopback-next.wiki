@@ -10,6 +10,6 @@ Three APIs:
 
 ## Transport layer
 
-0.0.0.0 https:473
-127.0.0.1 http2:50051
-127.0.0.1 http:8080
+- 0.0.0.0 https:473
+- 127.0.0.1 http2:50051
+- 127.0.0.1 http:8080
