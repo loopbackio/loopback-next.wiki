@@ -1,6 +1,6 @@
-# Use Case
+# Use Cases
 
-Three APIs:
+APIs can be exposed over various transports/protocols.
 
 - credit card payment (gRPC for private network or REST/HTTPS for public network)
 - order (REST/HTTPS for public network)
@@ -8,22 +8,22 @@ Three APIs:
 
 # Parties involved
 
-## Transports
+## Network Transports
 
+- tcp
 - http
 - https
-- http2
-- tcp
+- http/2
 - ws
 - wss
 
-## Protocols
+## API Protocols
 
-- REST
-- jsonrpc
-- gRPC
-- thrift
-- mqtt
+- REST (http & https)
+- JSON-RPC (http & https)
+- gRPC (http/2)
+- Thrift (tcp)
+- MQTT (tcp)
 
 ## Bindings
 
@@ -34,3 +34,7 @@ Three APIs:
 - mqtts: ssl://localhost:8883
 - mqttws: ws://localhost:1884
 - mqtwss: wss://localhost:8884
+
+## Application
+
+## Controllers
