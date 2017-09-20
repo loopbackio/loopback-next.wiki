@@ -71,7 +71,9 @@ Type is required and can be one of the following values:
 - **revert**:    Reverts a previous commit
 
 #### Scope
-Scope must be in brackets and can take on the value of any package that was modified. Scope is optional. Only one package should be modified by one PR.
+Scope must be in brackets and can take on the value of any package that was modified. Scope is optional but preferred.
+
+*Note:* If multiple packages are affected by a PR, don't list the scopes as the commit linter currently only supports only one scope being listed at most. The `CHANGELOG` for each affected package will still show the commit. _Commit linter will be updated to allow listing of multiple affected scopes. Issue [#581](https://github.com/strongloop/loopback-next/issues/581)_
 
 #### Description
 A succinct description of the change written in present-imperative tense. Paragraphs or bullet points are ok (must not exceed 100 characters per line). Typically a hyphen or asterisk is used for the bullet, followed by a single space, with blank lines in between, but conventions vary here.
