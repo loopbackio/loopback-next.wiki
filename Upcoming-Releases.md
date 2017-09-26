@@ -1,18 +1,66 @@
-### v4.0.0-alpha-1 (Alpha)
+In LoopBack 4, we have divided the development effort into 3 streams.  Each stream has its objectives and development cycle.
+- __Core__: Foundation of LoopBack framework
+- __Tooling__: Command line (CLI) support for artifact generation
+- __Juggler__:  Data persistence to databases
+
+## v4.0.0-alpha-1 (Alpha)
 
  - First official release of the new LoopBack v4 core
  - Not suitable for production
  - Subsequent alpha releases will have major breaking changes
+ - Status: Already released
 
-### v4.0.0-beta-1 (Developer preview)
+## v4.0.0-beta-1 (Developer preview)
 
- - First official beta release
+ - First official beta release for __LoopBack v4 Core__
  - Not suitable for production
  - Subsequent beta releases will have minor breaking changes
+ - Target: 4Q2017
 
-### v4.0.0 (Production ready)
+*__Purpose:__*
 
- - First official release
+- LB framework can be extended by having extensions. Community can help in contribution.  They can use the existing reference implementation, or swap out/extend it. 
+- Preview the API creation experience based on OpenAPI Spec and Controller implementation
+- Preview the Repository based data persistence
+
+*__What we've done (will do):__*
+- Rebase and rewrite the core
+- Validate the core design by implementing an REST/HTTP invocation chain
+
+*__Target audience:__*
+- Extension developers
+- preview for application developer
+
+*__What extension developers can do:__*
+- Tell us what you want for extensions (https://github.com/strongloop/loopback-next/issues/509)
+- Start building extensions.  We'll help! 
+
+
+## v4.0.0 (Production ready)
+
+ - First official release for __LoopBack v4 Core__
  - Suitable for production
  - Supported by IBM
  - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
+ - Target: 1Q2018
+
+*__User experience:__*
+- Able to use the tooling to scaffold a LB4 application
+- Able to declare artifacts in JSON/YAML files, such as model definitions and datasources
+- Able to interact with backend system, e.g. internal REST APIs, database, legacy SOAP web services
+
+*__What we'll do:__*
+- Declarative metadata and bootstrapping
+- More extension to achieve functional parity, e.g. authorization support
+- Minimal tooling support - scaffolding of LB4 application.
+- Guide to migrate LB3 application to LB4
+
+*__Target audience:__*
+Application developer and everyone else
+
+*__What extension developers can do:__*
+Continue to build extensions
+
+*__What application developers can do:__*
+- Build new application using LB4
+- Migrate LB3 app to LB4
