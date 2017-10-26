@@ -1,7 +1,7 @@
 # Without new packages
 
 ```
-lerna publish
+./node_modules/.bin/lerna publish --cd-version=prerelease --preid=alpha
 ```
 
 - For packages you don't want to publish, add `"private": true` in `package.json`
