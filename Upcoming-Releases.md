@@ -36,11 +36,9 @@ In LoopBack 4, we have divided the development effort into 3 streams.  Each stre
 - Start building extensions.  We'll help! 
 
 
-## v4.0.0 (Production ready)
+## v4.0.0
 
  - First official release for __LoopBack v4 Core__
- - Suitable for production
- - Supported by IBM
  - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
  - Target: 1Q2018
 
