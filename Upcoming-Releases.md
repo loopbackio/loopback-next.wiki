@@ -10,9 +10,9 @@ In LoopBack 4, we have divided the development effort into 3 streams.  Each stre
  - Subsequent alpha releases will have major breaking changes
  - Status: Already released
 
-## v4.0.0-beta-1 (Developer preview)
+## Developer Preview - _Coming Soon!_
 
- - First official beta release for __LoopBack v4 Core__
+ - First official Developer Prevew release for __LoopBack v4 Core__
  - Not suitable for production
  - Subsequent beta releases will have minor breaking changes
  - Target: 4Q2017
@@ -20,6 +20,7 @@ In LoopBack 4, we have divided the development effort into 3 streams.  Each stre
 *__Purpose:__*
 
 - LB framework can be extended by having extensions. Community can help in contribution.  They can use the existing reference implementation, or swap out/extend it. 
+- Command line support for scaffolding LoopBack4 applications and extensions
 - Preview the API creation experience based on OpenAPI Spec and Controller implementation
 - Preview the Repository based data persistence
 
@@ -29,7 +30,7 @@ In LoopBack 4, we have divided the development effort into 3 streams.  Each stre
 
 *__Target audience:__*
 - Extension developers
-- preview for application developer
+- Preview for application developer
 
 *__What extension developers can do:__*
 - Tell us what you want for extensions (https://github.com/strongloop/loopback-next/issues/509)
