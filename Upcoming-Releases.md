@@ -1,7 +1,4 @@
-In LoopBack 4, we have divided the development effort into 3 streams.  Each stream has its objectives and development cycle.
-- __Core__: Foundation of LoopBack framework
-- __Tooling__: Command line (CLI) support for artifact generation
-- __Juggler__:  Data persistence to databases
+_Previously, we divided our development effort into 3 streams: Core (Foundation of LoopBack framework), Tooling (Command line support for artifact generation), Juggler (Data persistence to databases.  We then come to realize that these 3 streams cannot be completely separated in order to provide a more cohesive developer experience to our users.  As a result, the upcoming releases have been modified to reflect this change._
 
 ## v4.0.0-alpha-1 (Alpha)
 
@@ -12,7 +9,7 @@ In LoopBack 4, we have divided the development effort into 3 streams.  Each stre
 
 ## Developer Preview - _Coming Soon!_
 
- - First official Developer Prevew release for __LoopBack v4 Core__
+ - First official Developer Preview release for __LoopBack v4__
  - Not suitable for production
  - Subsequent beta releases will have minor breaking changes
  - Target: 4Q2017
