@@ -7,7 +7,7 @@ _Previously, we divided our development effort into 3 streams: Core (Foundation 
  - Subsequent alpha releases will have major breaking changes
  - Status: Already released
 
-## Developer Preview - _Coming Soon!_
+## Developer Preview #1 - _Coming Soon!_
 
  - First official Developer Preview release for __LoopBack v4__
  - Not suitable for production
