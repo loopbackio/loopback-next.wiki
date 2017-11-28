@@ -34,11 +34,10 @@ _Previously, we divided our development effort into 3 streams: Core (Foundation 
 - Start building extensions.  We'll help! 
 
 
-## v4.0.0
-
- - First official release for __LoopBack v4 Core__
+## LoopBack4 Beta
+ - Beta release
  - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
- - Target: 1Q2018
+ - Target: 2H2018
 
 *__User experience:__*
 - Able to use the tooling to scaffold a LB4 application
@@ -48,7 +47,6 @@ _Previously, we divided our development effort into 3 streams: Core (Foundation 
 *__What we'll do:__*
 - Declarative metadata and bootstrapping
 - More extension to achieve functional parity, e.g. authorization support
-- Minimal tooling support - scaffolding of LB4 application.
 - Guide to migrate LB3 application to LB4
 
 *__Target audience:__*
@@ -60,3 +58,9 @@ Continue to build extensions
 *__What application developers can do:__*
 - Build new application using LB4
 - Migrate LB3 app to LB4
+
+
+## LoopBack4 GA
+ - First official release for __LoopBack v4__
+ - Ready for production
+ - Target: 1Q2019
