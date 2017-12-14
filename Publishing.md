@@ -1,7 +1,7 @@
 # Without new packages
 
 ```
-./node_modules/.bin/lerna publish --cd-version=prerelease --preid=alpha
+npm run release
 ```
 
 - For packages you don't want to publish, add `"private": true` in `package.json`
@@ -11,10 +11,20 @@
 
 # With New packages
 
+By default, npm publishes scoped packages with private access. There are two options to make a new scoped package with public access.
+
+1. Add the following section to `package.json`:
+```
+  "publishConfig": {
+    "access": "public"
+  },
+```
+
+2. Explicitly publish the package with `--access=public`.
 ```
 cd packages/new-package
 npm publish --access=public
 ```
 
 - New packages need to have access set to public for the initial publish
-- For subsequent releases, you can simply `lerna publish` as usual
+- For subsequent releases, you can simply `npm run release` as usual
