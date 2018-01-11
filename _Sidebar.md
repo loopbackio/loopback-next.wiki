@@ -7,6 +7,7 @@
 - [[Feature proposals]]
 
 ### [[Project Docs]]
+- [[Upcoming Releases]]
 - [[Principles]]
 - [[Benchmarks]]
 - [[Coding style guide]]
