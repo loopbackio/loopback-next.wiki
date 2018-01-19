@@ -1,4 +1,50 @@
-_Previously, we divided our development effort into 3 streams: Core (Foundation of LoopBack framework), Tooling (Command line support for artifact generation), Juggler (Data persistence to databases.  We then come to realize that these 3 streams cannot be completely separated in order to provide a more cohesive developer experience to our users.  As a result, the upcoming releases have been modified to reflect this change._
+_Previously, we divided our development effort into 3 streams: Core (Foundation of LoopBack framework), Tooling (Command line support for artifact generation), Juggler (Data persistence to databases).  We then come to realize that these 3 streams cannot be completely separated in order to provide a more cohesive developer experience to our users. It creates the classical waterfall problem where fundamental design issues are discovered towards the end of the project, when components built in isolation are finally put together, and when it's too late and expensive to change the design significantly. As a result, the upcoming releases have been modified to reflect this change._
+
+## LoopBack4 MVP/Walking Skeleton
+
+ - Second official Developer Preview release for __LoopBack v4__
+ - Not suitable for production
+ - Subsequent releases may have minor breaking changes
+ - Target: June 2018 (subject to change)
+
+In order to make our planning and feature prioritization easier, we have identified a very small application that covers the most important aspects of application development (see https://github.com/strongloop/loopback4-example-getting-started). For our next milestone, we would like to enable application developers to built similar applications while keeping the source code clean and well organized, while providing necessary tooling to make the development experience pleasant.
+
+We are using the concepts of a [Minimal Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product) and a [Walking Skeleton](http://alistair.cockburn.us/Walking+skeleton) to help us decide what is required and more importantly, what does not belong to this upcoming release. See [GitHub issue #696](https://github.com/strongloop/loopback-next/issues/696)for more details.
+
+*__User experience:__*
+
+- Able to use the tooling to scaffold a LB4 application
+- A conventional project layout supported by runtime tooling (convention over configuration). For example, all controller files following the convention will be automatically loaded and registered with the application.
+- Data-access layer allowing the application to interact with backend systems, supporting all existing LoopBack 3.x database connectors.
+
+*__What we'll do:__*
+- Tooling to scaffold an app, add a model & repository, add a controller, etc.
+- A conventional bootstrapper that can automatically discover, load and register supported artifacts
+
+*__Target audience:__*
+
+Application developers and everyone else.
+
+*__What extension developers can do:__*
+
+Continue to build extensions
+
+*__What application developers can do:__*
+
+Build new application using LB4
+
+*__What is out of scope__*
+
+The text below is a snapshot of [GitHub issue #696](https://github.com/strongloop/loopback-next/issues/696) from 2018-01-19, please check the issue for an up-to-date list.
+
+ - ORM/juggler refactorings - we will keep using existing loopback-datasource-juggler
+ - Documentation on advanced topics going beyond MVP scope - we will cover best practices/recommended paths only.
+ - Authentication and authorization, ACL
+ - Other transports/protocols (gRPC, etc.), we will support REST API only
+ - Automagic REST API for model relations
+ - Writing applications in pure ES2017
+ - Migration from LB3
+ - Top-down (api-spec-first) approach for building applications
 
 ## LoopBack4 Beta
  - Beta release
@@ -39,7 +85,7 @@ Continue to build extensions
 
  - First official Developer Preview release for __LoopBack v4__
  - Not suitable for production
- - Subsequent beta releases will have minor breaking changes
+ - Subsequent releases may have minor breaking changes
  - Status: Released on November 2017
 
 *__Purpose:__*
