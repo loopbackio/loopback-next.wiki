@@ -1,6 +1,6 @@
 _Previously, we divided our development effort into 3 streams: Core (Foundation of LoopBack framework), Tooling (Command line support for artifact generation), Juggler (Data persistence to databases).  We then come to realize that these 3 streams cannot be completely separated in order to provide a more cohesive developer experience to our users. It creates the classical waterfall problem where fundamental design issues are discovered towards the end of the project, when components built in isolation are finally put together, and when it's too late and expensive to change the design significantly. Instead, we decided to split our work into incremental vertical slices that cover all aspects for developer experience, end-to-end. The upcoming releases have been modified in 2017Q4 to reflect this change._
 
-## LoopBack4 MVP/Walking Skeleton
+## 🔮 LoopBack4 MVP/Walking Skeleton 🔮
 
  - Second official Developer Preview release for __LoopBack v4__
  - Not suitable for production
@@ -46,7 +46,8 @@ The text below is a snapshot of [GitHub issue #696](https://github.com/strongloo
  - Migration from LB3
  - Top-down (api-spec-first) approach for building applications
 
-## LoopBack4 Beta
+## 🔮 LoopBack4 Beta 🔮
+
  - Beta release
  - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
  - Target: 2H2018
@@ -72,16 +73,17 @@ Continue to build extensions
 - Migrate LB3 app to LB4
 
 
-## LoopBack4 GA
+## 🔮 LoopBack4 GA 🔮
+
  - First official release for __LoopBack v4__
  - Ready for production
  - Target: 1Q2019
 
 ---
 
-# Previous releases
+# _Previous releases_
 
-## Developer Preview #1 - _NEW_
+## 🕰️ Developer Preview #1 🕰️
 
  - First official Developer Preview release for __LoopBack v4__
  - Not suitable for production
@@ -107,7 +109,7 @@ Continue to build extensions
 - Tell us what you want for extensions (https://github.com/strongloop/loopback-next/issues/509)
 - Start building extensions.  We'll help! 
 
-## v4.0.0-alpha-1 (Alpha)
+## 🥇 v4.0.0-alpha-1 (Alpha) 🥇
 
  - First official release of the new LoopBack v4 core
  - Not suitable for production
