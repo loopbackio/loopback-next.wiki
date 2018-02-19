@@ -3,7 +3,7 @@
 - [Docs](http://loopback.io/doc/en/lb4/)
 
 ### Community
-- [[Contributing]]
+- [Contributing](https://github.com/strongloop/loopback-next/blob/master/CONTRIBUTING.md)
 - [[Feature proposals]]
 
 ### [[Project Docs]]
