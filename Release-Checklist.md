@@ -1,0 +1,15 @@
+When we're ready to release, here is the checklist:
+- [ ] update READMEs (update the ones that has status) in LB4 monorepo
+  - change `Status: <old release>` to `Status: <new release>`
+  - TODO: which README needs to be changed?
+- [ ] update loopback.io
+  - at the top of the page, it says `LoopBack 4 is currently in <some release>`.
+  - TODO: which file in github to change? 
+- [ ] Publish packages to npmjs
+  - For repo list, see https://github.com/strongloop/loopback-next/blob/master/MONOREPO.md
+- [ ] announcement blog post
+  - Content contains:
+    - objectives of this release
+    - what's new (diff from `<old release>` to `<new release>`)
+    - what's next
+  - example blog post: https://strongloop.com/strongblog/loopback-4-developer-preview-release
