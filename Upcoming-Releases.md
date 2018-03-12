@@ -1,13 +1,12 @@
-_Previously, we divided our development effort into 3 streams: Core (Foundation of LoopBack framework), Tooling (Command line support for artifact generation), Juggler (Data persistence to databases).  We then come to realize that these 3 streams cannot be completely separated in order to provide a more cohesive developer experience to our users. It creates the classical waterfall problem where fundamental design issues are discovered towards the end of the project, when components built in isolation are finally put together, and when it's too late and expensive to change the design significantly. Instead, we decided to split our work into incremental vertical slices that cover all aspects for developer experience, end-to-end. The upcoming releases have been modified in 2017Q4 to reflect this change._
-
-## 🔮 LoopBack4 MVP/Walking Skeleton 🔮
+## 🔮 Developer Preview 2 🔮
 
  - Second official Developer Preview release for __LoopBack v4__
+ - formerly known as LoopBack4 MVP/Walking Skeleton
  - Not suitable for production
  - Subsequent releases may have minor breaking changes
  - Target: June 2018 (subject to change)
 
-In order to make our planning and feature prioritization easier, we have identified a very small application that covers the most important aspects of application development (see https://github.com/strongloop/loopback4-example-getting-started). For our next milestone, we would like to enable application developers to built similar applications while keeping the source code clean and well organized, while providing necessary tooling to make the development experience pleasant.
+In order to make our planning and feature prioritization easier, we have identified a very small application that covers the most important aspects of application development (see https://github.com/strongloop/loopback-next/tree/master/packages/example-getting-started). For our next milestone, we would like to enable application developers to built similar applications while keeping the source code clean and well organized, while providing necessary tooling to make the development experience pleasant.
 
 We are using the concepts of a [Minimal Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product) and a [Walking Skeleton](http://alistair.cockburn.us/Walking+skeleton) to help us decide what is required and more importantly, what does not belong to this upcoming release. See [GitHub issue #696](https://github.com/strongloop/loopback-next/issues/696)for more details.
 
