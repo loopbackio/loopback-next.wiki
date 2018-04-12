@@ -1,7 +1,6 @@
 When we're ready to release, here is the checklist:
-- [ ] update READMEs (update the ones that has status) in LB4 monorepo
+- [ ] update `README.md` in `loopback-next`
   - change `Status: <old release>` to `Status: <new release>`
-  - TODO: which README needs to be changed?
 - [ ] update loopback.io
   - at the top of the page, it says `LoopBack 4 is currently in <some release>`.
   - TODO: which file in github to change? 
