@@ -6,9 +6,9 @@
  - Subsequent releases may have minor breaking changes
  - Target: June 2018 (subject to change)
 
-In order to make our planning and feature prioritization easier, we have identified a very small application that covers the most important aspects of application development (see https://github.com/strongloop/loopback-next/tree/master/packages/example-getting-started). For our next milestone, we would like to enable application developers to built similar applications while keeping the source code clean and well organized, while providing necessary tooling to make the development experience pleasant.
+In order to make our planning and feature prioritization easier, we have identified a very small application that covers the most important aspects of application development (see https://github.com/strongloop/loopback-next/tree/master/examples/todo). For our next milestone, we would like to enable application developers to built similar applications while keeping the source code clean and well organized, while providing necessary tooling to make the development experience pleasant.
 
-We are using the concepts of a [Minimal Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product) and a [Walking Skeleton](http://alistair.cockburn.us/Walking+skeleton) to help us decide what is required and more importantly, what does not belong to this upcoming release. See [GitHub issue #696](https://github.com/strongloop/loopback-next/issues/696)for more details.
+We are using the concepts of a [Minimal Viable Product](https://en.wikipedia.org/wiki/Minimum_viable_product) and a [Walking Skeleton](http://alistair.cockburn.us/Walking+skeleton) to help us decide what is required and more importantly, what does not belong to this upcoming release. See [GitHub issue #696](https://github.com/strongloop/loopback-next/issues/696) for more details.
 
 *__User experience:__*
 
