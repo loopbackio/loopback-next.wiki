@@ -10,7 +10,6 @@
 - [[Upcoming Releases]]
 - [[Principles]]
 - [[Benchmarks]]
-- [[Coding style guide]]
 - [[Meeting notes]]
 - [[Publishing]]
 - [[Documentation Plan]]
