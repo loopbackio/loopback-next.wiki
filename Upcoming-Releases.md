@@ -1,8 +1,6 @@
 
 ## 🔮 LoopBack4 Developer Preview #3 🔮
-
- - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
- - Target: July 2018
+- Target: July 2018
 
 *__User experience:__*
 - Able to use the tooling to scaffold a LB4 application
