@@ -2,27 +2,21 @@
 ## 🔮 LoopBack4 Developer Preview #3 🔮
 
  - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
- - Target: 2H2018
+ - Target: July 2018
 
 *__User experience:__*
 - Able to use the tooling to scaffold a LB4 application
 - Able to declare artifacts in JSON/YAML files, such as model definitions and datasources
 - Able to interact with backend system, e.g. internal REST APIs, database, legacy SOAP web services
 
-*__What we'll do:__*
-- Declarative metadata and bootstrapping
-- More extension to achieve functional parity, e.g. authorization support
-- Guide to migrate LB3 application to LB4
+*__Key features:__*
+- Robust HTTP processing capabilities
+- Integration with REST / SOAP services
+- Model relations (_PREVIEW_)
+- Validation and Type conversion
+- Improvements on usability and documentation
 
-*__Target audience:__*
-Application developer and everyone else
-
-*__What extension developers can do:__*
-Continue to build extensions
-
-*__What application developers can do:__*
-- Build new application using LB4
-- Migrate LB3 app to LB4
+For details, please see [https://github.com/strongloop/loopback-next/issues/1330](https://github.com/strongloop/loopback-next/issues/1330).
 
 
 ## 🔮 LoopBack4 GA 🔮
