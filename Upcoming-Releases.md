@@ -1,4 +1,41 @@
-## 🔮 Developer Preview 2 🔮
+
+## 🔮 LoopBack4 Developer Preview #3 🔮
+
+ - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
+ - Target: 2H2018
+
+*__User experience:__*
+- Able to use the tooling to scaffold a LB4 application
+- Able to declare artifacts in JSON/YAML files, such as model definitions and datasources
+- Able to interact with backend system, e.g. internal REST APIs, database, legacy SOAP web services
+
+*__What we'll do:__*
+- Declarative metadata and bootstrapping
+- More extension to achieve functional parity, e.g. authorization support
+- Guide to migrate LB3 application to LB4
+
+*__Target audience:__*
+Application developer and everyone else
+
+*__What extension developers can do:__*
+Continue to build extensions
+
+*__What application developers can do:__*
+- Build new application using LB4
+- Migrate LB3 app to LB4
+
+
+## 🔮 LoopBack4 GA 🔮
+
+ - First official release for __LoopBack v4__
+ - Ready for production
+ - Target: 4Q2018
+
+---
+
+# _Previous releases_
+
+## 🕰️ Developer Preview 2 🕰️
 
  - Second official Developer Preview release for __LoopBack v4__
  - formerly known as LoopBack4 MVP/Walking Skeleton
@@ -45,42 +82,6 @@ The text below is a snapshot of [GitHub issue #696](https://github.com/strongloo
  - Migration from LB3
  - Top-down (api-spec-first) approach for building applications
 
-## 🔮 LoopBack4 Beta 🔮
-
- - Beta release
- - Subsequent releases will have no breaking changes (only patches, bugfixes and additional features)
- - Target: 2H2018
-
-*__User experience:__*
-- Able to use the tooling to scaffold a LB4 application
-- Able to declare artifacts in JSON/YAML files, such as model definitions and datasources
-- Able to interact with backend system, e.g. internal REST APIs, database, legacy SOAP web services
-
-*__What we'll do:__*
-- Declarative metadata and bootstrapping
-- More extension to achieve functional parity, e.g. authorization support
-- Guide to migrate LB3 application to LB4
-
-*__Target audience:__*
-Application developer and everyone else
-
-*__What extension developers can do:__*
-Continue to build extensions
-
-*__What application developers can do:__*
-- Build new application using LB4
-- Migrate LB3 app to LB4
-
-
-## 🔮 LoopBack4 GA 🔮
-
- - First official release for __LoopBack v4__
- - Ready for production
- - Target: 1Q2019
-
----
-
-# _Previous releases_
 
 ## 🕰️ Developer Preview #1 🕰️
 
