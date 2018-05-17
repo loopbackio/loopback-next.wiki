@@ -1,6 +1,8 @@
 
 ## 🔮 LoopBack4 Developer Preview #3 🔮
 - Target: July 2018
+- Not suitable for production
+- Subsequent releases may have minor breaking changes
 
 *__User experience:__*
 - Able to use the tooling to scaffold a LB4 application
@@ -107,4 +109,3 @@ The text below is a snapshot of [GitHub issue #696](https://github.com/strongloo
  - Not suitable for production
  - Subsequent alpha releases will have major breaking changes
  - Status: Already released
-
