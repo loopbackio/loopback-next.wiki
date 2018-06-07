@@ -4,12 +4,8 @@
 
 ### Community
 - [Contributing](https://github.com/strongloop/loopback-next/blob/master/docs/CONTRIBUTING.md)
-- [[Feature proposals]]
 
 ### [[Project Docs]]
 - [[Upcoming Releases]]
 - [[Principles]]
-- [[Benchmarks]]
-- [[Meeting notes]]
 - [[Publishing]]
-- [[Documentation Plan]]
