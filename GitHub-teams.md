@@ -10,7 +10,7 @@ We use GitHub's [team inheritance](https://help.github.com/articles/about-teams/
 
 ## Community members with commit bits - legacy LB 3.x teams
 
-- [@strongloop/loopback-3x-maintainers](https://github.com/orgs/strongloop/teams/loopback-3x-maintainers): All LB4+ repositories
+- [@strongloop/loopback-3x-maintainers](https://github.com/orgs/strongloop/teams/loopback-3x-maintainers): core LB 3.x repositories (strong-remoting, loopback, loopback-datasource-juggler, etc.)
 - [@strongloop/gulp-loopback-sdk-angular maintainers](https://github.com/orgs/strongloop/teams/gulp-loopback-sdk-angular-maintainers)
 - [@strongloop/loopback-boot maintainers](https://github.com/orgs/strongloop/teams/loopback-boot-maintainers)
 - [@strongloop/loopback-component-push maintainers](https://github.com/orgs/strongloop/teams/loopback-component-push-maintainers)
