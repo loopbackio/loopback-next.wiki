@@ -1,3 +1,5 @@
-## Documentation has moved to [loopback.io](http://loopback.io/doc/en/lb4/)
+### Official LoopBack 4 Web site can be found: [v4.loopback.io](http://v4.loopback.io)
 
-The wiki still contains some project docs focused on project contributors (versus those who just want to use LoopBack).
+Other useful wiki pages include:
+- [Upcoming Releases](https://github.com/strongloop/loopback-next/wiki/Upcoming-Releases)
+
