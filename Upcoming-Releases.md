@@ -25,6 +25,8 @@ For details, please see [https://github.com/strongloop/loopback-next/issues/1330
  - Ready for production
  - Target: 4Q2018
 
+For details, please see [https://github.com/strongloop/loopback-next/issues/1449](https://github.com/strongloop/loopback-next/issues/1449)
+
 ---
 
 # _Previous releases_
