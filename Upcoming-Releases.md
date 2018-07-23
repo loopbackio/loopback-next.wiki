@@ -1,5 +1,16 @@
+## 🔮 LoopBack4 GA 🔮
 
-## 🔮 LoopBack4 Developer Preview #3 🔮
+ - First official release for __LoopBack v4__
+ - Ready for production
+ - Target: 4Q2018
+
+For details, please see [https://github.com/strongloop/loopback-next/issues/1449](https://github.com/strongloop/loopback-next/issues/1449)
+
+---
+
+# _Previous releases_
+
+## 🚀 LoopBack4 Developer Preview #3 🚀 
 - Target: July 2018
 - Not suitable for production
 - Subsequent releases may have minor breaking changes
@@ -18,18 +29,6 @@
 
 For details, please see [https://github.com/strongloop/loopback-next/issues/1330](https://github.com/strongloop/loopback-next/issues/1330).
 
-
-## 🔮 LoopBack4 GA 🔮
-
- - First official release for __LoopBack v4__
- - Ready for production
- - Target: 4Q2018
-
-For details, please see [https://github.com/strongloop/loopback-next/issues/1449](https://github.com/strongloop/loopback-next/issues/1449)
-
----
-
-# _Previous releases_
 
 ## 🕰️ Developer Preview 2 🕰️
 
