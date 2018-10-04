@@ -3,7 +3,7 @@ When we're ready to release, here is the checklist:
   - change `Status: <old release>` to `Status: <new release>`
 - [ ] update loopback.io
   - at the top of the page, it says `LoopBack 4 is currently in <some release>`.
-  - TODO: which file in github to change? 
+  - https://github.com/strongloop/loopback.io/blob/gh-pages/_includes/content/v4notice.html
 - [ ] update v4.loopback.io
 - [ ] Publish packages to npmjs
   - For repo list, see https://github.com/strongloop/loopback-next/blob/master/MONOREPO.md
