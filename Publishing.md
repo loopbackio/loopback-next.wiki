@@ -1,3 +1,7 @@
+**Only developers with `admin` permissions can publish new releases**.
+
+The process requires permissions to push directly to `master` branch, which is forbidden by default.
+
 # Without new packages
 
 ```
